@@ -1,3 +1,8 @@
+### 2024年06月19日发布——HBuilderX（4.21.2024061818-alpha）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.21.2024061818-alpha）版本生成本地打包App资源。
+* 更新 统计模块 google渠道友盟统计 SDK 为 9.6.8 版，解决可能无法通过 GooglePlay 审核的问题 [详情](https://ask.dcloud.net.cn/question/189922)
+
 ### 2024年06月07日发布——HBuilderX（4.19.2024060704-alpha）
 
 * 更新uni-app离线打包支持，需使用HBuilderX（4.19.2024060704-alpha）版本生成本地打包App资源。
