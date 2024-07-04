@@ -22,3 +22,14 @@ dependencies {
     implementation "com.github.getActivity:XXPermissions:18.0"
 }
 ```
+
+在项目根目录的build.gradle下添加jitpack依赖，参考：
+
+```groovy
+allprojects {
+	...
+    repositories {
+        maven { url 'https://jitpack.io' }
+    }
+}
+```
