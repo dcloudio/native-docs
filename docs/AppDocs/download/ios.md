@@ -17,15 +17,17 @@
 
 ## iOS 离线SDK - 正式版
 
-### 2024年05月08日发布——HBuilderX（4.15.2024050802）
+### 2024年07月08日发布——HBuilderX（4.23.2024070804）
 
-[和彩云，提取码: dwtz](https://caiyun.139.com/m/i?115CeUAGRSavx)
+[和彩云，提取码: 5SrU](https://caiyun.139.com/m/i?115Cnq9ZrSWTM)
 
-[百度网盘，提取码: hwmb](https://pan.baidu.com/s/1lOkR8RasNFTKzoeyxPr3Ww?pwd=hwmb)
+[百度网盘，提取码: 7gus](https://pan.baidu.com/s/1c41iQvr_2QZx-YsfRJF60A?pwd=7gus)
 
-无
++ 更新 uni-AD模块  腾讯优量汇SDK为 4.14.76 版;快手广告SDK为 3.3.65 版;穿山甲&GroMore SDK为 6.2.0.0 版;Sigmob广告联盟SDK为 4.13.0 版
++ 修复 特定场景下可能偶现崩溃的Bug[详情](https://ask.dcloud.net.cn/question/191578)
++ 修复 微信中通过 <wx-open-launch-app> 开放标签唤起 app 时获取启动参数异常的Bug[详情](https://ask.dcloud.net.cn/question/190840)
 
-[历史版本，提取码: auvs](https://pan.baidu.com/s/1xhzcuSVWNTKqachtuKU4hg?pwd=auvs)
+[历史版本，提取码: trsi](https://pan.baidu.com/s/12bf-cZdjX13rlLSS_NfeUQ?pwd=trsi)
 
 [历次更新日志](update_history_iOS_release.md)
 
