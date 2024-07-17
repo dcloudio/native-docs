@@ -2,6 +2,9 @@
 
 **App原生语言插件已不再维护。请改用同时支持 uni-app 和 uni-app x 的 [uts插件](https://doc.dcloud.net.cn/uni-app-x/plugin/uts-plugin.html)**
 
+> 2024年8月1日起，插件市场将不再接收新的App原生语言插件。
+
+
 
 当HBuilderX中提供的能力无法满足App功能需求，需要通过使用Andorid/iOS原生开发实现时，可使用`App离线SDK`开发原生插件来扩展原生能力。
 
