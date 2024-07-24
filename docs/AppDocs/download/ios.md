@@ -8,26 +8,20 @@
 
 **离线SDK更新后编译报错，可根据报错信息查看离线相关模块依赖库是否有更新**
 
-**离线SDK 3.8.0版本之后，部分广告SDK由.a文件变更为.framework文件，穿山甲以及GromoreSDK由framework变更为xcframework[详情](https://nativesupport.dcloud.net.cn/AppDocs/usemodule/iOSModuleConfig/uniad.html)**
-
-**离线SDK 3.99版本之后，Paypal支付最低支持系统版本由iOS11变更为iOS13**
-
 **若使用百度网盘下载后解压失败，请使用和彩云下载**
 
 
 ## iOS 离线SDK - 正式版
 
-### 2024年07月08日发布——HBuilderX（4.23.2024070804）
+### 2024年07月22日发布——HBuilderX（4.24.2024072208）
 
-[和彩云，提取码: 5SrU](https://caiyun.139.com/m/i?115Cnq9ZrSWTM)
+[和彩云，提取码: 0eDA](https://caiyun.139.com/m/i?115Cenj3eqskd)
 
-[百度网盘，提取码: 7gus](https://pan.baidu.com/s/1c41iQvr_2QZx-YsfRJF60A?pwd=7gus)
+[百度网盘，提取码: 3ac9](https://pan.baidu.com/s/1YKAH9dgKFx-5SstAUx-Q1g?pwd=3ac9)
 
-+ 更新 uni-AD模块  腾讯优量汇SDK为 4.14.76 版;快手广告SDK为 3.3.65 版;穿山甲&GroMore SDK为 6.2.0.0 版;Sigmob广告联盟SDK为 4.13.0 版
-+ 修复 特定场景下可能偶现崩溃的Bug[详情](https://ask.dcloud.net.cn/question/191578)
-+ 修复 微信中通过 <wx-open-launch-app> 开放标签唤起 app 时获取启动参数异常的Bug[详情](https://ask.dcloud.net.cn/question/190840)
++ 修复 uni.chooseLocation 页面获取当前位置报错的Bug[详情](https://ask.dcloud.net.cn/question/195066)
 
-[历史版本，提取码: trsi](https://pan.baidu.com/s/12bf-cZdjX13rlLSS_NfeUQ?pwd=trsi)
+[历史版本，提取码: rqhr](https://pan.baidu.com/s/1CvmDywodH7y48dI_KIhmVA?pwd=rqhr)
 
 [历次更新日志](update_history_iOS_release.md)
 

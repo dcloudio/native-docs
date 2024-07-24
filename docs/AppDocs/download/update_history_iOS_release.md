@@ -1,5 +1,11 @@
 ## 正式版历次更新说明
 
+## 4.23.2024070804
+
++ 更新 uni-AD模块  腾讯优量汇SDK为 4.14.76 版;快手广告SDK为 3.3.65 版;穿山甲&GroMore SDK为 6.2.0.0 版;Sigmob广告联盟SDK为 4.13.0 版
++ 修复 特定场景下可能偶现崩溃的Bug[详情](https://ask.dcloud.net.cn/question/191578)
++ 修复 微信中通过 <wx-open-launch-app> 开放标签唤起 app 时获取启动参数异常的Bug[详情](https://ask.dcloud.net.cn/question/190840)
+
 ## 4.15.2024050802
 
 无
