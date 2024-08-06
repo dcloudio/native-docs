@@ -304,6 +304,18 @@ SDK 4.13之后的版本在示例工程中包含基础模块的隐私清单，4.1
 
 > 集成[uni-AD模块](/AppDocs/usemodule/iOSModuleConfig/uniad.md)以及[统计模块](/AppDocs/usemodule/iOSModuleConfig/statistic.md)需要根据该模块的文档补充填写隐私清单
 > 
+
+## uts插件@utsconfig
+**注意：需要HBuilder X 4.18版本及以上。**
+如果uni-app项目包括uts原生插件，资源导出之后会在resources目录下新增uni_modules目录。参考：
+![](https://web-ext-storage.dcloud.net.cn/native/doc/android/android_unimodules.png)
+### 添加uts依赖
+工程添加依赖库`DCUniBase.framework（Embed & Sign）`、`DCloudUTSFoundation.framework（Embed & Sign）`，并将`liblibPDRCore.a`、`liblibWeex.a`从工程移除  
+
+### 配置uts插件
+
+uts原生插件制作及导入参考[UTS插件文档](https://doc.dcloud.net.cn/uni-app-x/native/use/iosuts.html)，将uts插件添加到项目工程中。
+
 ## 运行
 
 连接手机，编译运行，如果App成功跑起来了，说明原生工程配置完成。
