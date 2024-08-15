@@ -13,7 +13,9 @@ uni小程序SDK，是为原生App打造的可运行基于 [uni-app](https://unia
 
 uni小程序SDK 提供让原生应用变身宿主的能力。集成后可以实现以小程序的形式 运行和管理`uni-app`框架开发的小程序前端项目，一套代码多端运行。
 
-支持 Android/iOS/[uni-app x](https://doc.dcloud.net.cn/uni-app-x/) 平台  
+支持 Android/iOS 平台  
+
+[uni-app x](https://doc.dcloud.net.cn/uni-app-x/)项目暂时仅 Android 平台支持，需下载插件 [uni-unimp](https://ext.dcloud.net.cn/plugin?id=17638) 
 
 
 **名词解释**
