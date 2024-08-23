@@ -101,8 +101,8 @@ HBuilderX 3.99及以上版本的配置如下：
     }
 
     dependencies {
-        implementation 'com.getui:gtsdk:3.3.3.0'  //个推SDK
-        implementation 'com.getui:gtc:3.2.9.0'  //个推核心组件
+        implementation('com.getui:gtsdk:3.3.7.0'){ exclude(group: 'com.getui') }  //个推SDK
+        implementation 'com.getui:gtc-dcloud:3.2.16.7'  //个推核心组件
         // 根据所需厂商选择集成
         implementation 'com.getui.opt:hwp:3.1.1'   // 华为
         implementation 'com.huawei.hms:push:6.11.0.300' // 华为
