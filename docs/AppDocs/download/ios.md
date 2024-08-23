@@ -28,14 +28,19 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2024年07月03日发布——HBuilderX（4.23.2024070309-alpha）
+### 2024年08月22日发布——HBuilderX（4.26.2024082213-alpha）
 
-[和彩云，提取码: eOvB](https://caiyun.139.com/m/i?115CnWbcCyKXN)
+[和彩云，提取码: pdKW](https://caiyun.139.com/m/i?115Co9mnKx9B2)
 
-[百度网盘，提取码: 77k9](https://pan.baidu.com/s/1Slg4rH0pZGjM0TaVVe4E_A?pwd=77k9)
+[百度网盘，提取码: yc81](https://pan.baidu.com/s/1CQKDO1nJ2vt7527oUlW-jg?pwd=yc81)
 
-无
++ 更新 云端打包环境 XCode 为 15.4 版、iOS SDK 为 17.5 版
++ 更新 uni-AD模块 穿山甲&Gromore SDK 为 6.4.0.1 版
++ 修复 nvue map 组件使用 google 地图时 circles 无法删除的Bug [详情](https://ask.dcloud.net.cn/question/195622)
++ 修复 nvue map 组件使用 v-if 指令设置为 false 时没有及时销毁原生地图实例的Bug
++ 修复 nvue web-view 组件在某些情况可能会显示 js 源码的Bug [详情](https://ask.dcloud.net.cn/question/194214)
++ 修复 音频播放 AudioPlayer 被其他三方中止播放时没有回调 pause 事件的Bug
 
-[历史版本，提取码: thcp](https://pan.baidu.com/s/19wpWuTq5sHiyRGkbUoZUqw?pwd=thcp)
+[历史版本，提取码: xg57](https://pan.baidu.com/s/1B-HwCCKJ_TDw83UN04gHAw?pwd=xg57)
 
 [历次更新说明](update_history_iOS_alpha.md)
