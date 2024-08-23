@@ -58,8 +58,8 @@ allprojects {
 
 ```js
 dependencies {
-    implementation 'com.getui:gtc:3.2.16.0'  //个推核心组件
-    implementation 'com.getui:gysdk:3.1.7.0'
+    implementation 'com.getui:gtc-dcloud:3.2.16.7'  //个推核心组件
+    implementation('com.getui:gysdk:3.1.7.0') { exclude(group: 'com.getui') }
 }
 ```
 
