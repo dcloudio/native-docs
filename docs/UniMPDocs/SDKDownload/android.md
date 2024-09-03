@@ -27,7 +27,7 @@
 > 历史版本仅提供上个正式版本的 SDK 下载
 
 #### 下载地址
-链接: [https://pan.baidu.com/s/1_aQH2V1Bxngrrm4xsIzpQw?pwd=tfl7](https://pan.baidu.com/s/1_aQH2V1Bxngrrm4xsIzpQw?pwd=tfl7)  密码: tfl7
+链接: [https://pan.baidu.com/s/18bjaKjiVb7C-JvOGDbKz0Q?pwd=hrig](https://pan.baidu.com/s/18bjaKjiVb7C-JvOGDbKz0Q?pwd=hrig )  密码: hrig
 
 
 ## 升级SDK注意事项
