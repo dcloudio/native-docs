@@ -27,6 +27,10 @@
 
 如图，`__UNI__6275E02.wgt` 就是应用资源包，（`__UNI__6275E02` 为小程序的 appid）
 
+如果提示导出失败，请删除项目根目录 manifest.json 源码里的 `app-harmony` 属性
+
+![](https://web-ext-storage.dcloud.net.cn/uni-app/harmony/dev/26ba49be-b726-4ea3-b7b0-425dd9cd28c1.png)
+
 将生成的wgt包拷贝到 `entry/src/main/resources/resfile` 目录下，如下图所示
 
 ![](https://web-ext-storage.dcloud.net.cn/uni-app/harmony/dev/ff682a70-b6fe-4f2d-9fec-e34c53694315.png)
