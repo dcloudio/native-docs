@@ -2,7 +2,7 @@
 
 - DevEco-Studio 5.0.3.400 以上 [下载地址](https://developer.huawei.com/consumer/cn/download/)
 - 鸿蒙系统版本 API 12 以上 （DevEco-Studio有内置鸿蒙模拟器）
-- HBuilderX-4.24+ [下载地址](https://www.dcloud.io/hbuilderx.html)
+- HBuilderX-alpha-4.27+ [下载地址](https://www.dcloud.io/hbuilderx.html)
 - 下载uni小程序 SDK [详情](/UniMPDocs/SDKDownload/harmony.md)
 
 ## 配置uni小程序SDK@mpsdk
@@ -13,19 +13,11 @@
 
 2. 点击右上角 Sync Now，并等待 Sync 结束
 
-## 集成小程序应用资源到项目内
+## 通过wgt包导入小程序应用资源
 
-### 直接导入编译后的资源
+选中您的 uni-app 项目，右键->发行->App-制作应用wgt包
 
-将小程序打包出的资源（cli项目使用npm run build:app-harmony生成）拷贝到`entry/src/main/resources/resfile/apps/${小程序AppId}`目录。
-
-![](https://web-ext-storage.dcloud.net.cn/uni-app/harmony/dev/1725101625314.jpg)
-
-### 通过生成wgt包方式导入资源
-
-选中您的 uni-app 项目，右键->发行->原生App-制作应用wgt包
-
-![](https://web-ext-storage.dcloud.net.cn/uni-app/harmony/dev/61fe8c51-b09a-4d06-8198-801d40ea1bc1.png)
+![](https://web-ext-storage.dcloud.net.cn/uni-app/harmony/dev/86d32d08-9280-4912-9e52-e0a98de34b71.png)
 
 项目编译完成后会在控制台，输出wgt包的路径，点击路径可以直接打开wgt所在目录
 
