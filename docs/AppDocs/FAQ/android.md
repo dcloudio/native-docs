@@ -1,3 +1,11 @@
+### 上架 google play 提示：SoLoader SDK 版本有问题
+
+需要在主模块的build.gradle的dependencies节点中添加SoLoader的依赖。参考代码：
+
+```groovy
+implementation "com.facebook.soloader:soloader:0.10.5"
+```
+
 ### 离线SDK集成实人认证时报错：`lib/*/libc++_shared.so`
 
 离线SDK集成实人认证如果出现`lib/*/libc++_shared.so`报错时，需要在module的build.gradle的android节点下添加如下内容
