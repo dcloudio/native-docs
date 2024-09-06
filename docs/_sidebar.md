@@ -2,9 +2,11 @@
 * 集成教程
   * [Android 集成教程](UniMPDocs/UseSdk/android.md)
   * [iOS 集成教程](UniMPDocs/UseSdk/ios.md)
+  * [HarmonyOS 集成教程](UniMPDocs/UseSdk/harmony.md)
 * 功能示例
   * [Android 平台 V2版本](UniMPDocs/Sample/android-v2.md)
   * [iOS 平台](UniMPDocs/Sample/ios.md)
+  * [HarmonyOS 平台](UniMPDocs/Sample/harmony.md)
 * API 参考手册
   * [Android API V2版本参考手册](UniMPDocs/API/android-v2.md)
   * [iOS API 参考手册](UniMPDocs/API/ios.md)
@@ -35,6 +37,7 @@
 * 下载
   * [Android SDK 下载](UniMPDocs/SDKDownload/android.md)
   * [iOS SDK 下载](UniMPDocs/SDKDownload/ios.md)
+  * [HarmonyOS SDK 下载](UniMPDocs/SDKDownload/harmony.md)
   * [源码公开策略](UniMPDocs/SDKDownload/opensource.md)
 * 常见问题
   * [Android 常见问题](UniMPDocs/FAQ/android.md)
