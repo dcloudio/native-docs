@@ -1,5 +1,14 @@
 ## Alpha版历次更新说明
 
+## 4.26.2024082213-alpha
+
++ 更新 云端打包环境 XCode 为 15.4 版、iOS SDK 为 17.5 版
++ 更新 uni-AD模块 穿山甲&Gromore SDK 为 6.4.0.1 版
++ 修复 nvue map 组件使用 google 地图时 circles 无法删除的Bug [详情](https://ask.dcloud.net.cn/question/195622)
++ 修复 nvue map 组件使用 v-if 指令设置为 false 时没有及时销毁原生地图实例的Bug
++ 修复 nvue web-view 组件在某些情况可能会显示 js 源码的Bug [详情](https://ask.dcloud.net.cn/question/194214)
++ 修复 音频播放 AudioPlayer 被其他三方中止播放时没有回调 pause 事件的Bug
+
 ## 4.23.2024070309-alpha
 
 无
