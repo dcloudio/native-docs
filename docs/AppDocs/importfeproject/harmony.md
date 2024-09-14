@@ -6,13 +6,13 @@
 
 1. 将 uni_modules 入口文件移动到`/entry/src/main/ets/uni_modules/index.generated.ets`, 如果目录不存在则需要手动创建
 
-移动`/resource/uni_modules_packages/index.generated.ets`文件到鸿蒙项目`/entry/src/main/ets/uni_modules/index.generated.ets`
+移动`/resource/uni_modules/index.generated.ets`文件到鸿蒙项目`/entry/src/main/ets/uni_modules/index.generated.ets`
 
 ![](https://web-ext-storage.dcloud.net.cn/uni-app/harmony/dev/20240904152004.jpg)
 
 2. 将 uni_modules 文件部署到鸿蒙工程内
 
-移动`/resource/uni_modules_packages`目录下的模块目录到鸿蒙项目`/uni_modules`目录
+移动`/resource/uni_modules`目录下的 uts api 模块目录到鸿蒙项目`/uni_modules`目录
 
 ![](https://web-ext-storage.dcloud.net.cn/uni-app/harmony/dev/20240914143945.jpg)
 
@@ -29,7 +29,7 @@ moduleName 是在 packageName 的基础上生成的，移除@符号，将/替换
 
 3. 修改鸿蒙项目`oh-package.json5`
 
-为所有本地 uts api 的 uni_module 及其他三方依赖注册 packageName。uni-app 编译器会自动在`/resource/uni_modules_packages`目录下生成`oh-package.json5`文件，该文件包含了所有依赖的信息，可以直接将此文件合并到鸿蒙项目的`oh-package.json5`文件内。
+为所有本地 uts api 的 uni_module 及其他三方依赖注册 packageName。uni-app 编译器会自动在`/resource/uni_modules`目录下生成`oh-package.json5`文件，该文件包含了所有依赖的信息，可以直接将此文件合并到鸿蒙项目的`oh-package.json5`文件内。
 
 以 uni-getBatteryInfo 为例，在`oh-package.json5`文件内`dependencies`字段下添加如下内容
 
@@ -39,7 +39,7 @@ moduleName 是在 packageName 的基础上生成的，移除@符号，将/替换
 
 4. 修改鸿蒙项目`build-profile.json5`
 
-为所有本地 uts api 的 uni_module 注册 moduleName。uni-app 编译器会自动在`/resource/uni_modules_packages`目录下生成`build-profile.json5`文件，该文件包含了所有模块的信息，可以直接将此文件合并到鸿蒙项目的`build-profile.json5`文件内。
+为所有本地 uts api 的 uni_module 注册 moduleName。uni-app 编译器会自动在`/resource/uni_modules`目录下生成`build-profile.json5`文件，该文件包含了所有模块的信息，可以直接将此文件合并到鸿蒙项目的`build-profile.json5`文件内。
 
 以 uni-getBatteryInfo 为例，在`build-profile.json5`文件内`modules`数组内添加如下内容
 
