@@ -50,10 +50,6 @@ moduleName 是在 packageName 的基础上生成的，移除@符号，将/替换
 }
 ```
 
-5. 将生成资源内的`/resource/manifest.json`的 distribute 节点移动到鸿蒙项目`/entry/src/main/ets/entryability/distribute.json`内。与鸿蒙无关的信息可自行移除
-
-![](https://web-ext-storage.dcloud.net.cn/uni-app/harmony/dev/20240914143236.jpg)
-
-6. 将小程序打包出的资源（cli 项目使用 npm run build:app-harmony 生成）拷贝到`/entry/src/main/resources/resfile/apps/HBuilder`目录（**注意是 resfile 不是 rawfile**）。
+5. 将小程序打包出的资源（cli 项目使用 npm run build:app-harmony 生成）拷贝到`/entry/src/main/resources/resfile/apps/HBuilder`目录（**注意是 resfile 不是 rawfile**）。
 
 ![](https://web-ext-storage.dcloud.net.cn/uni-app/harmony/dev/20240914143649.jpg)

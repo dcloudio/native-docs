@@ -10,13 +10,12 @@
 
 3. 点击右上角 Sync Now，并等待 Sync 结束
 
-4. 打开鸿蒙项目文件 `/entry/src/main/ets/entryability/EntryAbility.ets`，增加 uni-app sdk 初始化逻辑。这里引用了一个`distribute.json`文件，后续步骤中会讲解如何配置此文件。
+4. 打开鸿蒙项目文件 `/entry/src/main/ets/entryability/EntryAbility.ets`，增加 uni-app sdk 初始化逻辑。传入三方 sdk 配置。
 
 ```ts
 import { UniEntryAbility, uni } from "@dcloudio/uni-app-runtime";
 import { initUniModules } from "../uni_modules/index.generated";
 import BuildProfile from "BuildProfile";
-import distribute from "./distribute.json";
 
 initUniModules();
 
@@ -24,7 +23,14 @@ export default class EntryAbility extends UniEntryAbility {
   constructor() {
     super("HBuilder", {
       debug: BuildProfile.DEBUG,
-      distribute,
+      getui: {
+        // uni-push相关配置，如果没用到无需配置
+        appid: "your appid",
+      },
+      qqmap: {
+        // 腾讯地图相关配置，如果没用到无需配置
+        key: "your key",
+      },
     });
   }
 }
