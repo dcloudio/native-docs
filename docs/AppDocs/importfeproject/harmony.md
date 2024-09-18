@@ -21,11 +21,11 @@
 - 静态库的 module 名称（如下称为 moduleName），每个静态库的名称，只允许大小写字母加下划线组成
 - 静态库的包名（如下称为 packageName），静态库被 import 时的名称，类似 npm 包名。不允许使用大写字母
 
-对于一个名称为 uni-getBatteryInfo 的 uni_module，它的 moduleName 为`uni_modules__uni_getBatteryInfo`，packageName 为`@uni_modules/uni-getbatteryinfo`。
+对于一个名称为 uni-getBatteryInfo 的 uni_module，它的 moduleName 为`uni_modules__uni_getbatteryinfo`，packageName 为`@uni_modules/uni-getbatteryinfo`。
 
 packageName 规则较为简单，给 uni_module 名称前加上`@uni_modules`前缀然后转为全小写。
 
-moduleName 是在加上`@uni_modules`前缀的基础上生成的，移除@符号，将/替换为两个下划线，将-替换为一个下划线
+moduleName 是在 packageName 的基础上生成的，移除@符号，将/替换为两个下划线，将-替换为一个下划线
 
 3. 修改鸿蒙项目`oh-package.json5`
 
@@ -45,7 +45,7 @@ moduleName 是在加上`@uni_modules`前缀的基础上生成的，移除@符号
 
 ```json
 {
-  "name": "uni_modules__uni_getBatteryInfo",
+  "name": "uni_modules__uni_getbatteryinfo",
   "srcPath": "./uni_modules/uni-getBatteryInfo"
 }
 ```
