@@ -19,15 +19,13 @@
 
 ## Android 离线SDK - Alpha版
 
-### 2024年09月14日发布——HBuilderX（4.27.2024091308-alpha）
+### 2024年09月23日发布——HBuilderX（4.28.2024092105-alpha）
 
 [百度云](https://pan.baidu.com/s/1IQDhk2MhPf8AG9eXxfnGew?pwd=929t) ，提取码: 929t
 
 [和彩云](https://caiyun.139.com/m/i?115CnrGjAyY22)，提取码: QNcU
 
-* 更新uni-app离线打包支持，需使用HBuilderX（4.27.2024091308-alpha）版本生成本地打包App资源。
-* 更新 SoLoader SDK 为 0.10.5 版，解决因 SoLoader 版本低可能无法通过 GooglePlay 审核的问题 [详情](https://ask.dcloud.net.cn/question/197371)
-* 修复 合规检测可能报 `com.taobao.weex SDK 收集设备“AndroidID”` 的Bug [详情](https://ask.dcloud.net.cn/question/197538)
+* 更新uni-app离线打包支持，需使用HBuilderX（4.28.2024092105-alpha）版本生成本地打包App资源。
 
 [历史版本](https://pan.baidu.com/s/1KtOCtMZJSgfAayHNjTpdTg?pwd=4hvi)
 
