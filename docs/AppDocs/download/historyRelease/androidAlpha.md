@@ -1,3 +1,9 @@
+### 2024年09月14日发布——HBuilderX（4.27.2024091308-alpha）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.27.2024091308-alpha）版本生成本地打包App资源。
+* 更新 SoLoader SDK 为 0.10.5 版，解决因 SoLoader 版本低可能无法通过 GooglePlay 审核的问题 [详情](https://ask.dcloud.net.cn/question/197371)
+* 修复 合规检测可能报 `com.taobao.weex SDK 收集设备“AndroidID”` 的Bug [详情](https://ask.dcloud.net.cn/question/197538)
+
 ### 2024年08月23日发布——HBuilderX（4.26.2024082213-alpha）
 
 * 更新uni-app离线打包支持，需使用HBuilderX（4.26.2024082213-alpha）版本生成本地打包App资源。
