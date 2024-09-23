@@ -28,14 +28,14 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2024年09月13日发布——HBuilderX（4.27.2024091308-alpha）
+### 2024年09月21日发布——HBuilderX（4.28.2024092105-alpha）
 
-[和彩云，提取码: s6mD](https://caiyun.139.com/m/i?115CnoLhjqWug)
+[和彩云，提取码: 4RUw](https://caiyun.139.com/m/i?115CemTKEckt9)
 
-[百度网盘，提取码: izgx](https://pan.baidu.com/s/1Pd85wZBtT-Ks2u4W9X1HpQ?pwd=izgx)
+[百度网盘，提取码: 525j](https://pan.baidu.com/s/1Z0ZzeCKk67i6onzAM7MTLw?pwd=525j)
 
-+ 修复 音频播放 AudioPlayer 在弱网环境下触发 onWaiting 后可能不触发 onPlay 的Bug
+无
 
-[历史版本，提取码: k3uk](https://pan.baidu.com/s/1GMhCuLoxRnfOJIyiWap0wQ?pwd=k3uk)
+[历史版本，提取码: k3uk](https://pan.baidu.com/s/1bdmww-scNJN7K8x1m6PSvA?pwd=2nnr)
 
 [历次更新说明](update_history_iOS_alpha.md)

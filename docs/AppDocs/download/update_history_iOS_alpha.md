@@ -1,5 +1,9 @@
 ## Alpha版历次更新说明
 
+## 4.27.2024091308-alpha
+
++ 修复 音频播放 AudioPlayer 在弱网环境下触发 onWaiting 后可能不触发 onPlay 的Bug
+
 ## 4.26.2024082213-alpha
 
 + 更新 云端打包环境 XCode 为 15.4 版、iOS SDK 为 17.5 版
