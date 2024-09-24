@@ -1,4 +1,4 @@
-> 此文档适用于 HBuilderX 4.27、uni-app cli 4.27 及之前的版本，4.28 及之后的版本请参考：[鸿蒙离线集成](./harmony.md)
+> 此文档适用于 uni-app 4.31 之前的版本，4.31 及之后的版本请参考：[配置鸿蒙原生项目](./harmony.md)
 
 ## 配置鸿蒙原生项目
 
@@ -18,11 +18,11 @@
 }
 ```
 
-### HBuilderX 4.27 版本
+### HBuilderX 4.27 及之后的版本
 
 直接使用 HBuilderX 发行菜单的`App-harmony本地打包`即可得到完整的鸿蒙项目
 
-### uni-app cli 4.27 版本
+### uni-app cli 4.27 及之后的版本
 
 1. 下载 uni-app 鸿蒙离线 SDK template-1.3.7.tgz [下载地址](https://web-ext-storage.dcloud.net.cn/uni-app/harmony/zip/template-1.3.7.tgz)
 
