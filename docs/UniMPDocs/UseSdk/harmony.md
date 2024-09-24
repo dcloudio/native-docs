@@ -1,6 +1,6 @@
 ## 开发环境
 
-- DevEco-Studio 5.0.3.400 以上 [下载地址](https://developer.huawei.com/consumer/cn/download/)
+- DevEco-Studio 5.0.3.800 以上 [下载地址](https://developer.huawei.com/consumer/cn/download/)
 - 鸿蒙系统版本 API 12 以上 （DevEco-Studio有内置鸿蒙模拟器）
 - HBuilderX-alpha-4.27+ [下载地址（即将发布）](https://www.dcloud.io/hbuilderx.html)
 - 下载uni小程序 SDK [详情](/UniMPDocs/SDKDownload/harmony.md)
