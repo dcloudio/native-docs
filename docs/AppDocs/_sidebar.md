@@ -5,7 +5,7 @@
   - [鸿蒙原生工程配置](usesdk/harmony-v1.md)
 - 模块及三方 SDK 配置
   - Android 模块配置
-  - [Geolocation（定位）](usemodule/androidModuleConfig/geolocation.md)
+    - [Geolocation（定位）](usemodule/androidModuleConfig/geolocation.md)
     - [Push（消息推送）](usemodule/androidModuleConfig/push.md)
     - [Share（分享）](usemodule/androidModuleConfig/share.md)
     - [Oauth（登录鉴权）](usemodule/androidModuleConfig/oauth.md)
@@ -32,7 +32,6 @@
     - [uni-AD](usemodule/iOSModuleConfig/uniad.md)
     - [iOS UIWebview](usemodule/iOSModuleConfig/uiwebview.md)
     - [第三方 SDK 依赖说明](usemodule/iOSModuleConfig/dependentLibrary.md)
-  - [鸿蒙模块配置](usemodule/harmonyModuleConfig/common.md)
 - 导入 App 资源
   - [导出 App 资源](importfeproject/export.md)
   - [Android 导入 App 资源](importfeproject/android.md)
