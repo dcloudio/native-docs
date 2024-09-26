@@ -13,15 +13,21 @@
 
 ## iOS 离线SDK - 正式版
 
-### 2024年07月22日发布——HBuilderX（4.24.2024072208）
+### 2024年09月25日发布——HBuilderX（4.28.2024092502）
 
-[和彩云，提取码: 0eDA](https://caiyun.139.com/m/i?115Cenj3eqskd)
+[和彩云，提取码: 6nto](https://caiyun.139.com/m/i?115ColmfJ4QM8)
 
-[百度网盘，提取码: 3ac9](https://pan.baidu.com/s/1YKAH9dgKFx-5SstAUx-Q1g?pwd=3ac9)
+[百度网盘，提取码: 127g](https://pan.baidu.com/s/1isGHOqN_vIE38-V8RgsNkQ?pwd=127g)
 
-+ 修复 uni.chooseLocation 页面获取当前位置报错的Bug[详情](https://ask.dcloud.net.cn/question/195066)
++ 更新 云端打包环境 XCode 为 15.4 版、iOS SDK 为 17.5 版
++ 更新 uni-AD模块 穿山甲&Gromore SDK 为 6.4.0.1 版
++ 修复 nvue map 组件使用 v-if 指令设置为 false 时没有及时销毁原生地图实例的Bug
++ 修复 nvue map 组件使用 google 地图时 circles 无法删除的Bug [详情](https://ask.dcloud.net.cn/question/195622)
++ 修复 nvue web-view 组件在某些情况可能会显示 js 源码的Bug [详情](https://ask.dcloud.net.cn/question/194214)
++ 修复 音频播放 AudioPlayer 被其他三方中止播放时没有回调 pause 事件的Bug
++ 修复 音频播放 AudioPlayer 在弱网环境下触发 onWaiting 后可能不触发 onPlay 的Bug
 
-[历史版本，提取码: rqhr](https://pan.baidu.com/s/1CvmDywodH7y48dI_KIhmVA?pwd=rqhr)
+[历史版本，提取码: vfk6](https://pan.baidu.com/s/1VSv4FG4pQPFd2UuOpKM8hw?pwd=vfk6)
 
 [历次更新日志](update_history_iOS_release.md)
 
