@@ -1,3 +1,8 @@
+### 2024年07月23日发布——HBuilderX（4.24.2024072208）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.24.2024072208）版本生成本地打包App资源。
+* 修复 uni.chooseLocation 页面获取当前位置报错的Bug [详情](https://ask.dcloud.net.cn/question/195066)
+
 ### 2024年07月10日发布——HBuilderX（4.23.2024070804）
 
 * 更新uni-app离线打包支持，需使用HBuilderX（4.23.2024070804）版本生成本地打包App资源。
