@@ -11,23 +11,22 @@
 
 **⚠️注意：如果点击无法下载，可右键点击该链接->选择"链接存储为.."进行下载。**
 
-### 2024年09月03日发布
+### 2024年10月08日发布
 
+#### SDK 4.29 版本
 
-#### SDK 4.24 版本
-
-[点击下载SDK-Android@4.24.zip](https://web-ext-storage.dcloud.net.cn/unimpsdk/android/SDK-Android@4.24-20240903.zip)
+[点击下载SDK-Android@4.29.zip](https://web-ext-storage.dcloud.net.cn/unimpsdk/android/SDK-Android@4.29-20241008.zip)
 
 #### 更新日志
 
-+ 其他更新 [详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.24.2024072208.html)
++ 其他更新 [详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.29.2024093009.html)
 
 
 ## 历史版本
 > 历史版本仅提供上个正式版本的 SDK 下载
 
 #### 下载地址
-链接: [https://pan.baidu.com/s/18bjaKjiVb7C-JvOGDbKz0Q?pwd=hrig](https://pan.baidu.com/s/18bjaKjiVb7C-JvOGDbKz0Q?pwd=hrig )  密码: hrig
+链接: [https://pan.baidu.com/s/1hAF-dAonV1Z-TYheyS_bhQ?pwd=dqa6](https://pan.baidu.com/s/1hAF-dAonV1Z-TYheyS_bhQ?pwd=dqa6)  密码: dqa6
 
 
 ## 升级SDK注意事项
