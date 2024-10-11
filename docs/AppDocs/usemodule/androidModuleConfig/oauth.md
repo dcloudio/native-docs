@@ -342,6 +342,7 @@ facebook_app_id 和  fb_login_protocol_scheme
 ```xml
 <string name="facebook_app_id">xxxxxxxxxxxxxxxx</string>
 <string name="fb_login_protocol_scheme">fbxxxxxxxxxxxxxxxx</string>
+<string name="facebook_client_token">xxxxxxxxxxxxxxx</string>
 ```
 
 **dcloud_properties.xml需要添加如下代码**
@@ -361,7 +362,11 @@ dcloud_properties.xml文件在assets/data目录下
 ```js
 dependencies {
     ...
-    implementation 'com.facebook.android:facebook-login:12.0.0'
+    implementation 'com.facebook.android:facebook-login:17.0.2'
 }
 ```
+
+::: warning 注意事项
+- Android端在4.31版本后Facebook登录SDK默认携带`com.google.android.gms.permission.AD_ID`权限，如未使用广告相关功能在GooglePlay上架时会遇到审核问题，需要手动删除掉此权限，[删除权限文档](https://uniapp.dcloud.net.cn/tutorial/app-nativeresource-android.html#removepermissions)。
+:::
 
