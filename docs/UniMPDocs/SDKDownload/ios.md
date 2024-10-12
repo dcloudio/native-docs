@@ -13,10 +13,10 @@
 
 ## 更新日志
 
-#### SDK 4.24
-[点击下载 UniMP_iOS_SDK](https://web-ext-storage.dcloud.net.cn/unimpsdk/ios/UniMPSDK_iOS@4.24.zip)
+#### SDK 4.29
+[点击下载 UniMP_iOS_SDK](https://web-ext-storage.dcloud.net.cn/unimpsdk/ios/UniMPSDK_iOS@4.29.zip)
 
-+ [其他更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.24.2024072208.html)
++ [更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.29.2024093009.html)
 
 
 
@@ -25,6 +25,9 @@
 
 #### 下载地址
 链接: [https://pan.baidu.com/s/1UCsDFTc7IdhgCarPmuGHaQ](https://pan.baidu.com/s/1UCsDFTc7IdhgCarPmuGHaQ)  密码: edh1
+
+#### SDK 4.24
++ [其他更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.24.2024072208.html)
 
 #### SDK 4.15
 + 修改逻辑小程序SDK环境不清理 tmp 目录
