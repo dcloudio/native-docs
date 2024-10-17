@@ -35,6 +35,7 @@
 * 扩展原生能力
   * [Android 扩展教程](UniMPDocs/Extension/android.md)
   * [iOS 扩展教程](UniMPDocs/Extension/ios.md)
+  * [HarmonyOS 扩展教程](UniMPDocs/Extension/harmony.md)
 * 下载
   * [Android SDK 下载](UniMPDocs/SDKDownload/android.md)
   * [iOS SDK 下载](UniMPDocs/SDKDownload/ios.md)
