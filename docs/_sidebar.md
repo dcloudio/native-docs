@@ -10,6 +10,7 @@
 * API 参考手册
   * [Android API V2版本参考手册](UniMPDocs/API/android-v2.md)
   * [iOS API 参考手册](UniMPDocs/API/ios.md)
+  * [HarmonyOS API 参考手册](UniMPDocs/API/harmony.md)
 * 内置功能模块集成
   * [Android 集成教程](UniMPDocs/UseModule/android/android.md)
     * [Share（分享）](UniMPDocs/UseModule/android/share.md)
