@@ -106,3 +106,42 @@ dependencies {
 <uses-permission android:name="android.permission.READ_LOGS"/>
 <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
 ```
+
+## 腾讯定位
+
+### 需要拷贝的文件
+
+**需要引入工程的jar/aar文件**
+
+需要将以下jar/aar文件放到工程的libs目录下
+
+| 路径 | 文件 | 
+| :-------: | :-------: |
+| SDK\libs | uni-getLocation-tencent-uni1-release.aar|
+
+### 通过gradle集成腾讯定位SDK
+
+在主工程的build.gradle文件配置dependencies
+
+```
+android {
+	xxxxxxxx
+	defaultConfig {
+		xxxxxxxx
+	}
+}
+dependencies {
+	xxxxxxxx
+	implementation('com.tencent.map.geolocation:TencentLocationSdk-openplatform:xxx')
+}
+```
+
+**注意事项：**
++ xxx是腾讯定位版本号
+
+**application节点下配置如下代码**
+
+```
+<meta-data android:name="TencentMapSDK" android:value="您申请的腾讯定位App Key"/>
+
+```
