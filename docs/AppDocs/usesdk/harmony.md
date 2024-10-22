@@ -13,7 +13,7 @@
 4. 打开鸿蒙项目文件 `/entry/src/main/ets/entryability/EntryAbility.ets`，增加 uni-app sdk 初始化逻辑。
 
 ```ts
-import { UniEntryAbility, uni } from "@dcloudio/uni-app-runtime";
+import { UniEntryAbility } from "@dcloudio/uni-app-runtime";
 import { initUniModules } from "../uni_modules/index.generated";
 import BuildProfile from "BuildProfile";
 

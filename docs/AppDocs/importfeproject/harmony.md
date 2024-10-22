@@ -10,7 +10,7 @@
 
 ![](https://web-ext-storage.dcloud.net.cn/uni-app/harmony/dev/20240904152004.jpg)
 
-2. 将 uni_modules 文件部署到鸿蒙工程内
+2. 将 uts api 对应的 uni_modules 文件部署到鸿蒙工程内
 
 移动`/resource/uni_modules`目录下的 uts api 模块目录到鸿蒙项目`/uni_modules`目录
 
@@ -50,6 +50,6 @@ moduleName 是在 packageName 的基础上生成的，移除@符号，将/替换
 }
 ```
 
-5. 将小程序打包出的资源（cli 项目使用 npm run build:app-harmony 生成）拷贝到`/entry/src/main/resources/resfile/apps/HBuilder`目录（**注意是 resfile 不是 rawfile**）。
+5. 将小程序打包出的资源（cli 项目使用 npm run build:app-harmony 生成）拷贝到`/entry/src/main/resources/resfile/apps/HBuilder`目录（**注意是 resfile 不是 rawfile，如果没有此目录需手动创建**）。
 
 ![](https://web-ext-storage.dcloud.net.cn/uni-app/harmony/dev/20240914143649.jpg)
