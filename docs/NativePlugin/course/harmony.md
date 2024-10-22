@@ -1,0 +1,1 @@
+推荐使用UTS插件开发鸿蒙原生能力，参考[uts插件开发](https://doc.dcloud.net.cn/uni-app-x/plugin/uts-plugin.html)
