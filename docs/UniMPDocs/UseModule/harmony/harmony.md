@@ -1,0 +1,1 @@
+参考：[鸿蒙模块集成](../../../AppDocs/usemodule/harmonyModuleConfig/common.md)
