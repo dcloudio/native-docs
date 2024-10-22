@@ -112,6 +112,17 @@ Package name作为应用标志，涉及申请第三方平台账号，一般情�
 
 	建议将targetSdkVersion设置为30或以上。
 	
+	**
+	注意：如果targetSdkVersion设置为34时，需要在build.gradle的android节点下新增以下内容：
+	```
+	packagingOptions {
+		jniLibs {
+			useLegacyPackaging true
+		}
+	}
+	```
+	**
+	
 	App离线SDK minSdkVersion最低支持21，小于21在部分5.0以下机型上将无法正常使用。
 	
 	完整版build.gradle可参考如下内容。

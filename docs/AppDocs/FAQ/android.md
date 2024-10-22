@@ -1,3 +1,15 @@
+### 当设置targetSdkVersion为34时，上架 google play 应用白屏
+
+如果targetSdkVersion设置为34时，需要在build.gradle的android节点下新增以下内容：
+
+```groovy
+packagingOptions {
+	jniLibs {
+		useLegacyPackaging true
+	}
+}
+```
+
 ### 上架 google play 提示：SoLoader SDK 版本有问题
 
 需要在主模块的build.gradle的dependencies节点中添加SoLoader的依赖。参考代码：
