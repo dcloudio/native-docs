@@ -33,7 +33,7 @@
     - [iOS UIWebview](usemodule/iOSModuleConfig/uiwebview.md)
     - [第三方 SDK 依赖说明](usemodule/iOSModuleConfig/dependentLibrary.md)
   - [鸿蒙模块配置](usemodule/harmonyModuleConfig/common.md)
-    - [Push（消息推送）](usemodule/harmonyModuleConfig/push.md)
+    <!-- - [Push（消息推送）](usemodule/harmonyModuleConfig/push.md) -->
     - [Oauth（登录鉴权）](usemodule/harmonyModuleConfig/oauth.md)
     - [Map（地图）](usemodule/harmonyModuleConfig/map.md)
     - [Payment（支付）](usemodule/harmonyModuleConfig/pay.md)
