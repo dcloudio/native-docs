@@ -11,13 +11,32 @@
 ```json
 "@uni_modules/uni-push": "1.0.1"
 ```
+#### 配置参数
+
+在项目模块级别下的src/main/module.json5文件中，新增metadata并配置`GETUI_APPID`和`client_id`，如下所示：
+```json
+{
+  "module": {
+     "metadata": [
+      {
+        "name": "GETUI_APPID",
+        "value": "AppID信息"
+      },
+      {
+        "name": "client_id",
+        "value": "在华为"
+      }
+     ]
+  }
+}
+```
 
 ### 注册模块
 
 在uni_modules入口文件`index.generated.ets`内注册uni-push api。
 
 ```typescript
-import { registerUniProvider, uni } from "@dcloudio/uni-app-runtime";
+import { uni } from "@dcloudio/uni-app-runtime";
 import { getPushClientId,onPushMessage,offPushMessage,createPushMessage,setAppBadgeNumber } from '@uni_modules/uni-push'
 
 export function initUniModules() {
