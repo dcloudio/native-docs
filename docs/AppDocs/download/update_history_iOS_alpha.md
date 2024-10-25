@@ -1,5 +1,9 @@
 ## Alpha版历次更新说明
 
+## 4.28.2024092105-alpha
+
+无
+
 ## 4.27.2024091308-alpha
 
 + 修复 音频播放 AudioPlayer 在弱网环境下触发 onWaiting 后可能不触发 onPlay 的Bug
