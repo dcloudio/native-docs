@@ -20,15 +20,15 @@
 | ZXing ||Barcode/对应的库 libDCUniZXing.a 源码已修改|
 |Google登录|v7.1.0|Oauth/Google|
 |Facebook登录|v17.0.0|Oauth/Facebook|
-|快手|v3.3.65|UniAD/快手|
-|快手内容联盟|v3.3.61|UniAD/快手内容联盟|
-|优量汇|v4.14.76|UniAD/优量汇|
-|穿山甲|v6.4.0.1|UniAD/穿山甲|
-|穿山甲Gromore|v6.4.0.1|UniAD/穿山甲Gromore|
-|Sigmob|v4.15.3|UniAD/Sigmob|
-|百度百青藤|v5.352|UniAD/百度|
-|Google AdMob|v11.2.0|UniAD/AdMob|
-|Pangle|v5.5.0.4|UniAD/Pangle|
+|快手|v3.3.69|UniAD/快手|
+|快手内容联盟|v3.3.69|UniAD/快手内容联盟|
+|优量汇|v4.15.10|UniAD/优量汇|
+|穿山甲|v6.4.1.0|UniAD/穿山甲|
+|穿山甲Gromore|v6.4.1.0|UniAD/穿山甲Gromore|
+|Sigmob|v4.15.5|UniAD/Sigmob|
+|百度百青藤|v5.371|UniAD/百度|
+|Google AdMob|v11.10.0|UniAD/AdMob|
+|Pangle|v6.2.0.8|UniAD/Pangle|
 |Paypal支付|v1.2.0|Payment/Paypal|
 |Stripe支付|v23.18.2|Payment/Stripe|
 |个推|v2.7.4.2|Push/UniPush|
