@@ -111,6 +111,8 @@ dependencies {
 
 ### 需要拷贝的文件
 
+腾讯定位依赖于UTS基础模块，请先集成[UTS基础模块](/AppDocs/usemodule/androidModuleConfig/uts.md)。
+
 **需要引入工程的jar/aar文件**
 
 需要将以下jar/aar文件放到工程的libs目录下

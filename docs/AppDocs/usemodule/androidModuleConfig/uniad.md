@@ -339,6 +339,46 @@ public class WXEntryActivity extends AbsWXCallbackActivity {
 	</intent-filter>
 </activity>
 ```
+
+## 章鱼
+
+### 库文件配置
+
+将以下文件放入工程的libs目录下
+
+|路径 | 文件名|
+|:- | :-| 
+|SDK/libs| ads-release.aar、octopus_ad_sdk_XXXX.aar、uniad-zy-release.aar|
+
+## 倍孜
+
+### 库文件配置
+
+将以下文件放入工程的libs目录下
+
+|路径 | 文件名|
+|:- | :-| 
+|SDK/libs| ads-release.aar、beizi_ad_sdk_3.5.0.11.aar、beizi_fusion_sdk_4.90.4.11.aar、uniad_bz_adapter_4.90.4.0.aar|
+
+## 聚力阅盟
+
+### 库文件配置
+
+将以下文件放入工程的libs目录下
+
+|路径		| 文件名						|
+|:-			| :-						|
+|SDK/libs	| YmDCloudymSdk20240617.aar	|
+
+## 泛连
+
+### 库文件配置
+
+将以下文件放入工程的libs目录下
+
+|路径		| 文件名																			|
+|:-			| :-																			|
+|SDK/libs	| ads-release.aar、Funlink_2.7.9_release.aar、Funlink_adapter_uniad_2.7.9.aar	|
 <!--
 ## 360广告
 
