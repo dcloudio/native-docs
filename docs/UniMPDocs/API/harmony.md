@@ -58,6 +58,8 @@ interface IOpenUniMPConfig {
   showCapsuleButton?: boolean
   capsuleMenuActionSheetItems?: ICapsuleMenuActionSheetItem[]
   capsuleButtonStyle?: ICapsuleStyle
+  redirectPath?: string
+  extraData?: Object // 传递给小程序的额外数据，小程序中onLaunch，uni.getLaunchOptionsSync可以获取
 }
 
 export interface IUniMP {
