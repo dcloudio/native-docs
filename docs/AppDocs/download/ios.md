@@ -29,24 +29,15 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2024年10月24日发布——HBuilderX（4.31.2024102414-alpha）
+### 2024年11月01日发布——HBuilderX（4.32.2024110103-alpha）
 
-[和彩云，提取码: y4nR](https://caiyun.139.com/m/i?115CnS3e5coLw)
+[和彩云，提取码: tLos](https://caiyun.139.com/m/i?115CnRW2CrmgN)
 
-[百度网盘，提取码: 3jf2](https://pan.baidu.com/s/1xuUc8LhPsaPVTl2zjNFJeg?pwd=3jf2)
+[百度网盘，提取码: ku1w](https://pan.baidu.com/s/11i6DcmsrezpQnbr8p886Sg?pwd=ku1w)
 
-+ 新增 API uni.getLocation 支持腾讯定位 [详情](https://uniapp.dcloud.net.cn/tutorial/app-geolocation.html#tencent)
-+ 新增 地图组件、chooseLocation、openLocation 支持使用腾讯地图 [详情](https://uniapp.dcloud.net.cn/component/map.html)
-+ 新增 uni-AD模块 国外广告 支持 Meta、Unity、Liftoff、inmobi、IronSource、Mintegral 等渠道（暂未开放，有需求的开发者在uniad的im群中申请）
-+ 新增 uni-AD模块 支持 章鱼广告联盟 渠道
-+ 更新 uni-AD模块 腾讯优量汇SDK为 4.15.10 版；快手广告和快手内容联盟SDK为 3.3.69 版；穿山甲&GroMore SDK为 6.4.1.0 版；Sigmob广告联盟SDK为 4.15.5 版；百度百青藤广告SDK为 5.371 版；Google AdMob SDK为 11.10.0 版；Pangle SDK为 6.2.0.8 版
-+ 修复 iPhone 16 设备无法获取手机型号的Bug
-+ 修复 iOS 18 系统调用拨打电话等API失败的Bug [详情](https://ask.dcloud.net.cn/question/198814)
-+ 修复 swiper-item个数动态减少后渲染和交互异常的Bug [详情](https://ask.dcloud.net.cn/question/175252)
-+ 修复 page-meta设置font-root-size不生效的Bug [详情](https://github.com/dcloudio/uni-app/issues/5088)
-+ 修复 4.25版本引发的 vue3项目 页面组件setup情况下子组件无法通过$root.$scope获取getAppWebview的Bug [详情](https://ask.dcloud.net.cn/question/199111)
-+ 修复 音频播放 AudioPlayer 在 iOS16 及以下系统断开耳机时声音暂停了但没有回调 onPause 事件的Bug
+* 修复 4.31版本引发的 rpx 渲染异常的Bug [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=11253)
+* 修复 4.31版本引发的 vue 和 nvue 页面混合项目路由跳转异常问题 [详情](https://ask.dcloud.net.cn/question/200528)
 
-[历史版本，提取码: e6gz](https://pan.baidu.com/s/1DsunwTaPNSJpPWJkycRB1w?pwd=e6gz)
+[历史版本，提取码: zjzs](https://pan.baidu.com/s/1MlCmUmfhcGvt3lC8EITaoQ?pwd=zjzs)
 
 [历次更新说明](update_history_iOS_alpha.md)
