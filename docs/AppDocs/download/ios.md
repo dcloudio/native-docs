@@ -29,15 +29,14 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2024年11月01日发布——HBuilderX（4.32.2024110103-alpha）
+### 2024年11月17日发布——HBuilderX（4.33.2024111702-alpha）
 
-[和彩云，提取码: tLos](https://caiyun.139.com/m/i?115CnRW2CrmgN)
+[和彩云，提取码: 8zNS](https://caiyun.139.com/m/i?115CnQo6OHJas)
 
-[百度网盘，提取码: ku1w](https://pan.baidu.com/s/11i6DcmsrezpQnbr8p886Sg?pwd=ku1w)
+[百度网盘，提取码: t6ji](https://pan.baidu.com/s/1VOWU37_Do0gdMuplNcUucA?pwd=t6ji)
 
-* 修复 4.31版本引发的 rpx 渲染异常的Bug [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=11253)
-* 修复 4.31版本引发的 vue 和 nvue 页面混合项目路由跳转异常问题 [详情](https://ask.dcloud.net.cn/question/200528)
+* 修复 视频选择开启压缩后在iphone16设备上无法触发回调的Bug [详情](https://ask.dcloud.net.cn/question/199797)
 
-[历史版本，提取码: zjzs](https://pan.baidu.com/s/1MlCmUmfhcGvt3lC8EITaoQ?pwd=zjzs)
+[历史版本，提取码: rie8](https://pan.baidu.com/s/1RxpQ_0NWKZbmiwiVrWMszw?pwd=rie8)
 
 [历次更新说明](update_history_iOS_alpha.md)
