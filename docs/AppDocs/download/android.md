@@ -18,14 +18,13 @@
 
 ## Android 离线SDK - Alpha版
 
-### 2024年11月02日发布——HBuilderX（4.32.2024110103-alpha）
+### 2024年11月18日发布——HBuilderX（4.33.2024111702-alpha）
 
 [百度云](https://pan.baidu.com/s/1IQDhk2MhPf8AG9eXxfnGew?pwd=929t) ，提取码: 929t
 
 [和彩云](https://caiyun.139.com/m/i?115CnrGjAyY22)，提取码: QNcU
 
-* 更新uni-app离线打包支持，需使用HBuilderX（4.32.2024110103-alpha）版本生成本地打包App资源。
-* 修复 4.31版本引发的 调用 uni.previewImage 闪退的Bug [详情](https://ask.dcloud.net.cn/question/200452)
+* 更新uni-app离线打包支持，需使用HBuilderX（4.33.2024111702-alpha）版本生成本地打包App资源。
 
 [历史版本](https://pan.baidu.com/s/1KtOCtMZJSgfAayHNjTpdTg?pwd=4hvi)
 
