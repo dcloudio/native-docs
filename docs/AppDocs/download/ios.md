@@ -29,14 +29,14 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2024年11月17日发布——HBuilderX（4.33.2024111702-alpha）
+### 2024年11月20日发布——HBuilderX（4.34.2024112020-alpha）
 
-[和彩云，提取码: 8zNS](https://caiyun.139.com/m/i?115CnQo6OHJas)
+[和彩云，提取码: 9hOA](https://caiyun.139.com/m/i?115Co4VnQaB1M)
 
-[百度网盘，提取码: t6ji](https://pan.baidu.com/s/1VOWU37_Do0gdMuplNcUucA?pwd=t6ji)
+[百度网盘，提取码: i381]( https://pan.baidu.com/s/1jJzEoWPy2VYIOXeFO-LikA?pwd=i381)
 
-* 修复 视频选择开启压缩后在iphone16设备上无法触发回调的Bug [详情](https://ask.dcloud.net.cn/question/199797)
+无
 
-[历史版本，提取码: rie8](https://pan.baidu.com/s/1RxpQ_0NWKZbmiwiVrWMszw?pwd=rie8)
+[历史版本，提取码: 421h](https://pan.baidu.com/s/1v3LFHQ4ySQeOyzSW9EvoxA?pwd=421h)
 
 [历次更新说明](update_history_iOS_alpha.md)
