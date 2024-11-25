@@ -1,5 +1,9 @@
 ## Alpha版历次更新说明
 
+## 4.34.2024112020-alpha
+
+无
+
 ## 4.33.2024111702-alpha
 
 + 修复 视频选择开启压缩后在iphone16设备上无法触发回调的Bug [详情](https://ask.dcloud.net.cn/question/199797)
