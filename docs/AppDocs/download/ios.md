@@ -43,9 +43,9 @@
 
 ### 2024年11月26日发布——HBuilderX（4.36.2024112612-alpha）
 
-[和彩云，提取码: aQ3E](https://caiyun.139.com/m/i?115Co4JJsmKI4)
+[和彩云，提取码: Tfag](https://caiyun.139.com/m/i?115CeOiBhxc79)
 
-[百度网盘，提取码: vkd7](https://pan.baidu.com/s/15EuNNa6y9jlCRQyzrD6t5Q?pwd=vkd7)
+[百度网盘，提取码: 372x](https://pan.baidu.com/s/1iTGDmwBkyqMoTIpwpIikEg?pwd=372x)
 
 无
 
