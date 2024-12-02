@@ -15,9 +15,9 @@
 
 ### 2024年11月28日发布——HBuilderX（4.36.2024112817）
 
-[和彩云，提取码: i6i9](https://caiyun.139.com/m/i?115CeiiAJxFdD)
+[和彩云，提取码: Cgtk](https://caiyun.139.com/m/i?115CeOcamifOA)
 
-[百度网盘，提取码: drxh](https://pan.baidu.com/s/1vd9N3kdxbLpL8WdbaCyY3Q?pwd=drxh)
+[百度网盘，提取码: nxtp](https://pan.baidu.com/s/1FbaN3XzULDPY6yqhr5oedQ?pwd=nxtp)
 
 * 更新 uni-AD模块 腾讯优量汇SDK为 4.15.10 版；快手广告和快手内容联盟SDK为 3.3.69 版；穿山甲&GroMore SDK为 6.4.1.0 版；Sigmob广告联盟SDK为 4.15.5 版；百度百青藤广告SDK iOS为 5.371 版；Google AdMob SDK 为 11.10.0 版；Pangle SDK为 6.2.0.8 版
 * 新增 uni-AD模块 支持 章鱼广告联盟 渠道
@@ -43,9 +43,9 @@
 
 ### 2024年11月26日发布——HBuilderX（4.36.2024112612-alpha）
 
-[和彩云，提取码: Tfag](https://caiyun.139.com/m/i?115CeOiBhxc79)
+[和彩云，提取码: YgSE](https://caiyun.139.com/m/i?115CnQG02AfO7)
 
-[百度网盘，提取码: 372x](https://pan.baidu.com/s/1iTGDmwBkyqMoTIpwpIikEg?pwd=372x)
+[百度网盘，提取码: 437m](https://pan.baidu.com/s/1E24MGz_F8NwVktV-6eB1og?pwd=437m)
 
 无
 
