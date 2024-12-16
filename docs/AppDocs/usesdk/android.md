@@ -42,6 +42,8 @@ Package name作为应用标志，涉及申请第三方平台账号，一般情�
 	
 ## 配置工程
 
+注意：从HBuilderX4.41版起，为了适配android 15，需要配置compileSdk 为 35、buildToolsVersion 为 35.0.0、Gradle 为 8.11.1 版、Android Gradle 插件为 8.7.3 版。
+
 1. 基础库配置
 
 	将lib.5plus.base-release.aar、android-gif-drawable-release@1.2.23.aar、uniapp-v8-release.aar、oaid_sdk_1.0.25.aar、install-apk-release.aar和breakpad-build-release.aar拷贝到libs目录下
@@ -131,7 +133,7 @@ Package name作为应用标志，涉及申请第三方平台账号，一般情�
 	apply plugin: 'com.android.application'
 
 	android {
-		compileSdkVersion 29
+		compileSdkVersion 35
 		defaultConfig {
 			applicationId "com.example.myapplication"
 			minSdkVersion 21

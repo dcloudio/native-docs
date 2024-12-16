@@ -1,3 +1,7 @@
+### HBuilderX 4.41版，离线打包报`error: style attribute 'android:attr/windowOptOutEdgeToEdgeEnforcement' not found`
+
+从4.41版起，为了适配android 15，需要配置compileSdk 为 35、buildToolsVersion 为 35.0.0、Gradle 为 8.11.1 版、Android Gradle 插件为 8.7.3 版。
+
 ### 当设置targetSdkVersion为34时，上架 google play 应用白屏
 
 如果targetSdkVersion设置为34时，需要在build.gradle的android节点下新增以下内容：
