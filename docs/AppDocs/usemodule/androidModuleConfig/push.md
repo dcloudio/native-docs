@@ -276,7 +276,7 @@ HBuilder X 3.0.7及以上版本uniPush更新了华为推送，新版本需要添
 		}
 		dependencies {
 			// 增加agcp配置。
-			classpath 'com.huawei.agconnect:agcp:1.6.0.300'
+			classpath 'com.huawei.agconnect:agcp:1.9.1.301'
 		}
 	}
 	allprojects {
@@ -308,7 +308,7 @@ HBuilder X 3.0.7及以上版本uniPush更新了华为推送，新版本需要添
 	
 	```
 	dependencies {
-		implementation 'com.huawei.hms:push:6.5.0.300'
+		implementation 'com.huawei.hms:push:6.11.0.300'
 	}
 	```
     HBuilderX 3.99及以上版本，仓储依赖应为：
