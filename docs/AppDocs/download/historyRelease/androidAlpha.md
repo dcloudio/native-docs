@@ -1,3 +1,15 @@
+### 2024年12月13日发布——HBuilderX（4.42.2024121808-alpha）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.42.2024121808-alpha）版本生成本地打包App资源。
+
+### 2024年12月13日发布——HBuilderX（4.41.2024121203-alpha）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.41.2024121203-alpha）版本生成本地打包App资源。
+* 更新 uni-AD模块 泛连广告SDK为 2.8.1 版
+* 更新 一键登录使用的个验SDK为 3.2.0.0 版，修复安全检测报`receiver导出`风险问题 [详情](https://ask.dcloud.net.cn/question/202586)
+* 更新打包环境 compileSdk 为 35、buildToolsVersion 为 35.0.0、Gradle 为 8.11.1 版、Android Gradle 插件为 8.7.3 版 [文档](https://uniapp.dcloud.net.cn/tutorial/app-env.html#android%E5%B9%B3%E5%8F%B0%E4%BA%91%E7%AB%AF%E6%89%93%E5%8C%85%E7%8E%AF%E5%A2%83)
+* 修复 配置 targetSdkVersion 为 35 后在安卓15设备页面底部内容可能会被系统按键导航栏盖住的Bug [详情](https://ask.dcloud.net.cn/question/202585)
+
 ### 2024年11月27日发布——HBuilderX（4.36.2024112612-alpha）
 
 * 更新uni-app离线打包支持，需使用HBuilderX（4.36.2024112612-alpha）版本生成本地打包App资源。
