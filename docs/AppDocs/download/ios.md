@@ -41,14 +41,14 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2024年12月18日发布——HBuilderX（4.42.2024121808-alpha）
+### 2024年12月24日发布——HBuilderX（4.43.2024122419-alpha）
 
-[和彩云，提取码: 9M44](https://caiyun.139.com/m/i?115CoV6xxMpKi)
+[和彩云，提取码: ozCi](https://caiyun.139.com/m/i?115CnWxxXX6sC)
 
-[百度网盘，提取码: 7bna](https://pan.baidu.com/s/19rcg8XyDx4hFINKwazaEGQ?pwd=7bna)
+[百度网盘，提取码: cgbq](https://pan.baidu.com/s/1CCuCxg5d47liD8y7GzPZNw?pwd=cgbq)
 
 无
 
-[历史版本，提取码: wccy](https://pan.baidu.com/s/1YEyKUMYx9v0anvPTxLdqZw?pwd=wccy)
+[历史版本，提取码: sgkd](https://pan.baidu.com/s/1PKx8smDuokuQ12Bkn5mHww?pwd=sgkd)
 
 [历次更新说明](update_history_iOS_alpha.md)
