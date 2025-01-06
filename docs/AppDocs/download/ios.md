@@ -13,15 +13,15 @@
 
 ## iOS 离线SDK - 正式版
 
-### 2024年12月31日发布——HBuilderX（4.44.2024123110）
+### 2025年01月05日发布——HBuilderX（4.45.2025010502）
 
-[和彩云，提取码: iFX5](https://caiyun.139.com/m/i?115CnqeZzBCb9)
+[和彩云，提取码: vn6f](https://caiyun.139.com/m/i?115CoUSY8h5eI)
 
-[百度网盘，提取码: qtcf](https://pan.baidu.com/s/1hg_q0NqOBMbI--vvB-3VYw?pwd=qtcf)
+[百度网盘，提取码: w6ux](https://pan.baidu.com/s/1GUYodx5qaBuRBHarrNnbpQ?pwd=w6ux)
 
-无
+* 修复 4.41版本引发的 uni-ad 某些场景下开屏广告读取缓存失败导致展示率降低的Bug
 
-[历史版本，提取码: s7bx](https://pan.baidu.com/s/1jux4ru7l9PGhQFtkCQ4_5w?pwd=s7bx)
+[历史版本，提取码: uatp](https://pan.baidu.com/s/19Sn-roj0lo4_FicJ_igAnQ?pwd=uatp)
 
 [历次更新日志](update_history_iOS_release.md)
 
