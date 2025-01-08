@@ -26,8 +26,8 @@
 > 历史版本仅提供上个正式版本的 SDK 下载
 
 #### 下载地址
-链接: [https://pan.baidu.com/s/1hAF-dAonV1Z-TYheyS_bhQ?pwd=dqa6](https://pan.baidu.com/s/1hAF-dAonV1Z-TYheyS_bhQ?pwd=dqa6)  密码: dqa6
 
+链接: [https://pan.baidu.com/s/1kAs7bUHVh2K_cQO8RCmXrA?pwd=6iec](https://pan.baidu.com/s/1kAs7bUHVh2K_cQO8RCmXrA?pwd=6iec) 提取码: 6iec
 
 ## 升级SDK注意事项
 
