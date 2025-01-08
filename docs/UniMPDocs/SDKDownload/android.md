@@ -31,8 +31,8 @@
 
 ## 升级SDK注意事项
 
++ 4.45 版本之后，必须集成的依赖 **androidx.webkit:webkit:1.5.0**，如果未集成此依赖，可能会导致白屏
 + 3.7.3 版本之后，uni-jsframework 修改为内置集成，开发者无需手动处理
-+ 3.6.15 版本之后，为了支持暗黑模式，新增了一个必须集成的依赖 **androidx.webkit:webkit:1.3.0**，如果未集成此依赖，可能会导致白屏
 + 3.5.3 版本之后，新增了一个必须集成的breakpad-build-release.aar，如果未集成此aar会导致项目运行报错
 + 更新proguard.cfg混淆配置，文件在SDK文件夹根目录！
 + 将文档说的4个必须库全部替换更新uniMPSDK-release.aar、uniapp-release.aar、base_oaid_sdk.aar、android-gif-drawable-release@1.xx.aar。其他aar根据之前版本是否集成选择更新替换。
