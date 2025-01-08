@@ -11,15 +11,15 @@
 
 **⚠️注意：如果点击无法下载，可右键点击该链接->选择"链接存储为.."进行下载。**
 
-### 2024年12月17日发布
+### 2025年01月08日发布
 
-#### SDK 4.36 版本
+#### SDK 4.45 版本
 
-[点击下载SDK-Android@4.36.zip](https://web-ext-storage.dcloud.net.cn/unimpsdk/android/SDK-Android@4.36-20241217.zip)
+[点击下载SDK-Android@4.45.zip](https://web-ext-storage.dcloud.net.cn/unimpsdk/android/SDK-Android@4.45-20250107.zip)
 
 #### 更新日志
 
-+ 其他更新 [详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.36.2024112817.html)
++ 其他更新 [详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.45.2025010502.html)
 
 
 ## 历史版本
