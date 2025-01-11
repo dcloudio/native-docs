@@ -1,3 +1,11 @@
+### HBuilderX 4.44版，离线打包白屏或者无法进行页面跳转
+
+HBuilderX 4.44起需要升级webview的版本到1.5.0版本，build.gradle内配置参考：
+
+```
+implementation 'androidx.webkit:webkit:1.5.0'
+```
+
 ### HBuilderX 4.41版，离线打包报`error: style attribute 'android:attr/windowOptOutEdgeToEdgeEnforcement' not found`
 
 从4.41版起，为了适配android 15，需要配置compileSdk 为 35、buildToolsVersion 为 35.0.0、Gradle 为 8.11.1 版、Android Gradle 插件为 8.7.3 版。
