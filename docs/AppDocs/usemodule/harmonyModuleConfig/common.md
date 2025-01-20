@@ -16,3 +16,7 @@
 
 - `index.generated.ets`: 鸿蒙原生工程内的uni_modules入口文件，位于`/entry/src/main/ets/uni_modules/index.generated.ets`
 - `oh-package.json5`: 鸿蒙原生工程内根目录的`/oh-package.json5`文件
+
+### HBuilder X 升级至 `4.51` 后
+
+需要在工程级的 `build-profile.json5` 的 `products` 字段（如果有多项都要配置）中配置 `compatibleSdkVersionStage: "beta6"`
