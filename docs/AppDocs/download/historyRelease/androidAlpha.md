@@ -1,3 +1,8 @@
+### 2025年01月07日发布——HBuilderX（4.45.2025010702-alpha）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.45.2025010702-alpha）版本生成本地打包App资源。
+* 修复 uni-ad 穿山甲&GroMore 静默状态下或在后台运行可能会获取MAC地址的问题
+
 ### 2024年12月25日发布——HBuilderX（4.43.2024122419-alpha）
 
 * 更新uni-app离线打包支持，需使用HBuilderX（4.43.2024122419-alpha）版本生成本地打包App资源。
