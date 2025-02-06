@@ -25,6 +25,9 @@ App离线SDK主要用于`App本地离线打包`及`扩展原生能力`
 
 
 ## 注意
+本SDK仅限于`uni-app`项目使用，`uni-app x`项目请参考以下文档：
+- [uni-app x 原生SDK](https://doc.dcloud.net.cn/uni-app-x/native/)
+
 原 `5+ SDK` 的 `Widget方式集成` 和 `WebView方式集成` 将不再继续维护支持，相关功能已迁移到[uni小程序 SDK](/README.md)，因此建议开发者尽快将应用升级到`uni-app`项目。
 
 `5+ App`项目如需继续使用Widget/Webview方式集成，请参考以下文档：
