@@ -1,5 +1,11 @@
 ## Alpha版历次更新说明
 
+## 4.51.2025012123-alpha
+
+* 更新 uni-AD 快手广告和快手内容联盟SDK 为 3.3.72 版本
+* 修复 iOS 18 系统调用 plus.video.createLivePusher 引起应用崩溃的Bug [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=15199)
+* 修复 uni.chooseLocation 在搭配腾讯定位、腾讯地图使用时，在发行或自定义基座环境下无法获取定位信息的Bug
+
 ## 4.45.2025010702-alpha
 
 无

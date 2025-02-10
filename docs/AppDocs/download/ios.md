@@ -28,16 +28,15 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2025年01月21日发布——HBuilderX（4.51.2025012123-alpha）
+### 2025年02月08日发布——HBuilderX（4.52.2025020807-alpha）
 
-[和彩云，提取码: 8oP9](https://caiyun.139.com/m/i?115CoTRpJhRFk)
+[和彩云，提取码: PNdp](https://caiyun.139.com/m/i?115Co9M43n0IC)
 
-[百度网盘，提取码: 9y7e](https://pan.baidu.com/s/1pK5CJ7Wtyh5x-157xLsu-A?pwd=9y7e)
+[百度网盘，提取码: fqhs](https://pan.baidu.com/s/1E-2Dzalt6HEob0mjUJD-sw?pwd=fqhs)
 
-* 更新 uni-AD 快手广告和快手内容联盟SDK 为 3.3.72 版本
-* 修复 iOS 18 系统调用 plus.video.createLivePusher 引起应用崩溃的Bug [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=15199)
-* 修复 uni.chooseLocation 在搭配腾讯定位、腾讯地图使用时，在发行或自定义基座环境下无法获取定位信息的Bug
+* 新增 uni.chooseMedia [文档](https://uniapp.dcloud.net.cn/api/media/video.html#choosemedia)
+* vue3项目 修复 v-if 在某些情况下子组件不能被正确销毁的Bug [详情](https://ask.dcloud.net.cn/question/205222)
 
-[历史版本，提取码: h8yv](https://pan.baidu.com/s/1UPahRWATudcd2WChBRg3PQ?pwd=h8yv)
+[历史版本，提取码: ucqh](https://pan.baidu.com/s/1gD_-gU1I2HyDiXxC_w0IzQ?pwd=ucqh)
 
 [历次更新说明](update_history_iOS_alpha.md)
