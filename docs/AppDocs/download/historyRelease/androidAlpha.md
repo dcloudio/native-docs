@@ -1,3 +1,9 @@
+### 2025年02月05日发布——HBuilderX（4.51.2025012123-alpha）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.51.2025012123-alpha）版本生成本地打包App资源。
+* 修复 uni.chooseLocation 在搭配腾讯定位、腾讯地图使用时，在发行或自定义基座环境下无法获取定位信息的Bug
+* 更新 uni-ad 腾讯优量汇SDK 为 4.611.1481 版，适配android 15
+
 ### 2025年01月07日发布——HBuilderX（4.45.2025010702-alpha）
 
 * 更新uni-app离线打包支持，需使用HBuilderX（4.45.2025010702-alpha）版本生成本地打包App资源。
