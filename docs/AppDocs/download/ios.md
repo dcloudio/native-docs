@@ -28,15 +28,14 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2025年02月08日发布——HBuilderX（4.52.2025020807-alpha）
+### 2025年02月24日发布——HBuilderX（4.53.2025022409-alpha）
 
-[和彩云，提取码: PNdp](https://caiyun.139.com/m/i?115Co9M43n0IC)
+[和彩云，提取码: PO5o](https://caiyun.139.com/m/i?115CnoRg5Qlw7)
 
-[百度网盘，提取码: fqhs](https://pan.baidu.com/s/1E-2Dzalt6HEob0mjUJD-sw?pwd=fqhs)
+[百度网盘，提取码: xmct](https://pan.baidu.com/s/1ofQlJvRcM2H-AFkJo5Q61g?pwd=xmct)
 
-* 新增 uni.chooseMedia [文档](https://uniapp.dcloud.net.cn/api/media/video.html#choosemedia)
-* vue3项目 修复 v-if 在某些情况下子组件不能被正确销毁的Bug [详情](https://ask.dcloud.net.cn/question/205222)
+无
 
-[历史版本，提取码: ucqh](https://pan.baidu.com/s/1gD_-gU1I2HyDiXxC_w0IzQ?pwd=ucqh)
+[历史版本，提取码: st4b](https://pan.baidu.com/s/1otgwXQvjub7nfRLfPIRZHQ?pwd=st4b)
 
 [历次更新说明](update_history_iOS_alpha.md)

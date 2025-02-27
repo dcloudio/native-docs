@@ -1,5 +1,10 @@
 ## Alpha版历次更新说明
 
+## 4.52.2025020807-alpha
+
+* 新增 uni.chooseMedia [文档](https://uniapp.dcloud.net.cn/api/media/video.html#choosemedia)
+* vue3项目 修复 v-if 在某些情况下子组件不能被正确销毁的Bug [详情](https://ask.dcloud.net.cn/question/205222)
+
 ## 4.51.2025012123-alpha
 
 * 更新 uni-AD 快手广告和快手内容联盟SDK 为 3.3.72 版本
