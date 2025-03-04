@@ -47,12 +47,12 @@ android {
 }
 dependencies {
 	xxxxxxxx
-	implementation('com.amap.api:location:xxx')
+	implementation('com.amap.api:location:6.4.5')
 }
 ```
 
 **注意事项：**
-+ xxx是版本号 版本号通过离线SDK中的demo获取相对应版本
++ 版本号通过离线SDK中的demo获取相对应版本
 + 本地集成的高德定位SDK需要删除相关aar文件 否则会导致sdk冲突
 + 高德定位与高德地图SDK集成冲突 需要注意 如果集成地图无须再配置定位
 
