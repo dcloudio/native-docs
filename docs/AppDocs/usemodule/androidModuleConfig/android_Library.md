@@ -19,8 +19,8 @@
 |个推push				|V3.2.6.0			|HBuilder X V3.3.1	|unipush模块			|
 |百度定位				|V7.5.0				|HBuilder X V2.0.0	|定位模块				|
 |百度地图				|V5.4.1				|HBuilder X V2.0.0	|map模块				|
-|高德定位				|V6.1.0				|HBuilder X V3.6.9	|定位模块				|
-|高德地图				|V9.5.0				|HBuilder X V3.6.9	|map模块				|
+|高德定位				|V6.4.5				|HBuilder X V4.18	|定位模块				|
+|高德地图				|V10.0.700			|HBuilder X V4.18	|map模块				|
 |微信					|V6.8.0				|HBuilder X V3.7.12	|登录、分享、支付模块	|
 |新浪微博				|V12.5.0			|HBuilder X V3.6.1	|登录、分享模块			|
 |QQ						|V3.5.12			|HBuilder X V3.5.5	|登录、分享模块			|
