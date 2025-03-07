@@ -28,14 +28,16 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2025年02月24日发布——HBuilderX（4.53.2025022409-alpha）
+### 2025年03月06日发布——HBuilderX（4.54.2025030608-alpha）
 
-[和彩云，提取码: PO5o](https://caiyun.139.com/m/i?115CnoRg5Qlw7)
+[和彩云，提取码: ybqn](https://caiyun.139.com/m/i?2jQXnQmvRfLqi)
 
-[百度网盘，提取码: xmct](https://pan.baidu.com/s/1ofQlJvRcM2H-AFkJo5Q61g?pwd=xmct)
+[百度网盘，提取码: t6sj](https://pan.baidu.com/s/1eU-41pyRKENNEqTSx3KHkg?pwd=t6sj)
 
-无
+* 更新 新浪微博SDK 为 3.4.0 版本，解决在 iOS18 系统无法登录的Bug [详情](https://ask.dcloud.net.cn/question/206323)
+* 修复 uni.requestPayment 使用苹果应用内购 IAP 在 iOS18 系统 username 参数类型不为字符串时会引起应用闪退的Bug [详情](https://ask.dcloud.net.cn/question/206161)
+* 修复 uni-AD 开屏显示快手广告时频繁前后台切换可能导致页面显示不正常的Bug
 
-[历史版本，提取码: st4b](https://pan.baidu.com/s/1otgwXQvjub7nfRLfPIRZHQ?pwd=st4b)
+[历史版本，提取码: ga8n](https://pan.baidu.com/s/1WjIy9cY9QdVKgdUOSYqKNA?pwd=ga8n)
 
 [历次更新说明](update_history_iOS_alpha.md)

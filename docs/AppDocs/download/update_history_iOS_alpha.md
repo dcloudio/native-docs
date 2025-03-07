@@ -1,5 +1,9 @@
 ## Alpha版历次更新说明
 
+## 4.53.2025022409-alpha
+
+无
+
 ## 4.52.2025020807-alpha
 
 * 新增 uni.chooseMedia [文档](https://uniapp.dcloud.net.cn/api/media/video.html#choosemedia)
