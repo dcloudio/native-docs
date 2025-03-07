@@ -20,7 +20,7 @@
 
 ## Android 离线SDK - Alpha版
 
-### 2025年02月25日发布——HBuilderX（4.54.2025030608-alpha）
+### 2025年03月07日发布——HBuilderX（4.54.2025030608-alpha）
 
 [百度云](https://pan.baidu.com/s/1IQDhk2MhPf8AG9eXxfnGew?pwd=929t) ，提取码: 929t
 

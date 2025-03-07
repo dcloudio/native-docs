@@ -389,7 +389,7 @@ Package name作为应用标志，涉及申请第三方平台账号，一般情�
 	```
 ### 配置uts插件
 
-uts原生插件导入参考[文档](https://doc.dcloud.net.cn/uni-app-x/native/use/android.html#%E9%85%8D%E7%BD%AEuts%E6%8F%92%E4%BB%B6)，将uts插件导入到android项目中。
+uts原生插件导入参考[文档](https://doc.dcloud.net.cn/uni-app-x/native/use/androiduts.html)，将uts插件导入到android项目中。
 
 具体示例可以参考离线打包SDK中的`UniPlugin-Hello-AS`工程。
 	
