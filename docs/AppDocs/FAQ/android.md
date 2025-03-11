@@ -1,3 +1,13 @@
+### minSdkVersion设置的大于21时，应用启动白屏
+
+需要再AndroidManifest.xml的application节点添加`android:extractNativeLibs="true"`。参考：
+
+```xml
+    <application
+        android:extractNativeLibs="true">
+    </application>
+```
+
 ### HBuilderX 4.44版，离线打包白屏或者无法进行页面跳转
 
 HBuilderX 4.44起需要升级webview的版本到1.5.0版本，build.gradle内配置参考：
