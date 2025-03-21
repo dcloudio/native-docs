@@ -1,5 +1,11 @@
 ## Alpha版历次更新说明
 
+## 4.54.2025030608-alpha
+
+* 更新 新浪微博SDK 为 3.4.0 版本，解决在 iOS18 系统无法登录的Bug [详情](https://ask.dcloud.net.cn/question/206323)
+* 修复 uni.requestPayment 使用苹果应用内购 IAP 在 iOS18 系统 username 参数类型不为字符串时会引起应用闪退的Bug [详情](https://ask.dcloud.net.cn/question/206161)
+* 修复 uni-AD 开屏显示快手广告时频繁前后台切换可能导致页面显示不正常的Bug
+
 ## 4.53.2025022409-alpha
 
 无
