@@ -1,5 +1,9 @@
 ## 正式版历次更新说明
 
+## 4.56.2025031210
+
+无
+
 ## 4.55.2025030718
 
 * 【重要】新增 支持更多联合类型 [文档](https://doc.dcloud.net.cn/uni-app-x/uts/data-type.html#union-type) <https://issues.dcloud.net.cn/pages/issues/detail?id=15131>
