@@ -15,7 +15,7 @@
 
 #### SDK 4.57 版本
 
-[点击下载SDK-Android@4.57.zip](https://web-ext-storage.dcloud.net.cn/unimpsdk/android/SDK-Android@4.57-20250326.zip)
+[点击下载SDK-Android@4.57.zip](https://web-ext-storage.dcloud.net.cn/unimpsdk/android/SDK-Android@4.57-20250325.zip)
 
 #### 更新日志
 
@@ -31,6 +31,7 @@
 
 ## 升级SDK注意事项
 
++ 4.47 版本之后，必须集成的依赖 **annotationProcessor 'com.github.bumptech.glide:compiler:4.9.0'**，如果未集成此依赖，可能会导致页面卡死
 + 4.45 版本之后，必须集成的依赖 **androidx.webkit:webkit:1.5.0**，如果未集成此依赖，可能会导致白屏
 + 3.7.3 版本之后，uni-jsframework 修改为内置集成，开发者无需手动处理
 + 3.5.3 版本之后，新增了一个必须集成的breakpad-build-release.aar，如果未集成此aar会导致项目运行报错
