@@ -4,15 +4,13 @@
 2. **注意：HBuilderX 3.2.5版本之后适配了AndroidX，升级时需要参考文档重新配置**
 3. **注意：HBuilderX 4.44版起，需要升级webview版本到1.5.0，如果遇到白屏问题可以参考[文档](/AppDocs/FAQ/android.md)配置。**
 
-### 2025年03月13日发布——HBuilderX（4.56.2025031210）
+### 2025年03月26日发布——HBuilderX（4.57.2025032405）
 
 [百度云](https://pan.baidu.com/s/1AFjLggD7g6ue0iKgZ8yVyA?pwd=jrrb)，提取码: jrrb
 
 [和彩云](https://caiyun.139.com/m/i?115CnrGgpdvQS)，提取码: Wq8j
 
-* 更新uni-app离线打包支持，需使用HBuilderX（4.56.2025031210）版本生成本地打包App资源。
-* 修复 4.55版本引发的 组件 Button 在 nvue 页面设置 border-radius、border 和 iOS 表现不一致的Bug
-* 修复 4.41版本引发的 uni-AD 快捷开屏广告可能会不展示的Bug
+* 更新uni-app离线打包支持，需使用HBuilderX（4.57.2025032405）版本生成本地打包App资源。
 
 [历史版本](https://pan.baidu.com/s/1ZYxRVH23EbldPQqOxx21HQ?pwd=wk4i)
 
