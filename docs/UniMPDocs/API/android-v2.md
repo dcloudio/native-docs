@@ -457,7 +457,8 @@ uni.sendNativeEvent("aa",a, function(e){
 DCUniMPSDK.getInstance().setOnUniMPEventCallBack(new IOnUniMPEventCallBack() {
 	@Override
 	public void onUniMPEventReceive(String appid, String event, Object data, DCUniMPJSCallback callback) {
-        callback.invoke( "测试数据");
+            // 当前是 main 线程
+            callback.invoke( "测试数据");
 	}
 });
 ```
