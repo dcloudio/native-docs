@@ -79,13 +79,6 @@
 |:--|:--|:--|
 |DCUniAdBd.xcframework、BaiduMobAdSDK.framework|StoreKit.framework、SafariServices.framework、MessageUI.framework、CoreMedia.framework、CoreMotion.framework、SystemConfiguration.framework、CoreLocation.framework、CoreTelephony.framework、AVFoundation.framework、AdSupport.framework、Webkit.framework、libc++.tbd|baidumobadsdk.bundle|
 
-## 章鱼(4.31+版本支持)
-### 添加依赖资源及文件
-
-|依赖库|系统库|依赖资源|
-|:--|:--|:--|
-|OctAdSDK.xcframework、OctCore.xcframework、OctUniAdSDK.xcframework|AdSupport.framework、libc++.tbd|OctAdSDK.bundle、OctCore.bundle|
-
 
 ## uniMP激励视频广告(3.7.13+版本支持)
 ### 添加依赖资源及文件
@@ -93,6 +86,28 @@
 |依赖库|系统库|依赖资源|
 |:--|:--|:--|
 |libWeChatSDK.a、DCUniAdWm.xcframework|CoreGraphics.framework、Security.framework、Webkit.framework|无|
+
+
+## 章鱼(4.31+版本支持)
+### 添加依赖资源及文件
+
+|依赖库|系统库|依赖资源|
+|:--|:--|:--|
+|OctAdSDK.xcframework、OctCore.xcframework、OctUniAdSDK.xcframework|AdSupport.framework、libc++.tbd|OctAdSDK.bundle、OctCore.bundle|
+
+## 泛连(4.61+版本支持)
+### 添加依赖资源及文件
+
+|依赖库|系统库|依赖资源|
+|:--|:--|:--|
+|FLAdSaas.xcframework、FLAdUniAdapter.xcframework |AdSupport.framework|无|
+
+## 华夏乐游(4.61+版本支持)
+### 添加依赖资源及文件
+
+|依赖库|系统库|依赖资源|
+|:--|:--|:--|
+|YouTuiAdSDK.xcframework、YTRelayFoundation.xcframework、DCUniAdYT.xcframework |AdSupport.framework|YouTuiAdSDK.bundle|
 
 ### 工程配置
 
