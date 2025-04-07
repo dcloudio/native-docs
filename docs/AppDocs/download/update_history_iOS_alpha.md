@@ -1,5 +1,9 @@
 ## Alpha版历次更新说明
 
+## 4.57.2025032014-alpha
+
+无
+
 ## 4.54.2025030608-alpha
 
 * 更新 新浪微博SDK 为 3.4.0 版本，解决在 iOS18 系统无法登录的Bug [详情](https://ask.dcloud.net.cn/question/206323)

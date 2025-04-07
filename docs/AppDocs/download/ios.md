@@ -28,14 +28,17 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2025年03月20日发布——HBuilderX（4.57.2025032014-alpha）
+### 2025年04月03日发布——HBuilderX（4.61.2025040322-alpha）
 
-[和彩云，提取码: i3fq](https://caiyun.139.com/m/i?2m90c8S2Hrrve)
+[和彩云，提取码: pzol](https://caiyun.139.com/m/i?2mknYVELn41fh)
 
-[百度网盘，提取码: shfb](https://pan.baidu.com/s/1fSkT2Ixy7EsBt-oIsELV-Q?pwd=shfb)
+[百度网盘，提取码: 8qxy](https://pan.baidu.com/s/1kCaG7L7u4LRoUDE7b1pTkg?pwd=8qxy)
 
-无
+* 修复 Canvas 设置不支持字体小数、 font-weight 不支持更多自重和数字的Bug [详情](https://github.com/dcloudio/uni-app/issues/5329)
+* 修复 textarea 组件在某些情况下，在APP端 iOS 模拟器中无法渲染的Bug [详情](https://ask.dcloud.net.cn/question/206746)
+* 修复 在有拦截器的情况下，切换 tabbar 时索引与页面不对应的Bug [详情](https://ask.dcloud.net.cn/question/147649)
+* 新增 uni-AD模块 支持 泛连、华夏乐游 渠道
 
-[历史版本，提取码: q3qw](https://pan.baidu.com/s/12u7cuesVqFdAyVPcMxGI5g?pwd=q3qw)
+[历史版本，提取码: 1tjd](https://pan.baidu.com/s/1ohysmtW5wt8Y5-sKDb1O1g?pwd=1tjd)
 
 [历次更新说明](update_history_iOS_alpha.md)
