@@ -79,13 +79,28 @@
 |:--|:--|:--|
 |DCUniAdBd.xcframework、BaiduMobAdSDK.framework|StoreKit.framework、SafariServices.framework、MessageUI.framework、CoreMedia.framework、CoreMotion.framework、SystemConfiguration.framework、CoreLocation.framework、CoreTelephony.framework、AVFoundation.framework、AdSupport.framework、Webkit.framework、libc++.tbd|baidumobadsdk.bundle|
 
-
 ## uniMP激励视频广告(3.7.13+版本支持)
 ### 添加依赖资源及文件
 
 |依赖库|系统库|依赖资源|
 |:--|:--|:--|
 |libWeChatSDK.a、DCUniAdWm.xcframework|CoreGraphics.framework、Security.framework、Webkit.framework|无|
+
+### 工程配置
+
+1.在工程的 info -> URL types 中添加配置，identifier 填写`weixin`，URL Schemes 填写`wx[后面填写appid]`,如下图所示  
+![](https://img.cdn.aliyun.dcloud.net.cn/nativedocs/5SDKiOS/share/shareWeixin1.png)
+
+2.在 info.plist 添加 Schemes 白名单
+![](https://native-res.dcloud.net.cn/images/uniad/iOS/dcuniad_wxmini_queriesschemes.png)
+
+
+3.配置Associated Domains（域名），填写通用链接域名  
+![](https://ask.dcloud.net.cn/uploads/article/20191024/0221225d811e93279784d3235a32d055.png)
+
+4.在 info.plist 添加 `weixin` 项，填写微信 `appid` 及  `UniversalLinks`,值和您在微信开放平台配置的一致，参考如下：
+![](https://native-res.dcloud.net.cn/images/uniapp/oauth/weixin_plist.png)
+
 
 
 ## 章鱼(4.31+版本支持)
@@ -108,21 +123,6 @@
 |依赖库|系统库|依赖资源|
 |:--|:--|:--|
 |YouTuiAdSDK.xcframework、YTRelayFoundation.xcframework、DCUniAdYT.xcframework |AdSupport.framework|YouTuiAdSDK.bundle|
-
-### 工程配置
-
-1.在工程的 info -> URL types 中添加配置，identifier 填写`weixin`，URL Schemes 填写`wx[后面填写appid]`,如下图所示  
-![](https://img.cdn.aliyun.dcloud.net.cn/nativedocs/5SDKiOS/share/shareWeixin1.png)
-
-2.在 info.plist 添加 Schemes 白名单
-![](https://native-res.dcloud.net.cn/images/uniad/iOS/dcuniad_wxmini_queriesschemes.png)
-
-
-3.配置Associated Domains（域名），填写通用链接域名  
-![](https://ask.dcloud.net.cn/uploads/article/20191024/0221225d811e93279784d3235a32d055.png)
-
-4.在 info.plist 添加 `weixin` 项，填写微信 `appid` 及  `UniversalLinks`,值和您在微信开放平台配置的一致，参考如下：
-![](https://native-res.dcloud.net.cn/images/uniapp/oauth/weixin_plist.png)
 
 
 ## 注意事项
