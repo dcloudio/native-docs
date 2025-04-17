@@ -28,17 +28,15 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2025年04月03日发布——HBuilderX（4.61.2025040322-alpha）
+### 2025年04月16日发布——HBuilderX（4.62.2025041603-alpha）
 
-[和彩云，提取码: pzol](https://caiyun.139.com/m/i?2mknYVELn41fh)
+[和彩云，提取码: ag8u](https://caiyun.139.com/m/i?2mKnFyk45x8nu)
 
-[百度网盘，提取码: 8qxy](https://pan.baidu.com/s/1kCaG7L7u4LRoUDE7b1pTkg?pwd=8qxy)
+[百度网盘，提取码: uajt](https://pan.baidu.com/s/1OkIZ0G0-RRh8dQNJZ2D3fA?pwd=uajt)
 
-* 修复 Canvas 设置不支持字体小数、 font-weight 不支持更多自重和数字的Bug [详情](https://github.com/dcloudio/uni-app/issues/5329)
-* 修复 textarea 组件在某些情况下，在APP端 iOS 模拟器中无法渲染的Bug [详情](https://ask.dcloud.net.cn/question/206746)
-* 修复 在有拦截器的情况下，切换 tabbar 时索引与页面不对应的Bug [详情](https://ask.dcloud.net.cn/question/147649)
-* 新增 uni-AD模块 支持 泛连、华夏乐游 渠道
+* 更新 分享/登录模块 QQ SDK 为 3.5.17.4 版，解决在 iOS18 系统登录无法跳转到 QQ 的问题 [详情](https://ask.dcloud.net.cn/question/207800)
+* 修复 google 地图卫星视图模式不显示建筑和道路名称的Bug [详情](https://ask.dcloud.net.cn/question/207738)
 
-[历史版本，提取码: 1tjd](https://pan.baidu.com/s/1ohysmtW5wt8Y5-sKDb1O1g?pwd=1tjd)
+[历史版本，提取码: x9ej](https://pan.baidu.com/s/1_fjritoD7SFH3zOP1MwXcQ?pwd=x9ej)
 
 [历次更新说明](update_history_iOS_alpha.md)

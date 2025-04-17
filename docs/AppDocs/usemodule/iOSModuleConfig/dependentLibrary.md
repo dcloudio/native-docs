@@ -8,7 +8,7 @@
 |高德地图|v9.7.0|Maps/高德地图 |
 |微信SDK|v2.0.4|Oauth、Share、Payment/微信|
 |AlipaySDK|v15.8.18|Payment/支付宝|
-|QQSDK|v3.5.14|Oauth、Share/QQ|
+|QQSDK|v3.5.17.4|Oauth、Share/QQ|
 |新浪微博SDK|v3.4.0|Oauth、Share/新浪微博|
 |又拍云|v4.1.7|LivePusher（直播推流）|
 |友盟UMCommon|v7.4.2|Statistic(友盟统计)|

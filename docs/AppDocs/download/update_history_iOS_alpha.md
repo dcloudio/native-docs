@@ -1,5 +1,12 @@
 ## Alpha版历次更新说明
 
+## 4.61.2025040322-alpha
+
+* 修复 Canvas 设置不支持字体小数、 font-weight 不支持更多自重和数字的Bug [详情](https://github.com/dcloudio/uni-app/issues/5329)
+* 修复 textarea 组件在某些情况下，在APP端 iOS 模拟器中无法渲染的Bug [详情](https://ask.dcloud.net.cn/question/206746)
+* 修复 在有拦截器的情况下，切换 tabbar 时索引与页面不对应的Bug [详情](https://ask.dcloud.net.cn/question/147649)
+* 新增 uni-AD模块 支持 泛连、华夏乐游 渠道
+
 ## 4.57.2025032014-alpha
 
 无

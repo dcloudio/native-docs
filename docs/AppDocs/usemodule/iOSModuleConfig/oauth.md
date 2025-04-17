@@ -74,7 +74,7 @@ Oauth 模块支持
 
 |依赖库|系统库|依赖资源|
 |:--|:--|:--|
-|liblibOauth.a、libQQOauth.a、TencentOpenAPI.framework|无|无|
+|liblibOauth.a、libQQOauth.a、TencentOpenAPI.xcframework|无|无|
 
 ### 工程配置
 
