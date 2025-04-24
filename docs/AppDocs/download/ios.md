@@ -28,15 +28,14 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2025年04月16日发布——HBuilderX（4.62.2025041603-alpha）
+### 2025年04月23日发布——HBuilderX（4.63.2025042307-alpha）
 
-[和彩云，提取码: ag8u](https://caiyun.139.com/m/i?2mKnFyk45x8nu)
+[和彩云，提取码: l41s](https://caiyun.139.com/m/i?2mKnFiiW1vJ4x)
 
-[百度网盘，提取码: uajt](https://pan.baidu.com/s/1OkIZ0G0-RRh8dQNJZ2D3fA?pwd=uajt)
+[百度网盘，提取码: aqe9](https://pan.baidu.com/s/16QQnuaq3w7nI73d2R9JjAw?pwd=aqe9)
 
-* 更新 分享/登录模块 QQ SDK 为 3.5.17.4 版，解决在 iOS18 系统登录无法跳转到 QQ 的问题 [详情](https://ask.dcloud.net.cn/question/207800)
-* 修复 google 地图卫星视图模式不显示建筑和道路名称的Bug [详情](https://ask.dcloud.net.cn/question/207738)
+* 修复 模拟器运行时调用 plus.nativeUI.setUIStyle 可能会导致应用崩溃的Bug [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=16708)
 
-[历史版本，提取码: x9ej](https://pan.baidu.com/s/1_fjritoD7SFH3zOP1MwXcQ?pwd=x9ej)
+[历史版本，提取码: axgu](https://pan.baidu.com/s/1sMqsBL9I-4y0rqf2ZQ0VTw?pwd=axgu)
 
 [历次更新说明](update_history_iOS_alpha.md)
