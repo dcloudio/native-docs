@@ -19,13 +19,14 @@
 
 ## Android 离线SDK - Alpha版
 
-### 2025年04月17日发布——HBuilderX（4.62.2025041603-alpha）
+### 2025年04月24日发布——HBuilderX（4.63.2025042307-alpha）
 
 [百度云](https://pan.baidu.com/s/1IQDhk2MhPf8AG9eXxfnGew?pwd=929t) ，提取码: 929t
 
 [和彩云](https://caiyun.139.com/m/i?115CnrGjAyY22)，提取码: QNcU
 
-* 更新uni-app离线打包支持，需使用HBuilderX（4.62.2025041603-alpha）版本生成本地打包App资源。
+* 更新uni-app离线打包支持，需使用HBuilderX（4.63.2025042307-alpha）版本生成本地打包App资源。
+* 修复 plus.runtime.showPrivacyDialog 弹出隐私协议框点击`同意`后需重启才能生效的Bug
 
 [历史版本](https://pan.baidu.com/s/1KtOCtMZJSgfAayHNjTpdTg?pwd=4hvi)
 
