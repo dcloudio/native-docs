@@ -61,7 +61,7 @@ uni-app x 应用可以用`uni_modules`插件的形式引入：[小程序sdk插�
 
 
 ## 注意
-- uni小程序sdk 仅支持在原生App/uni-app x 应用中集成使用，不支持 HBuilderX 打包生成的uni-app应用中集成。如需在uni-app项目中使用，请加QQ群984388064申请
+- uni小程序sdk 仅支持在原生App/uni-app x 应用中集成使用，不支持 HBuilderX 打包生成的uni-app应用中集成。如需在uni-app项目中使用，请参考[uni-app项目中使用uni小程序](UniMPDocs/UniappHost/tutorial.md)
 - uni小程序sdk 支持同时运行多个小程序实例，但android平台最多打开三个
 - uni 小程序 sdk 无法使用插件市场中付费的原生插件
 

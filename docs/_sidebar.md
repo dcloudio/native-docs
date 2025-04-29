@@ -45,3 +45,6 @@
 * 常见问题
   * [Android 常见问题](UniMPDocs/FAQ/android.md)
   * [iOS 常见问题](UniMPDocs/FAQ/ios.md)
+* uni-app项目中使用uni小程序
+  * [使用教程](UniMPDocs/UniappHost/tutorial.md)
+  * [uni小程序API](UniMPDocs/UniappHost/unimpapi.md)
