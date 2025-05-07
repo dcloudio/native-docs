@@ -24,14 +24,17 @@
   },
   "homepage": "https://github.com/dcloudio/native-docs-zh#readme",
   "devDependencies": {
-    "clipboard": "^2.0.10",
     "dom-serializer": "^2.0.0",
     "fs-extra": "^10.0.0",
     "glob": "^7.1.7",
     "htmlparser2": "^9.0.0"
   },
   "dependencies": {
-    "vuepress-theme-uniapp-official": "^1.4.15",
+    "vuepress-theme-uniapp-official": "1.4.35",
 		"vuepress": "1.9.9"
+  },
+  "resolutions": {
+    "terser-webpack-plugin": "1.4.6",
+    "markdown-it": "< 14"
   }
 }
