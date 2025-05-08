@@ -4,13 +4,15 @@
 2. **注意：HBuilderX 3.2.5版本之后适配了AndroidX，升级时需要参考文档重新配置**
 3. **注意：HBuilderX 4.44版起，需要升级webview版本到1.5.0，如果遇到白屏问题可以参考[文档](/AppDocs/FAQ/android.md)配置。**
 
-### 2025年03月26日发布——HBuilderX（4.57.2025032405）
+### 2025年05月06日发布——HBuilderX（4.64.2025042916）
 
 [百度云](https://pan.baidu.com/s/1AFjLggD7g6ue0iKgZ8yVyA?pwd=jrrb)，提取码: jrrb
 
 [和彩云](https://caiyun.139.com/m/i?115CnrGgpdvQS)，提取码: Wq8j
 
-* 更新uni-app离线打包支持，需使用HBuilderX（4.57.2025032405）版本生成本地打包App资源。
+* 更新uni-app离线打包支持，需使用HBuilderX（4.64.2025042916）版本生成本地打包App资源。
+* 新增 uni-ad模块 国内广告支持 华夏乐游 渠道；iOS平台国内广告支持 泛连 渠道
+* 修复 plus.runtime.showPrivacyDialog 弹出隐私协议框点击`同意`后需重启才能生效的Bug
 
 [历史版本](https://pan.baidu.com/s/1ZYxRVH23EbldPQqOxx21HQ?pwd=wk4i)
 
