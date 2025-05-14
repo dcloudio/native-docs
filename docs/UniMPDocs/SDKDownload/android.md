@@ -1,25 +1,19 @@
 **如果您当前集成的 SDK 版本低于 HBuilderX 版本，但是功能都正常的话可以选择不升级 SDK，按照这个 [文档](https://ask.dcloud.net.cn/article/35627) 添加配置可以屏蔽版本不一致的弹窗提示，框架正常情况都是向下兼容的，您也可以查看一下更新日志考虑是否升级 SDK**
 
-## UniMPSDK版本说明
-
-### UniMPSDK V2版本
-
-+ 支持同时运行多个小程序。也是后续主要维护的版本。V1版本将不再维护更新！需要注意。
-+ SDK部分类名及API对比V1版本均有调整需参考API文档及示例进行修改! [小程序V2版本功能示例](/UniMPDocs/Sample/android-v2)、[小程序V2版本API文档](/UniMPDocs/API/android-v2);
 
 ## SDK下载
 
 **⚠️注意：如果点击无法下载，可右键点击该链接->选择"链接存储为.."进行下载。**
 
-### 2025年03月26日发布
+### 2025年05月14日发布
 
-#### SDK 4.57 版本
+#### SDK 4.65 版本
 
-[点击下载SDK-Android@4.57.zip](https://web-ext-storage.dcloud.net.cn/unimpsdk/android/SDK-Android@4.57-20250325.zip)
+[点击下载SDK-Android@4.65.zip](https://web-ext-storage.dcloud.net.cn/unimpsdk/android/SDK-Android@4.65-20250514.zip)
 
 #### 更新日志
 
-+ 其他更新 [详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.57.2025032507.html)
++ 其他更新 [详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.65.2025051206.html)
 
 
 ## 历史版本
@@ -27,7 +21,8 @@
 
 #### 下载地址
 
-链接: [https://pan.baidu.com/s/1jb0d5d1spUbHR21UK6D0Ig?pwd=2ubd](https://pan.baidu.com/s/1jb0d5d1spUbHR21UK6D0Ig?pwd=2ubd) 提取码: 2ubd
+链接: [https://pan.baidu.com/s/1w_yeBZntS0cjzQz1UydrHw?pwd=h788](https://pan.baidu.com/s/1w_yeBZntS0cjzQz1UydrHw?pwd=h788) 提取码: h788
+
 
 ## 升级SDK注意事项
 
