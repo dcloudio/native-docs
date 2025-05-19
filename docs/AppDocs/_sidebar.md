@@ -18,7 +18,7 @@
     - [Android X5 Webview（腾讯 TBS）](usemodule/androidModuleConfig/x5.md)
     - [uts内置模块](usemodule/androidModuleConfig/utsPlugins.md)
     - [其他模块及国际化配置](usemodule/androidModuleConfig/others.md)
-	- [第三方 SDK 依赖说明](usemodule/androidModuleConfig/android_Library.md)
+    - [第三方 SDK 依赖说明](usemodule/androidModuleConfig/android_Library.md)
   - [iOS 模块配置](usemodule/iOSModuleConfig/common.md)
     - [Geolocation（定位）](usemodule/iOSModuleConfig/geolocation.md)
     - [Push（消息推送）](usemodule/iOSModuleConfig/push.md)
@@ -32,6 +32,7 @@
     - [FacialRecognitionVerify（实人认证）](usemodule/iOSModuleConfig/facialRecognitionVerify.md)
     - [uni-AD](usemodule/iOSModuleConfig/uniad.md)
     - [iOS UIWebview](usemodule/iOSModuleConfig/uiwebview.md)
+    - [uts内置模块](usemodule/iOSModuleConfig/uts.md)
     - [第三方 SDK 依赖说明](usemodule/iOSModuleConfig/dependentLibrary.md)
   - [鸿蒙模块配置](usemodule/harmonyModuleConfig/common.md)
     <!-- - [Push（消息推送）](usemodule/harmonyModuleConfig/push.md) -->

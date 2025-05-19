@@ -310,10 +310,9 @@ SDK 4.13之后的版本在示例工程中包含基础模块的隐私清单，4.1
 如果uni-app项目包括uts原生插件，资源导出之后会在resources目录下新增uni_modules目录。参考：
 ![](https://web-ext-storage.dcloud.net.cn/native/doc/android/android_unimodules.png)
 ### 添加uts依赖
-工程添加依赖库`DCUniBase.framework（Embed & Sign）`、`DCloudUTSFoundation.framework（Embed & Sign）`，并将`liblibPDRCore.a`、`liblibWeex.a`从工程移除  
+参考[UTS内置模块](https://nativesupport.dcloud.net.cn/AppDocs/usemodule/iOSModuleConfig/uts.html)
 
 ### 配置uts插件
-
 uts原生插件制作及导入参考[UTS插件文档](https://doc.dcloud.net.cn/uni-app-x/native/use/iosuts.html)，将uts插件添加到项目工程中。
 
 ## 运行
