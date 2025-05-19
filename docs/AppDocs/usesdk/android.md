@@ -382,12 +382,23 @@ Package name作为应用标志，涉及申请第三方平台账号，一般情�
 	    implementation "com.squareup.okhttp3:okhttp:3.12.12"
 	    implementation "androidx.core:core-ktx:1.6.0"
 	    implementation "org.jetbrains.kotlin:kotlin-stdlib:1.8.10"
-	    implementation "org.jetbrains.kotlin:kotlin-reflect:1.6.0"
-	    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.3.8"
-	    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.3.8"
-	    implementation "com.github.getActivity:XXPermissions:18.0"
+	    implementation "org.jetbrains.kotlin:kotlin-reflect:1.8.10"
+	    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.6.4"
+	    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.6.4"
+	    implementation "com.github.getActivity:XXPermissions:18.63"
 	}
 	```
+3. 在项目根目录的build.gradle下添加jitpack依赖，参考：
+
+	```groovy
+	allprojects {
+		...
+		repositories {
+        maven { url 'https://jitpack.io' }
+		}
+	}
+	```
+	
 ### 配置uts插件
 
 uts原生插件导入参考[文档](https://doc.dcloud.net.cn/uni-app-x/native/use/androiduts.html)，将uts插件导入到android项目中。
