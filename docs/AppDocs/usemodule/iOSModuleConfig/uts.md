@@ -1,6 +1,8 @@
 ## UTS基础模块
-使用`UTS插件`、`实人认证模块`以及`UTS内置模块`必须集成`UTS基础模块`，依赖如下：
-主工程添加依赖：
+使用`UTS插件`、`实人认证模块`以及`UTS内置模块`必须集成`UTS基础模块`，依赖如下：  
+  
+主工程添加依赖：  
+
 * DCUniBase.framework（Embed & Sign）
 * DCloudUTSFoundation.framework（Embed & Sign）
    
