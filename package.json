@@ -30,7 +30,7 @@
     "htmlparser2": "^9.0.0"
   },
   "dependencies": {
-    "@dcloudio/docs-utils": "^1.0.3",
+    "@dcloudio/docs-utils": "^1.0.4",
     "vuepress": "1.9.9",
     "vuepress-theme-uniapp-official": "1.4.35"
   },
