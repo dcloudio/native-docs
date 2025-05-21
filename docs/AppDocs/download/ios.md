@@ -13,14 +13,13 @@
 
 ## iOS 离线SDK - 正式版
 
-### 2025年05月12日发布——HBuilderX（4.65.2025051206）
+### 2025年05月19日发布——HBuilderX（4.66.2025051912）
 
-[和彩云，提取码: b9ej](https://caiyun.139.com/m/i?2nc6ocrk8YC4t)
+[和彩云，提取码: gqej](https://caiyun.139.com/w/i/2nc6qNCL919i5)
 
-[百度网盘，提取码: 9j3c](https://pan.baidu.com/s/1onNoCjPVZNwM4_XL9TkPNA?pwd=9j3c)
+[百度网盘，提取码: yaqa](https://pan.baidu.com/s/1u0Fzi24oLv46JWjutg3euQ?pwd=yaqa)
 
-* 更新 支付宝SDK为 15.8.32.5 版，解决在 iOS18 系统无法跳转到香港支付宝的问题 [详情](https://ask.dcloud.net.cn/question/208662)
-* 修复 4.61版本引发的 API uni.getPrivacySetting 提示`未添加uni-privacy模块`的Bug [详情](https://ask.dcloud.net.cn/question/209014)
+* 更新 uni-AD模块 腾讯优量汇SDK 4.15.40 版；穿山甲&GroMore SDK 6.8.0.5 版；Sigmob广告联盟SDK 4.18.2 版；Octopus章鱼移动广告SDK 1.6.3.1 版；泛连SDK 2.8.3.0.5 版；华夏乐游SDK 2.13.0 版，助力618促销
 
 [历史版本，提取码: ax9u](https://pan.baidu.com/s/1TqY4qqbi6xhKenOVECRbkw?pwd=ax9u)
 

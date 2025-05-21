@@ -1,5 +1,10 @@
 ## 正式版历次更新说明
 
+## 4.65.2025051206
+
+* 更新 支付宝SDK为 15.8.32.5 版，解决在 iOS18 系统无法跳转到香港支付宝的问题 [详情](https://ask.dcloud.net.cn/question/208662)
+* 修复 4.61版本引发的 API uni.getPrivacySetting 提示`未添加uni-privacy模块`的Bug [详情](https://ask.dcloud.net.cn/question/209014)
+
 ## 4.64.2025042916
 
 * 新增 uni-ad模块 国内广告支持 华夏乐游、泛连 渠道
