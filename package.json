@@ -10,7 +10,7 @@
     "dev": "vuepress dev docs",
     "build": "node --max_old_space_size=3072 ./node_modules/vuepress/cli.js build docs --no-cache",
     "sitemap": "node ./script/createSiteMap.js",
-    "check-md":"vuepress check-md2 docs"
+    "check-md": "vuepress check-md2 docs"
   },
   "repository": {
     "type": "git",
@@ -30,8 +30,9 @@
     "htmlparser2": "^9.0.0"
   },
   "dependencies": {
-    "vuepress-theme-uniapp-official": "1.4.35",
-		"vuepress": "1.9.9"
+    "@dcloudio/docs-utils": "^1.0.3",
+    "vuepress": "1.9.9",
+    "vuepress-theme-uniapp-official": "1.4.35"
   },
   "resolutions": {
     "terser-webpack-plugin": "1.4.6",

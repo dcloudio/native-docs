@@ -1,11 +1,16 @@
 const path = require('path');
 const { slugify } = require('@vuepress/shared-utils')
 const highlight = require('@vuepress/markdown/lib/highlight')
-const translatePlugin = require('./markdown/translate')
-const headerPlugin = require('./markdown/header')
-const createSidebar = require('./markdown/createSidebar')
 const { simplifySlugText } = require('./utils')
 const copyOptions = require('./config/copy');
+const {
+  translate,
+  header,
+  enhanceMd,
+  createSidebar,
+  normalizeLink,
+  createLLMSText,
+} = require('@dcloudio/docs-utils')
 
 const config = {
   theme: 'vuepress-theme-uniapp-official',
@@ -26,7 +31,7 @@ const config = {
     titleLogo: 'https://img.cdn.aliyun.dcloud.net.cn/nativedocs/nativesupport@2x.png',
     logo: 'https://vkceyugu.cdn.bspapp.com/VKCEYUGU-f184e7c3-1912-41b2-b81f-435d1b37c7b4/5a7f902b-21a7-4822-884f-925219eacc4b.png',
     // TODO use plugin/theme
-    sidebar: createSidebar(),
+    sidebar: createSidebar(path.resolve(__dirname, '../'), __dirname, 'https://nativesupport.dcloud.net.cn'),
     sidebarDepth: 0,
     nextLinks: false,
     prevLinks: false,
@@ -74,16 +79,16 @@ const config = {
 
       config
         .plugin('translate')
-        .use(translatePlugin)
+        .use(translate)
         .end()
         .plugin('convert-header')
-        .use(headerPlugin)
+        .use(header)
         .end()
-        .plugin('normallize-link')
-        .use(require('./markdown/normallizeLink'))
+        .plugin('normalize-link')
+        .use(normalizeLink)
         .end()
-				.plugin('img-add-attrs')
-				.use(require('./markdown/img-add-attrs'))
+				.plugin('enhance-md')
+				.use(enhanceMd)
     }
   },
   chainWebpack(config, isServer) {
@@ -93,7 +98,8 @@ const config = {
     )
   },
   plugins: [
-    ["vuepress-plugin-juejin-style-copy", copyOptions]
+    ["vuepress-plugin-juejin-style-copy", copyOptions],
+    [createLLMSText]
   ],
   /**
    *
