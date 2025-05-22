@@ -13,10 +13,10 @@
 
 ## 更新日志
 
-#### SDK 4.65
-[点击下载 UniMP_iOS_SDK](https://web-ext-storage.dcloud.net.cn/unimpsdk/ios/UniMPSDK_iOS@4.65.zip)
+#### SDK 4.66
+[点击下载 UniMP_iOS_SDK](https://web-ext-storage.dcloud.net.cn/unimpsdk/ios/UniMPSDK_iOS@4.66.zip)
 
-+ [更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.65.2025051206.html)
++ [更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.66.2025051912.html)
 
 
 
@@ -25,6 +25,9 @@
 
 #### 下载地址
 链接: [https://pan.baidu.com/s/1UCsDFTc7IdhgCarPmuGHaQ](https://pan.baidu.com/s/1UCsDFTc7IdhgCarPmuGHaQ)  密码: edh1
+
+#### SDK 4.65
++ [更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.65.2025051206.html)
 
 #### SDK 4.57
 + [更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.57.2025032507.html)
