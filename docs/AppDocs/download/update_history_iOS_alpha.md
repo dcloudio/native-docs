@@ -1,5 +1,9 @@
 ## Alpha版历次更新说明
 
+## 4.63.2025042307-alpha
+
+* 修复 模拟器运行时调用 plus.nativeUI.setUIStyle 可能会导致应用崩溃的Bug [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=16708)
+
 ## 4.62.2025041603-alpha
 
 * 更新 分享/登录模块 QQ SDK 为 3.5.17.4 版，解决在 iOS18 系统登录无法跳转到 QQ 的问题 [详情](https://ask.dcloud.net.cn/question/207800)
