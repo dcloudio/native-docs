@@ -1,3 +1,8 @@
+### 2025年04月24日发布——HBuilderX（4.63.2025042307-alpha）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.63.2025042307-alpha）版本生成本地打包App资源。
+* 修复 plus.runtime.showPrivacyDialog 弹出隐私协议框点击`同意`后需重启才能生效的Bug
+
 ### 2025年04月17日发布——HBuilderX（4.62.2025041603-alpha）
 
 * 更新uni-app离线打包支持，需使用HBuilderX（4.62.2025041603-alpha）版本生成本地打包App资源。
