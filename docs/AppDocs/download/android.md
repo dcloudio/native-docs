@@ -20,14 +20,13 @@
 
 ## Android 离线SDK - Alpha版
 
-### 2025年06月13日发布——HBuilderX（4.71.2025061206-alpha）
+### 2025年06月19日发布——HBuilderX（4.72.2025061803-alpha）
 
 [百度云](https://pan.baidu.com/s/1IQDhk2MhPf8AG9eXxfnGew?pwd=929t) ，提取码: 929t
 
 [和彩云](https://caiyun.139.com/m/i?115CnrGjAyY22)，提取码: QNcU
 
-* 更新uni-app离线打包支持，需使用HBuilderX（4.71.2025061206-alpha）版本生成本地打包App资源。
-* 更新 uni-ad 华夏乐游广告SDK为 3.11.3 版；腾讯优量汇广告联盟SDK为 4.640.1510 版；倍孜广告SDK为 5.2.1.3 版；章鱼广告SDK为 1.6.3.6 版；sigmob广告联盟SDK为 4.22.2 版；泛连广告SDK为 2.8.4 版；快手广告联盟SDK为 3.3.76.5 版；穿山甲GroMore广告SDK到 6.8.1.7 版
+* 更新uni-app离线打包支持，需使用HBuilderX（4.72.2025061803-alpha）版本生成本地打包App资源。
 
 [历史版本](https://pan.baidu.com/s/1KtOCtMZJSgfAayHNjTpdTg?pwd=4hvi)
 
