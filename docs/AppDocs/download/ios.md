@@ -28,17 +28,13 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2025年06月12日发布——HBuilderX（4.71.2025061206-alpha）
+### 2025年06月18日发布——HBuilderX（4.72.2025061803-alpha）
 
-[和彩云，提取码: 09g2](https://caiyun.139.com/w/i/2nQQVJVw2Lxf6)
+[和彩云，提取码: ygho](https://caiyun.139.com/w/i/2nQQUYS9Pap7i)
 
-[百度网盘，提取码: ja3f](https://pan.baidu.com/s/1sOSROndt-L-f1-72hmlyDA?pwd=ja3f)
+[百度网盘，提取码: gvfv](https://pan.baidu.com/s/12ayzK38grPtPiex5MdwF0A?pwd=gvfv)
 
-* 新增 支持配置嵌入 Watch App [文档](https://uniapp.dcloud.net.cn/tutorial/app-nativeresource-ios.html#watchapp)
-* 更新 uni-AD模块 腾讯优量汇SDK 为 4.15.40 版；快手广告和快手内容联盟SDK 为 3.3.76 版；穿山甲&GroMore SDK 为 6.8.0.5 版；Sigmob广告联盟SDK 为 4.18.2 版；Octopus章鱼移动广告SDK 为 1.6.3.1 版；泛连SDK 为 2.8.3.0.5 版；华夏乐游SDK 为 2.13.0 版，助力618促销
-* 更新 支付宝SDK为 15.8.32.5 版，解决在 iOS18 系统无法跳转到香港支付宝的问题 [详情](https://ask.dcloud.net.cn/question/208662)
-* 修复 4.61版本引发的 API uni.getPrivacySetting 提示未添加uni-privacy模块的Bug [详情](https://ask.dcloud.net.cn/question/209014)
-* 修复 vue3 cli 项目 nvue 页面可能编译失败的Bug [详情](https://ask.dcloud.net.cn/question/210084)
+无
 
 [历史版本，提取码: axgu](https://pan.baidu.com/s/1sMqsBL9I-4y0rqf2ZQ0VTw?pwd=axgu)
 

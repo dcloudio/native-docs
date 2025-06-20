@@ -1,5 +1,13 @@
 ## Alpha版历次更新说明
 
+## 4.71.2025061206-alpha
+
+* 新增 支持配置嵌入 Watch App [文档](https://uniapp.dcloud.net.cn/tutorial/app-nativeresource-ios.html#watchapp)
+* 更新 uni-AD模块 腾讯优量汇SDK 为 4.15.40 版；快手广告和快手内容联盟SDK 为 3.3.76 版；穿山甲&GroMore SDK 为 6.8.0.5 版；Sigmob广告联盟SDK 为 4.18.2 版；Octopus章鱼移动广告SDK 为 1.6.3.1 版；泛连SDK 为 2.8.3.0.5 版；华夏乐游SDK 为 2.13.0 版，助力618促销
+* 更新 支付宝SDK为 15.8.32.5 版，解决在 iOS18 系统无法跳转到香港支付宝的问题 [详情](https://ask.dcloud.net.cn/question/208662)
+* 修复 4.61版本引发的 API uni.getPrivacySetting 提示未添加uni-privacy模块的Bug [详情](https://ask.dcloud.net.cn/question/209014)
+* 修复 vue3 cli 项目 nvue 页面可能编译失败的Bug [详情](https://ask.dcloud.net.cn/question/210084)
+
 ## 4.63.2025042307-alpha
 
 * 修复 模拟器运行时调用 plus.nativeUI.setUIStyle 可能会导致应用崩溃的Bug [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=16708)
