@@ -1,6 +1,8 @@
 ## 简介
 App离线开发工具包，即App离线SDK，是把App运行环境（runtime）封装为原生开发调用接口，开发者可以在自己的 Android 及 iOS 原生开发环境配置工程使用，包括 Android离线开发SDK 及 iOS离线开发SDK。
 
+**注意：本SDK仅限于`uni-app`项目使用，`uni-app x`项目请参考文档：[uni-app x 原生SDK](https://doc.dcloud.net.cn/uni-app-x/native/)。**
+
 ## AppKey
 从3.1.10版本开始使用App离线SDK需要申请Appkey，具体请参考下面链接：
 + [申请Appkey](/AppDocs/usesdk/appkey.md)
@@ -25,8 +27,6 @@ App离线SDK主要用于`App本地离线打包`及`扩展原生能力`
 
 
 ## 注意
-本SDK仅限于`uni-app`项目使用，`uni-app x`项目请参考以下文档：
-- [uni-app x 原生SDK](https://doc.dcloud.net.cn/uni-app-x/native/)
 
 原 `5+ SDK` 的 `Widget方式集成` 和 `WebView方式集成` 将不再继续维护支持，相关功能已迁移到[uni小程序 SDK](/README.md)，因此建议开发者尽快将应用升级到`uni-app`项目。
 
