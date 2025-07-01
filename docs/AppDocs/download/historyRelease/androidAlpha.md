@@ -1,3 +1,7 @@
+### 2025年06月19日发布——HBuilderX（4.72.2025061803-alpha）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.72.2025061803-alpha）版本生成本地打包App资源。
+
 ## Android 离线SDK - Alpha版
 
 ### 2025年06月13日发布——HBuilderX（4.71.2025061206-alpha）
