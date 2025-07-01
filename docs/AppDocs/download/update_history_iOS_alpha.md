@@ -1,5 +1,9 @@
 ## Alpha版历次更新说明
 
+## 4.72.2025061803-alpha
+
+无
+
 ## 4.71.2025061206-alpha
 
 * 新增 支持配置嵌入 Watch App [文档](https://uniapp.dcloud.net.cn/tutorial/app-nativeresource-ios.html#watchapp)
