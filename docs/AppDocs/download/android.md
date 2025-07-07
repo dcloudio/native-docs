@@ -20,14 +20,13 @@
 
 ## Android 离线SDK - Alpha版
 
-### 2025年07月01日发布——HBuilderX（4.74.2025063012-alpha）
+### 2025年07月07日发布——HBuilderX（4.75.2025070414-alpha）
 
 [百度云](https://pan.baidu.com/s/1IQDhk2MhPf8AG9eXxfnGew?pwd=929t) ，提取码: 929t
 
 [和彩云](https://caiyun.139.com/m/i?115CnrGjAyY22)，提取码: QNcU
 
-* 更新uni-app离线打包支持，需使用HBuilderX（4.74.2025063012-alpha）版本生成本地打包App资源。
-* 修复 宿主为 uni-app 时开启防重签功能后打开uni小程序时会提示校验失败的Bug
+* 更新uni-app离线打包支持，需使用HBuilderX（4.75.2025070414-alpha）版本生成本地打包App资源。
 
 [历史版本](https://pan.baidu.com/s/1KtOCtMZJSgfAayHNjTpdTg?pwd=4hvi)
 
