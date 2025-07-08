@@ -1,5 +1,10 @@
 ## Alpha版历次更新说明
 
+## 4.74.2025063012-alpha
+
+* 修复 vue2 上使用 uni.addInterceptor 拦截切换 tabbar 异常 的 Bug [详情](https://ask.dcloud.net.cn/question/147649)
+* 修复使用 createMapContext 相关方法失效的 Bug [详情](https://ask.dcloud.net.cn/question/209825)
+
 ## 4.72.2025061803-alpha
 
 无

@@ -28,14 +28,13 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2025年06月30日发布——HBuilderX（4.74.2025063012-alpha）
+### 2025年07月07日发布——HBuilderX（4.75.2025070414-alpha）
 
-[和彩云，提取码: jupb](https://caiyun.139.com/w/i/2nQQULRfKxyka)
+[和彩云，提取码: n8ch](https://caiyun.139.com/w/i/2nQQWhXZ8fC5g)
 
-[百度网盘，提取码: m44a](https://pan.baidu.com/s/1R_LkMCEpFfQ1JM0LoagllQ?pwd=m44a)
+[百度网盘，提取码: 6eba](https://pan.baidu.com/s/1IhoeuT6QxJ9uGYzBUdFYcg?pwd=6eba)
 
-* 修复 vue2 上使用 uni.addInterceptor 拦截切换 tabbar 异常 的 Bug [详情](https://ask.dcloud.net.cn/question/147649)
-* 修复使用 createMapContext 相关方法失效的 Bug [详情](https://ask.dcloud.net.cn/question/209825)
+无
 
 [历史版本，提取码: axgu](https://pan.baidu.com/s/1sMqsBL9I-4y0rqf2ZQ0VTw?pwd=axgu)
 
