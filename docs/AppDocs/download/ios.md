@@ -13,13 +13,16 @@
 
 ## iOS 离线SDK - 正式版
 
-### 2025年05月19日发布——HBuilderX（4.66.2025051912）
+### 2025年07月11日发布——HBuilderX（4.75.2025071105）
 
-[和彩云，提取码: gqej](https://caiyun.139.com/w/i/2nc6qNCL919i5)
+[和彩云，提取码: 1vw2](https://caiyun.139.com/w/i/2oxwEg6d3wikw)
 
-[百度网盘，提取码: yaqa](https://pan.baidu.com/s/1u0Fzi24oLv46JWjutg3euQ?pwd=yaqa)
+[百度网盘，提取码: kint](https://pan.baidu.com/s/1dMd1hq0UP46-ShM-H3lMBQ?pwd=kint)
 
-* 更新 uni-AD模块 腾讯优量汇SDK 4.15.40 版；穿山甲&GroMore SDK 6.8.0.5 版；Sigmob广告联盟SDK 4.18.2 版；Octopus章鱼移动广告SDK 1.6.3.1 版；泛连SDK 2.8.3.0.5 版；华夏乐游SDK 2.13.0 版，助力618促销
+* 新增 支持配置嵌入 Watch App  [文档](https://uniapp.dcloud.net.cn/tutorial/app-nativeresource-ios.html#watchapp)
+* 修复 vue2 上使用 uni.addInterceptor 拦截切换 tabbar 异常 的 Bug [详情](https://ask.dcloud.net.cn/question/147649)
+* 修复使用 createMapContext 相关方法失效的 Bug [详情](https://ask.dcloud.net.cn/question/209825)
+* 修复 vue3 cli 项目 nvue 页面可能编译失败的Bug [详情](https://ask.dcloud.net.cn/question/210084)
 
 [历史版本，提取码: ax9u](https://pan.baidu.com/s/1TqY4qqbi6xhKenOVECRbkw?pwd=ax9u)
 
