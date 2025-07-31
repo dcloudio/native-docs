@@ -31,13 +31,13 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2025年07月07日发布——HBuilderX（4.75.2025070414-alpha）
+### 2025年07月31日发布——HBuilderX（4.76.2025073103-alpha）
 
-[和彩云，提取码: n8ch](https://caiyun.139.com/w/i/2nQQWhXZ8fC5g)
+[和彩云，提取码: qvag](https://caiyun.139.com/w/i/2oRh9SSdVGxde)
 
-[百度网盘，提取码: 6eba](https://pan.baidu.com/s/1IhoeuT6QxJ9uGYzBUdFYcg?pwd=6eba)
+[百度网盘，提取码: atp6](https://pan.baidu.com/s/15zAEO1wSL3Lct9aKY6REzw?pwd=atp6)
 
-无
+* 更新 微信SDK 为 2.0.5 版
 
 [历史版本，提取码: axgu](https://pan.baidu.com/s/1sMqsBL9I-4y0rqf2ZQ0VTw?pwd=axgu)
 

@@ -1,5 +1,9 @@
 ## Alpha版历次更新说明
 
+## 4.75.2025070414-alpha
+
+无
+
 ## 4.74.2025063012-alpha
 
 * 修复 vue2 上使用 uni.addInterceptor 拦截切换 tabbar 异常 的 Bug [详情](https://ask.dcloud.net.cn/question/147649)
