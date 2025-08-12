@@ -27,7 +27,7 @@ use_frameworks!   ## Swift项目需要添加
 
 target 'HelloUniMPDemo' do
 
-  pod 'unimp', :subspecs => [
+  pod 'unimp', :git => 'https://gitcode.com/dcloud/unimpsdk-ios.git', :subspecs => [
         'Core',               ##核心库(必需)
 #        'Accelerometer',      ##加速度传感器
 #        'Contacts',           ##通讯录
