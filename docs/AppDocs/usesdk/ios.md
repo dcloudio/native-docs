@@ -188,6 +188,9 @@ Build为编译版本号，App Store判断升级使用，推荐与manifest.json�
 
      注意，这里的storyboard，不是普通的storyboard；
 	 注意，配置了广告之后，如果自定义的LaunchScreen.storyboard约束没设置好，会有启动页到广告页跳跃的视觉效果。
+	   
+### 配置开屏广告底部logo
+将要配置的图片命名为`dcloud_logo`并添加到项目资源中.
 
 ### 配置国际化，有2部分：
 
