@@ -20,7 +20,16 @@ const config = {
       rel: 'shortcut icon',
       type: 'image/x-icon',
       href: 'https://vkceyugu.cdn.bspapp.com/VKCEYUGU-a90b5f95-90ba-4d30-a6a7-cd4d057327db/d23e842c-58fc-4574-998d-17fdc7811cc3.png?v=1556263038788'
-    }]
+    }],
+    ['meta', {
+      name: 'viewport', content: 'width=device-width, initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0'
+    }],
+    ['meta', {
+      itemprop: 'dateModified', content: new Date().toISOString()
+    }],
+    ['meta', {
+      name: 'last-modified', content: new Date().toISOString()
+    }],
   ],
   locales: {
     '/': {
