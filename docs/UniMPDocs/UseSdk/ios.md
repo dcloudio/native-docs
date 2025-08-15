@@ -2,7 +2,7 @@
 
 - iOS开发环境，请使用 Xcode 14 及以上版本；
 - [下载 uni小程序SDK](/UniMPDocs/SDKDownload/ios)；
-- [Cocoapods集成示例](https://gitcode.net/dcloud/unimpsdk-ios)；
+- [Cocoapods集成示例](https://gitcode.com/dcloud/unimpsdk-ios)；
 - 安装开发工具 [HBuilderX](https://www.dcloud.io/hbuilderx.html) 请与SDK的版本保持一致
 
 ## 集成方式
