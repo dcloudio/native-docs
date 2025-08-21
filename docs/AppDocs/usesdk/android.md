@@ -72,6 +72,7 @@ Package name作为应用标志，涉及申请第三方平台账号，一般情�
     implementation 'com.alibaba:fastjson:1.2.83'
 	implementation 'androidx.webkit:webkit:1.5.0'
 	annotationProcessor 'com.github.bumptech.glide:compiler:4.9.0'
+	implementation "net.lingala.zip4j:zip4j:2.11.5"
 	```
 	
 	uni-app配置时需要在build.gradle中添加aaptOptions配置
