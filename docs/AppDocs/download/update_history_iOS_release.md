@@ -1,5 +1,12 @@
 ## 正式版历次更新说明
 
+## 4.75.2025071105
+
+* 新增 支持配置嵌入 Watch App  [文档](https://uniapp.dcloud.net.cn/tutorial/app-nativeresource-ios.html#watchapp)
+* 修复 vue2 上使用 uni.addInterceptor 拦截切换 tabbar 异常 的 Bug [详情](https://ask.dcloud.net.cn/question/147649)
+* 修复使用 createMapContext 相关方法失效的 Bug [详情](https://ask.dcloud.net.cn/question/209825)
+* 修复 vue3 cli 项目 nvue 页面可能编译失败的Bug [详情](https://ask.dcloud.net.cn/question/210084)
+
 ## 4.66.2025051912
 
 * 更新 uni-AD模块 腾讯优量汇SDK 4.15.40 版；穿山甲&GroMore SDK 6.8.0.5 版；Sigmob广告联盟SDK 4.18.2 版；Octopus章鱼移动广告SDK 1.6.3.1 版；泛连SDK 2.8.3.0.5 版；华夏乐游SDK 2.13.0 版，助力618促销

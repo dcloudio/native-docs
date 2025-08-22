@@ -13,16 +13,15 @@
 
 ## iOS 离线SDK - 正式版
 
-### 2025年07月11日发布——HBuilderX（4.75.2025071105）
+### 2025年08月21日发布——HBuilderX（4.76.2025082103）
 
-[和彩云，提取码: 1vw2](https://caiyun.139.com/w/i/2oxwEg6d3wikw)
+[和彩云，提取码: gspb](https://caiyun.139.com/w/i/2prAJf7Zont2q)
 
-[百度网盘，提取码: kint](https://pan.baidu.com/s/1dMd1hq0UP46-ShM-H3lMBQ?pwd=kint)
+[百度网盘，提取码: wtyd](https://pan.baidu.com/s/1xWqGc4APhGee11f7hx8Baw?pwd=wtyd)
 
-* 新增 支持配置嵌入 Watch App  [文档](https://uniapp.dcloud.net.cn/tutorial/app-nativeresource-ios.html#watchapp)
-* 修复 vue2 上使用 uni.addInterceptor 拦截切换 tabbar 异常 的 Bug [详情](https://ask.dcloud.net.cn/question/147649)
-* 修复使用 createMapContext 相关方法失效的 Bug [详情](https://ask.dcloud.net.cn/question/209825)
-* 修复 vue3 cli 项目 nvue 页面可能编译失败的Bug [详情](https://ask.dcloud.net.cn/question/210084)
+* 更新 微信SDK 为 2.0.5 版
+* 修复 API createIntersectionObserver 无法监听组件根节点的 Bug [详情](https://ask.dcloud.net.cn/question/209795)
+* 修复 API createInnerAudioContext 设置 sessionCategory 不生效的 Bug [详情](https://ask.dcloud.net.cn/question/209800)
 
 [历史版本，提取码: ax9u](https://pan.baidu.com/s/1TqY4qqbi6xhKenOVECRbkw?pwd=ax9u)
 
