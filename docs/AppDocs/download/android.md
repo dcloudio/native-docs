@@ -4,14 +4,13 @@
 2. **注意：HBuilderX 3.2.5版本之后适配了AndroidX，升级时需要参考文档重新配置**
 3. **注意：HBuilderX 4.44版起，需要升级webview版本到1.5.0，如果遇到白屏问题可以参考[文档](/AppDocs/FAQ/android.md)配置。**
 
-### 2025年07月15日发布——HBuilderX（4.75.2025071105）
+### 2025年07月15日发布——HBuilderX（4.76.2025082103）
 
 [百度云](https://pan.baidu.com/s/1AFjLggD7g6ue0iKgZ8yVyA?pwd=jrrb)，提取码: jrrb
 
 [和彩云](https://caiyun.139.com/m/i?115CnrGgpdvQS)，提取码: Wq8j
 
-* 更新uni-app离线打包支持，需使用HBuilderX（4.75.2025071105）版本生成本地打包App资源。
-* 修复 pages.json 配置 tabBar 的 midButton 值为空时提交云端打包后启动应用可能无法进入首页的Bug
+* 更新uni-app离线打包支持，需使用HBuilderX（4.76.2025082103）版本生成本地打包App资源。
 
 [历史版本](https://pan.baidu.com/s/1ZYxRVH23EbldPQqOxx21HQ?pwd=wk4i)
 
