@@ -20,21 +20,21 @@
 | ZXing ||Barcode/对应的库 libDCUniZXing.a 源码已修改|
 |Google登录|v7.1.0|Oauth/Google|
 |Facebook登录|v17.0.0|Oauth/Facebook|
-|快手|v3.3.76|UniAD/快手|
-|快手内容联盟|v3.3.76|UniAD/快手内容联盟|
-|优量汇|v4.15.40|UniAD/优量汇|
+|快手|v4.6.30.1|UniAD/快手|
+|快手内容联盟|v4.6.30.1|UniAD/快手内容联盟|
+|优量汇|v4.15.50|UniAD/优量汇|
 |穿山甲|v6.8.0.5|UniAD/穿山甲|
 |穿山甲Gromore|v6.8.0.5|UniAD/穿山甲Gromore|
 |Sigmob|v4.18.2|UniAD/Sigmob|
 |百度百青藤|v5.371|UniAD/百度|
 |章鱼|v1.6.3.1|UniAD/章鱼|
-|泛连|v2.8.3.0.5  |UniAD/泛连|
-|华夏乐游|v2.13.0|UniAD/华夏乐游|
-|Google AdMob|v11.10.0|UniAD/AdMob|
-|Pangle|v6.2.0.8|UniAD/Pangle|
+|泛连|v2.8.3.0.5|UniAD/泛连|
+|华夏乐游|v2.14.0|UniAD/华夏乐游|
+|Google AdMob|v12.9.0|UniAD/AdMob|
+|Pangle|v7.6.0.0|UniAD/Pangle|
 |Paypal支付|v1.2.0|Payment/Paypal|
 |Stripe支付|v23.18.2|Payment/Stripe|
 |个推|v2.7.4.2|Push/UniPush|
-|个验|v3.0.7.0|Oauth/一键登录|
+|个验|v3.1.1.0|Oauth/一键登录|
 |Google统计|v10.23.1|Statistic/Google|
 |FCM推送|v10.23.1|Push/FCM|
