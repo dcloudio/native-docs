@@ -15,10 +15,10 @@
 dependencies {
     implementation "com.squareup.okhttp3:okhttp:3.12.12"
     implementation "androidx.core:core-ktx:1.6.0"
-    implementation "org.jetbrains.kotlin:kotlin-stdlib:1.8.10"
-    implementation "org.jetbrains.kotlin:kotlin-reflect:1.8.10"
-    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.6.4"
-    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.6.4"
+	implementation "org.jetbrains.kotlin:kotlin-stdlib:2.2.0"
+	implementation "org.jetbrains.kotlin:kotlin-reflect:2.2.0"
+	implementation "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.8.1"
+	implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1"
     implementation "com.github.getActivity:XXPermissions:18.63"
 }
 ```

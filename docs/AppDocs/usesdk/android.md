@@ -66,8 +66,11 @@ Package name作为应用标志，涉及申请第三方平台账号，一般情�
     implementation 'androidx.appcompat:appcompat:1.0.0'
     implementation 'androidx.legacy:legacy-support-v4:1.0.0'
     implementation 'androidx.recyclerview:recyclerview:1.0.0'
-    implementation 'com.facebook.fresco:fresco:2.5.0'
-    implementation "com.facebook.fresco:animated-gif:2.5.0"
+    implementation "com.facebook.fresco:fresco:3.4.0"
+    implementation "com.facebook.fresco:middleware:3.4.0"
+    implementation "com.facebook.fresco:animated-gif:3.4.0"
+    implementation "com.facebook.fresco:webpsupport:3.4.0"
+    implementation "com.facebook.fresco:animated-webp:3.4.0"
     implementation 'com.github.bumptech.glide:glide:4.9.0'
     implementation 'com.alibaba:fastjson:1.2.83'
 	implementation 'androidx.webkit:webkit:1.5.0'
@@ -382,10 +385,10 @@ Package name作为应用标志，涉及申请第三方平台账号，一般情�
 	dependencies {
 	    implementation "com.squareup.okhttp3:okhttp:3.12.12"
 	    implementation "androidx.core:core-ktx:1.6.0"
-	    implementation "org.jetbrains.kotlin:kotlin-stdlib:1.8.10"
-	    implementation "org.jetbrains.kotlin:kotlin-reflect:1.8.10"
-	    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.6.4"
-	    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.6.4"
+	    implementation "org.jetbrains.kotlin:kotlin-stdlib:2.2.0"
+	    implementation "org.jetbrains.kotlin:kotlin-reflect:2.2.0"
+	    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.8.1"
+	    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1"
 	    implementation "com.github.getActivity:XXPermissions:18.63"
 	}
 	```
