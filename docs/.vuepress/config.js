@@ -30,6 +30,7 @@ const config = {
     ['meta', {
       name: 'last-modified', content: new Date().toISOString()
     }],
+    ['script', { defer: true, src: `/baidu.js?${Date.now()}&v=${Date.now()}&version=${Date.now()}` }],
   ],
   locales: {
     '/': {
@@ -96,8 +97,8 @@ const config = {
         .plugin('normalize-link')
         .use(normalizeLink)
         .end()
-				.plugin('enhance-md')
-				.use(enhanceMd)
+        .plugin('enhance-md')
+        .use(enhanceMd)
     }
   },
   chainWebpack(config, isServer) {
