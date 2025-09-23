@@ -63,9 +63,11 @@ Package name作为应用标志，涉及申请第三方平台账号，一般情�
 	```
     implementation fileTree(include: ['*.jar'], dir: 'libs')
     implementation fileTree(include: ['*.aar'], dir: 'libs')
-    implementation 'androidx.appcompat:appcompat:1.0.0'
-    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
-    implementation 'androidx.recyclerview:recyclerview:1.0.0'
+    implementation 'androidx.appcompat:appcompat:1.1.0'
+    implementation 'androidx.localbroadcastmanager:localbroadcastmanager:1.0.0'
+    implementation 'androidx.core:core:1.6.0'
+    implementation "androidx.fragment:fragment:1.1.0"
+    implementation 'androidx.recyclerview:recyclerview:1.1.0'
     implementation "com.facebook.fresco:fresco:3.4.0"
     implementation "com.facebook.fresco:middleware:3.4.0"
     implementation "com.facebook.fresco:animated-gif:3.4.0"
