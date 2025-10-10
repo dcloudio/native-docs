@@ -19,19 +19,15 @@
 
 ## Android 离线SDK - Alpha版
 
-### 2025年09月22日发布——HBuilderX（4.81.2025091909-alpha）
+### 2025年10月10日发布——HBuilderX（4.82.2025093004-alpha）
 
 [百度云](https://pan.baidu.com/s/1IQDhk2MhPf8AG9eXxfnGew?pwd=929t) ，提取码: 929t
 
 [和彩云](https://caiyun.139.com/m/i?115CnrGjAyY22)，提取码: QNcU
 
-* 更新uni-app离线打包支持，需使用HBuilderX（4.81.2025091909-alpha）版本生成本地打包App资源。
-* 新增 uni-AD模块 国外广告 支持 AppLovin 渠道
-* 更新 uni-AD模块 腾讯优量汇SDK Android为 4.650.1520 版，iOS为 4.15.50 版；快手广告和快手内容联盟SDK Android为 4.6.30.1 版，iOS为 4.6.30.1 版；Sigmob广告联盟SDK Android为 4.24.4 版；华夏乐游SDK Android为 3.12.2 版，iOS为 2.14.0 版；Google AdMob SDK iOS 为 12.9.0 版；Pangle SDK iOS为 7.6.0.0 版；Unity SDK iOS为 4.16.0 版；Liftoff SDK iOS为 7.5.2 版；InMobi SDK iOS为 10.8.6 版；IronSource SDK iOS为 8.10.0 版；Meta SDK iOS为 6.20.1 版；Mintegral SDK iOS为 7.7.9 版
-* 【重要】适配 Google Play 要求应用支持 16KB 内存页面大小 [详情](https://uniapp.dcloud.net.cn/tutorial/android-16kb.html)
-* 【重要】适配 Android16系统，解决应用会被底部系统导航栏遮挡、返回事件不触发等问题
-* 更新 分享/登录模块使用的 QQ SDK 为 3.5.17.3 版；分享/支付模块使用的 支付宝 SDK 为 15.8.38 版；定位模块使用的 腾讯定位 SDK 为 7.6.1.3 版
-* 修复 UniPush 在部分高版本设备不会弹出通知权限的Bug
+* 更新uni-app离线打包支持，需使用HBuilderX（4.82.2025093004-alpha）版本生成本地打包App资源。
+* 修复 4.81版引发的 uni.chooseImage 在部分设备可能会引起崩溃的Bug
+* 修复 CPU类型包含 `x86_64` 时部分模块未适配支持 16KB 内存页面大小的Bug [详情](https://ask.dcloud.net.cn/question/214039)
 
 [历史版本](https://pan.baidu.com/s/1KtOCtMZJSgfAayHNjTpdTg?pwd=4hvi)
 
