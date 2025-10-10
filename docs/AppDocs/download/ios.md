@@ -30,20 +30,13 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2025年09月19日发布——HBuilderX（4.81.2025091909-alpha）
+### 2025年09月30日发布——HBuilderX（4.82.2025093004-alpha）
 
-[和彩云，提取码: jjqq](https://caiyun.139.com/w/i/2pU94kG2FhDc4)
+[和彩云，提取码: jves](https://caiyun.139.com/w/i/2qidY49cWm83g)
 
-[百度网盘，提取码: fagq](https://pan.baidu.com/s/1LJwIpL7pdSld_CV4S8r2lA?pwd=fagq)
+[百度网盘，提取码: 8p5b](https://pan.baidu.com/s/1FqAnqt-wM-APXGn8UYSs-g?pwd=8p5b)
 
-* 修复 text 组件会将 `&nbsp;、&ensp;` 等去除的Bug [详情](https://ask.dcloud.net.cn/question/111406)
-* 新增 支持贴片视频广告 [文档](https://uniapp.dcloud.net.cn/uni-ad/ad-video-component.html)
-* 修复 chooseLocation 缺少定位图标及选点图标的Bug [文档](https://ask.dcloud.net.cn/question/213494)
-* 新增 uni-AD模块 国外广告 支持 AppLovin 渠道
-* 更新 uni-AD模块 腾讯优量汇SDK 为 4.15.50 版；快手广告和快手内容联盟SDK 为 4.6.30.1 版；华夏乐游SDK 为 2.14.0 版；Google AdMob SDK 为 12.9.0 版；Pangle SDK 为 7.6.0.0 版；Unity SDK 为 4.16.0 版；Liftoff SDK 为 7.5.2 版；InMobi SDK 为 10.8.6 版；IronSource SDK 为 8.10.0 版；Meta SDK 为 6.20.1 版；Mintegral SDK 为 7.7.9 版
-* 更新 一键登录 依赖的个验 SDK 为 3.1.1.0 版，适配支持 iOS26
-* 修复 视频播放 video 静音模式播放后调整音量依旧无声音的Bug [详情](https://ask.dcloud.net.cn/question/187736)
-* 修复 同意隐私协议前获取IDFA标识导致弹出`跟踪App活动`授权框的Bug [文档](https://uniapp.dcloud.net.cn/tutorial/app-ios-idfa.html#privacyregistermode)
+* 更新 uni-ad 优量汇SDK 为 4.15.60 版
 
 [历史版本，提取码: axgu](https://pan.baidu.com/s/1sMqsBL9I-4y0rqf2ZQ0VTw?pwd=axgu)
 
