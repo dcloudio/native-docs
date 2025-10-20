@@ -1,3 +1,9 @@
+### 2025年10月10日发布——HBuilderX（4.82.2025093004-alpha）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.82.2025093004-alpha）版本生成本地打包App资源。
+* 修复 4.81版引发的 uni.chooseImage 在部分设备可能会引起崩溃的Bug
+* 修复 CPU类型包含 `x86_64` 时部分模块未适配支持 16KB 内存页面大小的Bug [详情](https://ask.dcloud.net.cn/question/214039)
+
 ### 2025年09月22日发布——HBuilderX（4.81.2025091909-alpha）
 
 * 更新uni-app离线打包支持，需使用HBuilderX（4.81.2025091909-alpha）版本生成本地打包App资源。
