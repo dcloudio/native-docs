@@ -1,5 +1,9 @@
 ## Alpha版历次更新说明
 
+## 4.82.2025093004-alpha
+
+* 更新 uni-ad 优量汇SDK 为 4.15.60 版
+
 ## 4.81.2025091909-alpha
 
 * 修复 text 组件会将 `&nbsp;、&ensp;` 等去除的Bug [详情](https://ask.dcloud.net.cn/question/111406)

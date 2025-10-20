@@ -30,13 +30,15 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2025年09月30日发布——HBuilderX（4.82.2025093004-alpha）
+### 2025年10月17日发布——HBuilderX（4.83.2025101713-alpha）
 
-[和彩云，提取码: jves](https://caiyun.139.com/w/i/2qidY49cWm83g)
+[和彩云，提取码: g6r9](https://caiyun.139.com/w/i/2qidY79qqqCc2)
 
-[百度网盘，提取码: 8p5b](https://pan.baidu.com/s/1FqAnqt-wM-APXGn8UYSs-g?pwd=8p5b)
+[百度网盘，提取码: yxvr](https://pan.baidu.com/s/13vmWFg-lUBSzZsSkibxWWw?pwd=yxvr)
 
-* 更新 uni-ad 优量汇SDK 为 4.15.60 版
+* 更新 适配 uni.getDeviceInfo 返回的 deviceModel 支持 iPhone 17、iPhone 17 Pro、iPhone17ProMax、iPhoneAir 等设备型号
+* 修复 4.81 引发的 video 组件 在 nvue 页面使用后返回可能引发崩溃的Bug[详情](https://ask.dcloud.net.cn/question/214338)
+* 更新 uni-ad 快手广告和快手内容联盟SDK 为 4.9.20.1 版；穿山甲&GroMore SDK 为 7.2.0.0 版；Sigmob广告联盟SDK 为 4.20.3 版；百度百青藤广告SDK 为 10.02 版；章鱼广告SDK 为 2.5.10.10 版；泛连广告SDK为 2.8.8.0.0 版；华夏乐游SDK 为 2.16.0 版；支持双十一预算
 
 [历史版本，提取码: axgu](https://pan.baidu.com/s/1sMqsBL9I-4y0rqf2ZQ0VTw?pwd=axgu)
 
