@@ -1,5 +1,11 @@
 ## Alpha版历次更新说明
 
+## 4.83.2025101713-alpha
+
+* 更新 适配 uni.getDeviceInfo 返回的 deviceModel 支持 iPhone 17、iPhone 17 Pro、iPhone17ProMax、iPhoneAir 等设备型号
+* 修复 4.81 引发的 video 组件 在 nvue 页面使用后返回可能引发崩溃的Bug[详情](https://ask.dcloud.net.cn/question/214338)
+* 更新 uni-ad 快手广告和快手内容联盟SDK 为 4.9.20.1 版；穿山甲&GroMore SDK 为 7.2.0.0 版；Sigmob广告联盟SDK 为 4.20.3 版；百度百青藤广告SDK 为 10.02 版；章鱼广告SDK 为 2.5.10.10 版；泛连广告SDK为 2.8.8.0.0 版；华夏乐游SDK 为 2.16.0 版；支持双十一预算
+
 ## 4.82.2025093004-alpha
 
 * 更新 uni-ad 优量汇SDK 为 4.15.60 版
