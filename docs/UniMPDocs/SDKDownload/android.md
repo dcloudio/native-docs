@@ -5,15 +5,15 @@
 
 **⚠️注意：如果点击无法下载，可右键点击该链接->选择"链接存储为.."进行下载。**
 
-### 2025年07月15日发布
+### 2025年11月06日发布
 
-#### SDK 4.75 版本
+#### SDK 4.85 版本
 
-[点击下载SDK-Android@4.75.zip](https://web-ext-storage.dcloud.net.cn/unimpsdk/android/SDK-Android@4.75-20250715.zip)
+[点击下载SDK-Android@4.85.zip](https://web-ext-storage.dcloud.net.cn/unimpsdk/android/SDK-Android@4.85-20251106.zip)
 
 #### 更新日志
 
-+ 其他更新 [详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.75.2025071105.html)
++ 其他更新 [详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.85.2025110510.html)
 
 
 ## 历史版本
