@@ -21,7 +21,7 @@
 
 #### 下载地址
 
-链接: [https://pan.baidu.com/s/1hUk-jycScXP2CSb2YQiopg?pwd=a8gh](https://pan.baidu.com/s/1hUk-jycScXP2CSb2YQiopg?pwd=a8gh) 提取码: a8gh
+链接: [https://pan.baidu.com/s/1HjzSrX4YbVJFpKUBb2fJQA](https://pan.baidu.com/s/1HjzSrX4YbVJFpKUBb2fJQA) 提取码: h5pj
 
 ## 升级SDK注意事项
 
