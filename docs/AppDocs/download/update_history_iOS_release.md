@@ -1,5 +1,11 @@
 ## 正式版历次更新说明
 
+## 4.76.2025082103
+
+* 更新 微信SDK 为 2.0.5 版
+* 修复 API createIntersectionObserver 无法监听组件根节点的 Bug [详情](https://ask.dcloud.net.cn/question/209795)
+* 修复 API createInnerAudioContext 设置 sessionCategory 不生效的 Bug [详情](https://ask.dcloud.net.cn/question/209800)
+
 ## 4.75.2025071105
 
 * 新增 支持配置嵌入 Watch App  [文档](https://uniapp.dcloud.net.cn/tutorial/app-nativeresource-ios.html#watchapp)
