@@ -1,5 +1,16 @@
 ## 正式版历次更新说明
 
+## 4.84.2025110307
+
+* 新增 支持贴片视频广告 [文档](https://uniapp.dcloud.net.cn/uni-ad/ad-video-component.html)
+* 新增 uni-ad模块 国外广告 支持 AppLovin 渠道
+* 更新 uni-ad 腾讯优量汇SDK为 4.15.60 版；快手广告和快手内容联盟SDK 为 4.9.20.1 版；穿山甲&GroMore SDK 为 7.2.0.0 版；Sigmob广告联盟SDK 为 4.20.3 版；百度百青藤广告SDK 为 10.02 版；章鱼广告SDK 为 2.5.10.10 版；泛连广告SDK 为 2.8.8.0.0 版；华夏乐游SDK 为 2.16.0 版；Google AdMob SDK 为 12.9.0 版；Pangle SDK 为 7.6.0.0 版；Unity SDK 为 4.16.0 版；Liftoff SDK 为 7.5.2 版；InMobi SDK 为 10.8.6 版；IronSource SDK 为 8.10.0 版；Meta SDK 为 6.20.1 版；Mintegral SDK 为 7.7.9 版；支持双十一预算
+* 更新 一键登录 依赖的个验 SDK 为 3.1.1.0 版，适配支持 iOS26
+* 修复 chooseLocation 在腾讯地图上缺少定位图标及选点图标的Bug [详情](https://ask.dcloud.net.cn/question/213494)
+* 适配 uni.getDeviceInfo 返回的 deviceModel 支持 iPhone 17、iPhone 17 Pro、iPhone17ProMax、iPhoneAir 等设备型号
+* 修复 视频播放 video 静音模式播放后调整音量依旧无声音的Bug [详情](https://ask.dcloud.net.cn/question/187736)
+* 修复 同意隐私协议前获取IDFA标识导致弹出`跟踪App活动`授权框的Bug [文档](https://uniapp.dcloud.net.cn/tutorial/app-ios-idfa.html#privacyregistermode)
+
 ## 4.76.2025082103
 
 * 更新 微信SDK 为 2.0.5 版
