@@ -4,7 +4,7 @@
 2. **注意：HBuilderX 3.2.5版本之后适配了AndroidX，升级时需要参考文档重新配置**
 3. **注意：HBuilderX 4.44版起，需要升级webview版本到1.5.0，如果遇到白屏问题可以参考[文档](/AppDocs/FAQ/android.md)配置。**
 
-### 2025年011月04日发布——HBuilderX（4.84.2025110307）
+### 2025年11月04日发布——HBuilderX（4.84.2025110307）
 
 [百度云](https://pan.baidu.com/s/1AFjLggD7g6ue0iKgZ8yVyA?pwd=jrrb)，提取码: jrrb
 
@@ -29,13 +29,14 @@
 
 ## Android 离线SDK - Alpha版
 
-### 2025年10月24日发布——HBuilderX（4.84.2025102304-alpha）
+### 2025年11月10日发布——HBuilderX（4.86.2025110715-alpha）
 
 [百度云](https://pan.baidu.com/s/1IQDhk2MhPf8AG9eXxfnGew?pwd=929t) ，提取码: 929t
 
 [和彩云](https://caiyun.139.com/m/i?115CnrGjAyY22)，提取码: QNcU
 
-* 更新uni-app离线打包支持，需使用HBuilderX（4.84.2025102304-alpha）版本生成本地打包App资源。
+* 更新uni-app离线打包支持，需使用HBuilderX（4.86.2025110715-alpha）版本生成本地打包App资源。
+* 修复 4.81版本引发的 云端打包勾选`对配置的js/nvue文件进行原生混淆`，安装后启动白屏的Bug
 
 [历史版本](https://pan.baidu.com/s/1KtOCtMZJSgfAayHNjTpdTg?pwd=4hvi)
 
