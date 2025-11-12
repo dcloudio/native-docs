@@ -1,5 +1,9 @@
 ## Alpha版历次更新说明
 
+## 4.84.2025102304-alpha
+
+无
+
 ## 4.83.2025101713-alpha
 
 * 更新 适配 uni.getDeviceInfo 返回的 deviceModel 支持 iPhone 17、iPhone 17 Pro、iPhone17ProMax、iPhoneAir 等设备型号
