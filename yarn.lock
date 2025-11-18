@@ -9756,10 +9756,10 @@ vuepress-plugin-zooming@^1.1.8:
   dependencies:
     zooming "^2.1.1"
 
-vuepress-theme-uniapp-official@1.5.3:
-  version "1.5.3"
-  resolved "https://registry.npmmirror.com/vuepress-theme-uniapp-official/-/vuepress-theme-uniapp-official-1.5.3.tgz#83cb92b7aee224ad8665c1e7226a6e5ad92fd83b"
-  integrity sha512-ocYt3+JTBG6qp3p4c2TlR2Tfnjz/x2GrZyrrR6dPU27IKuHGPnntYbIwlwD6NMJXyCd0zslwQfFKU4O0k0qU7g==
+vuepress-theme-uniapp-official@1.5.4:
+  version "1.5.4"
+  resolved "https://registry.npmmirror.com/vuepress-theme-uniapp-official/-/vuepress-theme-uniapp-official-1.5.4.tgz#45b739a1df8b1782ed7688ac1d3d8b21739dbff4"
+  integrity sha512-7ejU14xheyfmhxJyLbBBGn5ZGKL9MaMmbu7nDZsI57tABeQwWLdDtbqXcITm3Y75C4VXxNIafVnvMeEP4481GA==
   dependencies:
     "@docsearch/css" "^3.6.0"
     "@vuepress/plugin-back-to-top" "^1.9.5"
