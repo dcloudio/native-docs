@@ -42,7 +42,7 @@ Package name作为应用标志，涉及申请第三方平台账号，一般情�
 	
 ## 配置工程
 
-注意：从HBuilderX4.41版起，为了适配android 15，需要配置compileSdk 为 35、buildToolsVersion 为 35.0.0、Gradle 为 8.11.1 版、Android Gradle 插件为 8.7.3 版。
+注意：从HBuilderX4.81版起，为了适配16kb，需要配置compileSdk 为 36、buildToolsVersion 为 36.0.0、Gradle 为 8.14.3 版、Android Gradle 插件为 8.12.0 版。
 
 1. 基础库配置
 
