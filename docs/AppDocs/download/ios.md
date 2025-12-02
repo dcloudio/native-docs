@@ -28,13 +28,13 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2025年11月07日发布——HBuilderX（4.86.2025110715-alpha）
+### 2025年11月12日发布——HBuilderX（4.87.2025112602-alpha）
 
-[和彩云，提取码: 9ndm](https://yun.139.com/shareweb/#/w/i/2qidZeekyCvfg)
+[和彩云，提取码: a4o2](https://yun.139.com/shareweb/#/w/i/2qie0sjJ3Abd8)
 
-[百度网盘，提取码: 7qnu](https://pan.baidu.com/s/1JhN0KWI7Xi02M8Qa47mwPA?pwd=7qnu)
+[百度网盘，提取码: t584](https://pan.baidu.com/s/1diB3ZzQaIgTHn1A7lzxmNA?pwd=t584)
 
-无
+* 更新 高德地图 SDK 为 10.1.600 版，解决与其它插件一起打包可能编译失败的问题[详情](https://ask.dcloud.net.cn/question/214993)
 
 [历史版本，提取码: axgu](https://pan.baidu.com/s/1sMqsBL9I-4y0rqf2ZQ0VTw?pwd=axgu)
 
