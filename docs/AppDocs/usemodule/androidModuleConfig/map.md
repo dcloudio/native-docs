@@ -164,7 +164,7 @@ application节点下配置如下代码:
 ```
  <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="%api_key%" />
+            android:value="%api_key%" tools:replace="android:value" />
 ```
 
 api_key在[谷歌开发者](https://mapsplatform.google.com/)开通。
