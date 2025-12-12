@@ -1,5 +1,9 @@
 ## 正式版历次更新说明
 
+## 4.85.2025110510
+
+无
+
 ## 4.84.2025110307
 
 * 新增 支持贴片视频广告 [文档](https://uniapp.dcloud.net.cn/uni-ad/ad-video-component.html)

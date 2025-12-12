@@ -13,13 +13,14 @@
 
 ## iOS 离线SDK - 正式版
 
-### 2025年11月05日发布——HBuilderX（4.85.2025110510）
+### 2025年12月21日发布——HBuilderX（4.87.2025121004）
 
-[和彩云，提取码: bl9k](https://yun.139.com/shareweb/#/w/i/2qidZof28jo25)
+[和彩云，提取码: h7g6](https://yun.139.com/shareweb/#/w/i/2rJV7Nuax6F0k)
 
 [百度网盘，提取码: a6sb](https://pan.baidu.com/s/1B5bLwMcEQ3P6LRSgl4tQ3g?pwd=a6sb)
 
-无
+* 更新 高德地图 SDK 为 10.1.600 版，解决与其它插件一起打包可能编译失败的问题[详情](https://ask.dcloud.net.cn/question/214993)
+* 更新 一键登录 依赖的个验 SDK 为 3.1.3.0 版，解决联通隐私协议链接地址失效的问题
 
 [历史版本，提取码: ax9u](https://pan.baidu.com/s/1TqY4qqbi6xhKenOVECRbkw?pwd=ax9u)
 
