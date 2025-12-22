@@ -470,7 +470,7 @@ uni小程序实例化接口对象。通过openUniMP获取。
 
 ### IUniMP 接口的方法介绍
 
-#### IUniMP.getAppid()
+#### getAppid()
 
 获取小程序的appid 唯一标识
 
@@ -485,7 +485,7 @@ uni小程序实例化接口对象。通过openUniMP获取。
 |String|小程序的appid
 
 <a id="getCurrentPageUrl"></a>
-#### IUniMP.getCurrentPageUrl()
+#### getCurrentPageUrl()
 
 获取运行时uni小程序的当前页面url 可用于页面直达等操作的地址。
 
@@ -501,7 +501,7 @@ uni小程序实例化接口对象。通过openUniMP获取。
 
 
 <a id="sendUniMPEvent"></a>
-#### IUniMP.sendUniMPEvent(event, data)
+#### sendUniMPEvent(event, data)
 
 宿主主动触发事件到正在运行的小程序。注意：需要已有小程序在运行才可成功
 
@@ -533,7 +533,7 @@ uni.onNativeEventReceive(function(event, data){
 ```
 
 
-#### IUniMP.isRuning()
+#### isRuning()
 
 判定当前小程序是否运行中
 
@@ -547,7 +547,7 @@ uni.onNativeEventReceive(function(event, data){
 |:----|:----
 |boolean|true表示运行中 false表示已停止运行
 
-#### IUniMP.showUniMP()
+#### showUniMP()
 
 当前小程序显示到前台。仅开启后台模式生效！v3.2.6+
 
@@ -561,7 +561,7 @@ uni.onNativeEventReceive(function(event, data){
 |:----|:----
 |boolean|true成功 false失败
 
-#### IUniMP.hideUniMP()
+#### hideUniMP()
 
 当前小程序退到后台。仅开启后台模式生效! v3.2.6+
 
@@ -575,7 +575,7 @@ uni.onNativeEventReceive(function(event, data){
 |:----|:----
 |boolean|true成功 false失败
 
-#### IUniMP.closeUniMP()
+#### closeUniMP()
 
 关闭当前小程序 v3.2.6+
 
@@ -613,7 +613,7 @@ DCSDKInitConfig config = new DCSDKInitConfig.Builder()
 
 ### DCSDKInitConfig.Builder 对象的方法介绍
 
-#### DCSDKInitConfig.Builder.setCapsule(isCapsule)
+#### setCapsule(isCapsule)
 
 设置是否使用胶囊按钮
 
@@ -627,7 +627,7 @@ uniapp页面没有配置navigationBar或titleNView则不会显示胶囊按钮 �
 |:----|:----|:----|:----
 |isCapsule|boolean|true|true使用胶囊按钮 false不使用
 
-#### DCSDKInitConfig.Builder.setCapsuleButtonStyle(style)
+#### setCapsuleButtonStyle(style)
 
 设置胶囊按钮Style
 
@@ -682,7 +682,7 @@ DCSDKInitConfig config = new DCSDKInitConfig.Builder()
 已废弃，类似场景使用 setEnableBackground 解决
 
 
-#### DCSDKInitConfig.Builder.setMenuDefFontSize(menuDefFontSize)
+#### setMenuDefFontSize(menuDefFontSize)
 
 设置菜单默认按钮字体大小
 
@@ -692,7 +692,7 @@ DCSDKInitConfig config = new DCSDKInitConfig.Builder()
 |:----|:----|:----|:----
 |menuDefFontSize|String|"22px"|按钮上文字大小 数字加"px"格式字符串
 
-#### DCSDKInitConfig.Builder.setMenuDefFontWeight(menuDefFontWeight)
+#### setMenuDefFontWeight(menuDefFontWeight)
 
 设置菜单默认按钮上文字的粗细
 
@@ -702,7 +702,7 @@ DCSDKInitConfig config = new DCSDKInitConfig.Builder()
 |:----|:----|:----|:----
 |menuDefFontWeight|String|"normal"|按钮上文字的粗细 可取值："normal"标准字体；"bold"加粗字体。
 
-#### DCSDKInitConfig.Builder.setMenuActionSheetItems(list)
+#### setMenuActionSheetItems(list)
 
 设置默认菜单按钮items
 
@@ -729,7 +729,7 @@ MenuActionSheetItem item = new MenuActionSheetItem("关于", "gy");
 ```
 
 
-#### DCSDKInitConfig.Builder.setNJS(boolean enable)
+#### setNJS(boolean enable)
 
 设置是否支持NJS功能，默认关闭
 
@@ -881,7 +881,7 @@ public class MySplashView implements IDCUniMPAppSplashView {
 |borderColor|string|#FFE5E5E5|胶囊按钮文案颜色 可取值："#RRGGBB" 和 "rgba(R,G,B,A)" 格式字符串，
 
 
-#### DCSDKInitConfig.Builder.setMenuDefFontColor(menuDefFontColor)
+#### setMenuDefFontColor(menuDefFontColor)
 
 设置菜单默认按钮文字有颜色
 
