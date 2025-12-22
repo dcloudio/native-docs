@@ -22,7 +22,7 @@ uni小程序SDK入口句柄,该类为工厂模式。通过`getInstance()`获取�
 |:----|:----
 |class|DCUniMPSDK对象
 
-#### DCUniMPSDK.getInstance().initialize(context, config, callback)
+#### initialize(context, config, callback)
 
 sdk初始化
 
@@ -58,7 +58,7 @@ DCUniMPSDK.getInstance().initialize(this, config, new IDCUniMPPreInitCallback() 
 });
 ```
 
-#### DCUniMPSDK.getInstance().isInitialize()
+#### isInitialize()
 
 SDK是否初始化成功
 
@@ -72,7 +72,7 @@ SDK是否初始化成功
 |:----|:----
 |boolean| true表示初始化成功 false表示失败
 
-#### DCUniMPSDK.getInstance().getAppBasePath(context)
+#### getAppBasePath(context)
 
 获取uni小程序运行路径
 
@@ -104,7 +104,7 @@ SDK是否初始化成功
 "/xxx/xxx/宿主包名/files/apps/__UNI__04E3A11/www/__UNI__04E3A11.wgt包中的资源"
 ```
 
-#### DCUniMPSDK.getInstance().releaseWgtToRunPathFromePath(appid, wgtPath, callBack)
+#### releaseWgtToRunPathFromePath(appid, wgtPath, callBack)
 
 将wgt包中的资源文件释放到uni小程序运行时路径下。
 
@@ -155,7 +155,7 @@ DCUniMPSDK.getInstance().releaseWgtToRunPathFromePath("__UNI__04E3A11", wgtPath,
 });
 ```
 
-#### DCUniMPSDK.getInstance().openUniMP(context, appid, splashClass, redirectPath, arguments)
+#### openUniMP(context, appid, splashClass, redirectPath, arguments)
 
 启动uni小程序，确保已初始化完毕再调用！可通过DCUniMPSDK.getInstance().isInitialize()判断。
 
@@ -222,7 +222,7 @@ try {
 
 
 
-#### DCUniMPSDK.getInstance().isExistsApp(appid)
+#### isExistsApp(appid)
 
 检查当前appid小程序是否已释放wgt资源 可用来检查当前appid资源是否存在
 
@@ -240,7 +240,7 @@ try {
 
 
 <a id="getAppVersionInfo"></a>
-#### DCUniMPSDK.getInstance().getAppVersionInfo(appid)
+#### getAppVersionInfo(appid)
 
 获取已运行过的小程序应用版本信息,没有运行过的小程序是无法正常获取到版本信息的。返回值需要判空处理!!!
 
@@ -275,7 +275,7 @@ if(jsonObject != null) {
 ```
 
 
-#### DCUniMPSDK.getInstance().setDefMenuButtonClickCallBack(callBack)
+#### setDefMenuButtonClickCallBack(callBack)
 
 设置menu点击事件回调接口
 
@@ -311,7 +311,7 @@ DCUniMPSDK.getInstance().setDefMenuButtonClickCallBack(new IMenuButtonClickCallB
 });
 ```
 
-#### DCUniMPSDK.getInstance().setUniMPOnCloseCallBack(callBack)
+#### setUniMPOnCloseCallBack(callBack)
 
 设置小程序被关闭事件监听
 
@@ -342,7 +342,7 @@ DCUniMPSDK.getInstance().setUniMPOnCloseCallBack(new IUniMPOnCloseCallBack() {
 });
 ```
 
-#### DCUniMPSDK.getInstance().setCapsuleCloseButtonClickCallBack(callBack)
+#### setCapsuleCloseButtonClickCallBack(callBack)
 
 设置小程序胶囊按钮点击"X"关闭事件监听，设置后原关闭逻辑将不再执行！交由宿主实现相关逻辑。v3.2.6
 
@@ -373,7 +373,7 @@ DCUniMPSDK.getInstance().setCapsuleCloseButtonClickCallBack(new IDCUniMPOnCapsul
 });
 ```
 
-#### DCUniMPSDK.getInstance().setCapsuleMenuButtonClickCallBack(callBack)
+#### setCapsuleMenuButtonClickCallBack(callBack)
 
 设置小程序胶囊按钮点击"..."菜单事件监听，设置后原菜单弹窗逻辑将不再执行！交由宿主实现相关逻辑。v3.2.6
 
@@ -400,7 +400,7 @@ DCUniMPSDK.getInstance().setCapsuleMenuButtonClickCallBack(new IDCUniMPOnCapsule
 });
 ```
 
-#### DCUniMPSDK.getInstance().startActivityForUniMPTask(appid, intent)
+#### startActivityForUniMPTask(appid, intent)
 
 启动一个Activity，当前Activity运行在小程序任务堆栈中。进程还是属于宿主进程。可正常使用宿主内存数据！关闭当前activity还会回到小程序。v3.2.6
 
@@ -431,7 +431,7 @@ DCUniMPSDK.getInstance().setCapsuleMenuButtonClickCallBack(new IDCUniMPOnCapsule
 });
 ```
 
-#### DCUniMPSDK.getInstance().setOnUniMPEventCallBack(callBack)
+#### setOnUniMPEventCallBack(callBack)
 
 设置监听小程序发送给宿主的事件
 
