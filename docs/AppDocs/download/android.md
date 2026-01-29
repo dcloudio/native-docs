@@ -8,7 +8,7 @@
 
 [百度云](https://pan.baidu.com/s/1AFjLggD7g6ue0iKgZ8yVyA?pwd=jrrb)，提取码: jrrb
 
-[和彩云](https://caiyun.139.com/m/i?115CnrGgpdvQS)，提取码: Wq8j
+[和彩云](https://yun.139.com/shareweb/#/w/i/2sUfBDp2GJAm2)
 
 * 更新uni-app离线打包支持，需使用HBuilderX（4.87.2025121004）版本生成本地打包App资源。
 * 修复 4.81版本引发的 uni.chooseImage 设置 crop 属性之后图片裁剪可能不生效的Bug [详情](https://ask.dcloud.net.cn/question/215441)
@@ -25,7 +25,7 @@
 
 [百度云](https://pan.baidu.com/s/1IQDhk2MhPf8AG9eXxfnGew?pwd=929t) ，提取码: 929t
 
-[和彩云](https://caiyun.139.com/m/i?115CnrGjAyY22)，提取码: QNcU
+[和彩云](https://yun.139.com/shareweb/#/w/i/2sUfBXqok629l)
 
 * 更新uni-app离线打包支持，需使用HBuilderX（4.87.2025112602-alpha）版本生成本地打包App资源。
 * 修复 录音功能在某些启用16KB模式的设备无法正常使用的Bug
