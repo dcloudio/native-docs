@@ -21,15 +21,13 @@
 
 ## Android 离线SDK - Alpha版
 
-### 2025年11月28日发布——HBuilderX（4.87.2025112602-alpha）
+### 2026年02月25日发布——HBuilderX（5.01.2026021122-alpha）
 
 [百度云](https://pan.baidu.com/s/1IQDhk2MhPf8AG9eXxfnGew?pwd=929t) ，提取码: 929t
 
 [和彩云](https://yun.139.com/shareweb/#/w/i/2sUfBXqok629l)
 
-* 更新uni-app离线打包支持，需使用HBuilderX（4.87.2025112602-alpha）版本生成本地打包App资源。
-* 修复 录音功能在某些启用16KB模式的设备无法正常使用的Bug
-* 修复 4.81版本引发的 uni.chooseImage 设置 crop 属性之后图片裁剪可能不生效的Bug [详情](https://ask.dcloud.net.cn/question/215441)
+* 更新uni-app离线打包支持，需使用HBuilderX（5.01.2026021122-alpha）版本生成本地打包App资源。
 
 [历史版本](https://pan.baidu.com/s/1KtOCtMZJSgfAayHNjTpdTg?pwd=4hvi)
 

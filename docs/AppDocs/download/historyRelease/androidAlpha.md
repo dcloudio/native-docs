@@ -1,3 +1,9 @@
+### 2025年11月28日发布——HBuilderX（4.87.2025112602-alpha）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.87.2025112602-alpha）版本生成本地打包App资源。
+* 修复 录音功能在某些启用16KB模式的设备无法正常使用的Bug
+* 修复 4.81版本引发的 uni.chooseImage 设置 crop 属性之后图片裁剪可能不生效的Bug [详情](https://ask.dcloud.net.cn/question/215441)
+
 ### 2025年11月10日发布——HBuilderX（4.86.2025110715-alpha）
 
 * 更新uni-app离线打包支持，需使用HBuilderX（4.86.2025110715-alpha）版本生成本地打包App资源。
