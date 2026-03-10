@@ -1,5 +1,9 @@
 ## Alpha版历次更新说明
 
+## 5.01.2026021122-alpha
+
+* 修复 4.81版本引发的 一键登录未勾选隐私协议时点击登录按钮无提示的Bug
+
 ## 5.0.2026013113-alpha
 
 * 修复 mapContext.includePoints 调用不生效的Bug [详情](https://ask.dcloud.net.cn/question/217064)

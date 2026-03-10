@@ -29,13 +29,13 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2026年02月11日发布——HBuilderX（5.01.2026021122-alpha）
+### 2026年03月06日发布——HBuilderX（5.02.2026030616-alpha）
 
-[和彩云](https://yun.139.com/shareweb/#/w/i/2sUfHKRU3Eqrv)
+[和彩云](https://yun.139.com/shareweb/#/w/i/2tyavBEvRPqel)
 
 [百度网盘，提取码: t584](https://pan.baidu.com/s/1diB3ZzQaIgTHn1A7lzxmNA?pwd=t584)
 
-* 修复 4.81版本引发的 一键登录未勾选隐私协议时点击登录按钮无提示的Bug
+无
 
 [历史版本，提取码: axgu](https://pan.baidu.com/s/1sMqsBL9I-4y0rqf2ZQ0VTw?pwd=axgu)
 
