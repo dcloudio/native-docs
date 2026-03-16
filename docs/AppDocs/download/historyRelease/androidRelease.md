@@ -1,3 +1,10 @@
+### 2025年12月11日发布——HBuilderX（4.87.2025121004）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.87.2025121004）版本生成本地打包App资源。
+* 修复 4.81版本引发的 uni.chooseImage 设置 crop 属性之后图片裁剪可能不生效的Bug [详情](https://ask.dcloud.net.cn/question/215441)
+* 修复 录音功能在某些启用16KB模式的设备无法正常使用的Bug
+* 修复 4.81版本引发的 云端打包勾选`对配置的js/nvue文件进行原生混淆`，安装后启动白屏的Bug [详情](https://ask.dcloud.net.cn/question/214978)
+
 ### 2025年11月04日发布——HBuilderX（4.84.2025110307）
 
 * 更新uni-app离线打包支持，需使用HBuilderX（4.84.2025110307）版本生成本地打包App资源。
