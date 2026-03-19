@@ -1,3 +1,13 @@
+### 2026年03月16日发布——HBuilderX（5.03.2026031210）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（5.03.2026031210）版本生成本地打包App资源。
+* 修复 mapContext.includePoints 调用不生效的Bug [详情](https://ask.dcloud.net.cn/question/217064)
+* 修复 input 组件设置 digit 属性光标调整失焦后数据错乱的Bug [详情](https://ask.dcloud.net.cn/question/203478)
+* 修复 地图导航组件遮挡地理位置文字的Bug [详情](https://ask.dcloud.net.cn/question/216973)
+* 修复 4.81版本引发的 image 组件加载图片可能导致应用崩溃的Bug [详情](https://ask.dcloud.net.cn/question/215781)
+* 修复 4.81版本引发的 开启uni安全网络无法访问云端云函数的Bug
+* 修复 vue页面中调用uts插件导出方法的参数存在复杂嵌套自定义类型时报`java.lang.IllegalArgumentException: method`错误
+
 ### 2025年12月11日发布——HBuilderX（4.87.2025121004）
 
 * 更新uni-app离线打包支持，需使用HBuilderX（4.87.2025121004）版本生成本地打包App资源。
