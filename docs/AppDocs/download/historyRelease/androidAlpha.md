@@ -1,3 +1,8 @@
+### 2026年03月11日发布——HBuilderX（5.03.2026031009-alpha）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（5.03.2026031009-alpha）版本生成本地打包App资源。
+* 修复 5.0版本引发的 uni-app项目导出带泛型的回调函数可能编译报错 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=26943)
+
 ### 2026年02月25日发布——HBuilderX（5.01.2026021122-alpha）
 
 * 更新uni-app离线打包支持，需使用HBuilderX（5.01.2026021122-alpha）版本生成本地打包App资源。

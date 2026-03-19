@@ -358,7 +358,7 @@ public class WXEntryActivity extends AbsWXCallbackActivity {
 
 |路径 | 文件名|
 |:- | :-| 
-|SDK/libs| ads-release.aar、beizi_ad_sdk_3.5.0.11.aar、beizi_fusion_sdk_4.90.4.11.aar、uniad_bz_adapter_4.90.4.0.aar|
+|SDK/libs| ads-release.aar、uniad_bz_adapter_5.2.2.0.aar、beizi_fusion_sdk_5.2.3.2.aar|
 
 ## 聚力阅盟
 
