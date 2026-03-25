@@ -27,5 +27,12 @@ export default {
       noResultsText: '没有找到${categoryText}相关内容',
       askNoResultsText: '以下为${categoryText}相关内容'
     }
-  }
+  },
+  enableAI: true,
+  aiPlatforms: [
+    'uni-app',
+    'uni-app x',
+    'uniCloud'
+  ],
+  aiChatForDocSearch: 'https://ai-assist-api.dcloud.net.cn/tbox/chatForDocSearch'
 }
