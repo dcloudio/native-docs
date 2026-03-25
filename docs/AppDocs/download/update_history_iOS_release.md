@@ -1,5 +1,9 @@
 ## 正式版历次更新说明
 
+## 5.04.2026031801
+
+无
+
 ## 5.03.2026031210
 
 * 修复 mapContext.includePoints 调用不生效的Bug [详情](https://ask.dcloud.net.cn/question/217064)
