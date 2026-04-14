@@ -4,13 +4,14 @@
 2. **注意：HBuilderX 3.2.5版本之后适配了AndroidX，升级时需要参考文档重新配置**
 3. **注意：HBuilderX 4.44版起，需要升级webview版本到1.5.0，如果遇到白屏问题可以参考[文档](/AppDocs/FAQ/android.md)配置。**
 
-### 2026年04月01日发布——HBuilderX（5.06.2026033105）
+### 2026年04月14日发布——HBuilderX（5.07.2026041006）
 
 [百度云](https://pan.baidu.com/s/1AFjLggD7g6ue0iKgZ8yVyA?pwd=jrrb)，提取码: jrrb
 
 [和彩云](https://yun.139.com/shareweb/#/w/i/2sUfBDp2GJAm2)
 
-* 更新uni-app离线打包支持，需使用HBuilderX（5.06.2026033105）版本生成本地打包App资源。
+* 更新uni-app离线打包支持，需使用HBuilderX（5.07.2026041006）版本生成本地打包App资源。
+* 修复 5.0版本引发的 5+App项目默认 User Agent 不正确可能导致 mui 无法正常跳转页面的Bug
 
 [历史版本](https://pan.baidu.com/s/1ZYxRVH23EbldPQqOxx21HQ?pwd=wk4i)
 
