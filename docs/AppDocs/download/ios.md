@@ -13,9 +13,9 @@
 
 ## iOS 离线SDK - 正式版
 
-### 2026年03月31日发布——HBuilderX（5.06.2026033105）
+### 2026年04月10日发布——HBuilderX（5.07.2026041006）
 
-[和彩云](https://yun.139.com/shareweb/#/w/i/2u8okosQEu8oe)
+[和彩云](https://yun.139.com/shareweb/#/w/i/2ur4YHdLTkQav)
 
 [百度网盘，提取码: a6sb](https://pan.baidu.com/s/1B5bLwMcEQ3P6LRSgl4tQ3g?pwd=a6sb)
 
