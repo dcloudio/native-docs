@@ -19,13 +19,14 @@
 
 ## Android 离线SDK - Alpha版
 
-### 2026年03月19日发布——HBuilderX（5.04.2026031906-alpha）
+### 2026年04月17日发布——HBuilderX（5.07.2026041610-alpha）
 
 [百度云](https://pan.baidu.com/s/1IQDhk2MhPf8AG9eXxfnGew?pwd=929t) ，提取码: 929t
 
 [和彩云](https://yun.139.com/shareweb/#/w/i/2sUfBXqok629l)
 
-* 更新uni-app离线打包支持，需使用HBuilderX（5.04.2026031906-alpha）版本生成本地打包App资源。
+* 更新uni-app离线打包支持，需使用HBuilderX（5.07.2026041610-alpha）版本生成本地打包App资源。
+* 修复 5.0版本引发的 5+App项目默认 User Agent 不正确可能导致 mui 无法正常跳转页面的Bug
 
 [历史版本](https://pan.baidu.com/s/1KtOCtMZJSgfAayHNjTpdTg?pwd=4hvi)
 
