@@ -32,7 +32,7 @@
   "dependencies": {
     "@dcloudio/docs-utils": "^1.0.8",
     "vuepress": "1.9.9",
-    "vuepress-theme-uniapp-official": "1.6.25"
+    "vuepress-theme-uniapp-official": "1.6.26"
   },
   "resolutions": {
     "terser-webpack-plugin": "1.4.6",
