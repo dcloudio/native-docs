@@ -28,13 +28,13 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2026年04月16日发布——HBuilderX（5.07.2026041610-alpha）
+### 2026年05月08日发布——HBuilderX（5.08.2026050815-alpha）
 
-[和彩云](https://yun.139.com/shareweb/#/w/i/2uETNCBQgMrov)
+[和彩云](https://yun.139.com/shareweb/#/w/i/2v3EARjLnddf4)
 
 [百度网盘，提取码: t584](https://pan.baidu.com/s/1diB3ZzQaIgTHn1A7lzxmNA?pwd=t584)
 
-无
+* 修复 iOS26以上版本横屏 rpx 计算错误的Bug [详情](https://ask.dcloud.net.cn/question/215260)
 
 [历史版本，提取码: axgu](https://pan.baidu.com/s/1sMqsBL9I-4y0rqf2ZQ0VTw?pwd=axgu)
 
