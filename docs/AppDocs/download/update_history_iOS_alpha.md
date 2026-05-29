@@ -1,5 +1,9 @@
 ## Alpha版历次更新说明
 
+## 5.08.2026050815-alpha
+
+* 修复 iOS26以上版本横屏 rpx 计算错误的Bug [详情](https://ask.dcloud.net.cn/question/215260)
+
 ## 5.07.2026041610-alpha
 
 无

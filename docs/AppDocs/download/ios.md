@@ -28,13 +28,15 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2026年05月08日发布——HBuilderX（5.08.2026050815-alpha）
+### 2026年05月25日发布——HBuilderX（5.11.2026052520-alpha）
 
-[和彩云](https://yun.139.com/shareweb/#/w/i/2v3EARjLnddf4)
+[和彩云](https://yun.139.com/shareweb/#/w/i/2v3EA2g9Hj7tj)
 
 [百度网盘，提取码: t584](https://pan.baidu.com/s/1diB3ZzQaIgTHn1A7lzxmNA?pwd=t584)
 
-* 修复 iOS26以上版本横屏 rpx 计算错误的Bug [详情](https://ask.dcloud.net.cn/question/215260)
+* 修复 生物认证模块无法使用的Bug [详情](https://ask.dcloud.net.cn/question/219834)
+* 更新 uni-ad 腾讯优量汇SDK 为 4.15.90 版；快手广告 SDK 为 5.4.10.1 版；快手内容联盟SDK 为 5.3.20.1 版；穿山甲&GroMore SDK 为 7.6.0.4 版；Sigmob广告联盟SDK 为 4.20.22 版；百度百青藤广告SDK 为 10.050 版；章鱼广告SDK 为 2.6.5.15 版；泛连广告SDK 为 2.9.0 版；华夏乐游SDK 为 2.20.3 版；支持618预算
+* 新增 uni-ad 支持 旺脉 渠道
 
 [历史版本，提取码: axgu](https://pan.baidu.com/s/1sMqsBL9I-4y0rqf2ZQ0VTw?pwd=axgu)
 
