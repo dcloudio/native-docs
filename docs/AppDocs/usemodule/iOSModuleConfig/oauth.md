@@ -1,3 +1,6 @@
+> HBuilderX 5.13+ 推荐使用本地 Pod 集成登录鉴权模块。登录基础模块使用 `Oauth`，一键登录使用 `Oauth-Univerify`，新浪微博登录使用 `Oauth-Sina`，QQ 登录使用 `Oauth-QQ`，微信登录使用 `Oauth-Wechat`。
+> 只有同时需要微信支付能力时，才使用 `Oauth-Wechat-PaySDK`，避免不需要支付能力的应用引入 PaySDK 版本。
+
 Oauth 模块支持
  
 - 手机号一键登录

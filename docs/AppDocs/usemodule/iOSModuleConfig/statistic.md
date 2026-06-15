@@ -1,3 +1,6 @@
+> HBuilderX 5.13+ 推荐使用本地 Pod 集成统计模块。统计基础模块使用 `Statistic`，友盟统计使用 `Statistic-Umeng`，Firebase 统计使用 `Statistic-Firebase`。
+> 手动集成时再参考下方依赖表；`Statistic-Firebase` 通常还需要添加 Firebase 生成的 `GoogleService-Info.plist`。
+
 ## 友盟统计
 ### 将友盟统计模块依赖库及资源添加到工程
 

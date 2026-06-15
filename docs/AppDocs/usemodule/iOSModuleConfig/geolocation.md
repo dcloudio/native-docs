@@ -1,3 +1,6 @@
+> HBuilderX 5.13+ 推荐使用本地 Pod 集成定位模块。系统定位使用 `Geolocation`，百度定位使用 `Geolocation-Baidu`，高德定位使用 `Geolocation-Gaode`。
+> 手动集成时再参考下方依赖表。
+
 ## 百度定位
 ### 将百度定位模块依赖库及资源添加到工程
 

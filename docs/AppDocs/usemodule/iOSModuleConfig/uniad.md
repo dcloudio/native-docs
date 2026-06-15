@@ -1,3 +1,37 @@
+> HBuilderX 5.13+ 推荐使用本地 Pod 集成 uni-AD 模块。启用任意广告平台 Pod 时会自动带上广告公共依赖 `UniAd-Base`。
+> 手动集成时再参考下方“依赖库 / 系统库 / 依赖资源”表格。
+
+
+### 5.13+ uni-AD Pod 模块对照
+
+| 广告平台 | Pod subspec | 说明 |
+| --- | --- | --- |
+| 穿山甲 | `UniAd-CSJ` | 自动依赖 `UniAd-Base` |
+| Gromore | `UniAd-Gromore` | 自动依赖 `UniAd-Base` |
+| 腾讯优量汇 | `UniAd-GDT` | 自动依赖 `UniAd-Base` |
+| 快手 | `UniAd-KS` | 自动依赖 `UniAd-Base` |
+| Sigmob | `UniAd-Sigmob` | 自动依赖 `UniAd-Base` |
+| 百度 | `UniAd-Baidu` | 自动依赖 `UniAd-Base` |
+| 微信小程序广告 | `UniAd-WM` | 自动依赖 `UniAd-Base` |
+| 旺脉 | `UniAd-WA` | 自动依赖 `UniAd-Base` |
+| AppLovin | `UniAd-AppLovin` | 自动依赖 `UniAd-Base` |
+| Google AdMob | `UniAd-GG` | 自动依赖 `UniAd-Base` |
+| AdMob Pangle Adapter | `UniAd-GG-Pangle` | 自动依赖 `UniAd-Base` |
+| Gromore 短剧 | `UniAd-GM-Content` | 示例工程已配置所需 CocoaPods source |
+| InMobi | `UniAd-InMobi` | 自动依赖 `UniAd-Base` |
+| IronSource | `UniAd-IronSource` | 自动依赖 `UniAd-Base` |
+| 快手内容联盟 | `UniAd-KS-Content` | 自动依赖 `UniAd-Base` |
+| Liftoff / Vungle | `UniAd-Liftoff` | 自动依赖 `UniAd-Base` |
+| Meta Audience Network | `UniAd-Meta` | 自动依赖 `UniAd-Base` |
+| Mintegral | `UniAd-Mintegral` | 自动依赖 `UniAd-Base` |
+| Pangle | `UniAd-Pangle` | 自动依赖 `UniAd-Base` |
+| UnityAds | `UniAd-Unity` | 自动依赖 `UniAd-Base` |
+| Oct | `UniAd-Oct` | 自动依赖 `UniAd-Base` |
+| 泛连 | `UniAd-FL` | 自动依赖 `UniAd-Base` |
+| 华夏乐游 | `UniAd-YT` | 自动依赖 `UniAd-Base` |
+
+5.13+ 示例工程 `Podfile` 已配置广告 SDK 需要的 CocoaPods source。启用 uni-AD 相关模块后，广告三方 SDK 会通过 CocoaPods 依赖集成，不需要再从 `SDK/Libs` 手动添加对应广告三方 SDK 库。
+
 ## uni-AD概述
 	uni-AD聚合目前国内流行的广告平台广点通（腾讯）、快手等，支持开屏广告和信息流、激励视频广告。
 ## 如何配置广告 

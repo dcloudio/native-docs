@@ -1,3 +1,6 @@
+> HBuilderX 5.13+ 推荐使用本地 Pod 集成实人认证模块，对应 Pod subspec 为 `FacialRecognitionVerify`。
+> 实人认证依赖 UTS 基础能力；手动集成时再参考下方依赖表。
+
 ## 实人认证
 3.7.6+ 版本新增支持
 > 注: 实人认证是`UTS插件`，依赖`UTS基础模块`，集成前需要参考[UTS内置模块](https://nativesupport.dcloud.net.cn/AppDocs/usemodule/iOSModuleConfig/uts.html)完成`UTS基础模块`的集成。
