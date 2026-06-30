@@ -28,13 +28,13 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2026年06月12日发布——HBuilderX（5.13.2026061207-alpha）
+### 2026年06月26日发布——HBuilderX（5.14.2026062614-alpha）
 
-[和彩云](https://yun.139.com/shareweb/#/w/i/2vMBN5EbAMCdy)
+[和彩云](https://yun.139.com/shareweb/#/w/i/2w2KLMr8X33xn)
 
 [百度网盘，提取码: t584](https://pan.baidu.com/s/1diB3ZzQaIgTHn1A7lzxmNA?pwd=t584)
 
-无
+* 修复 vue2 项目在 iOS 26.4 之后有概率启动白屏 [文档](https://ask.dcloud.net.cn/question/218144)
 
 [历史版本，提取码: axgu](https://pan.baidu.com/s/1sMqsBL9I-4y0rqf2ZQ0VTw?pwd=axgu)
 

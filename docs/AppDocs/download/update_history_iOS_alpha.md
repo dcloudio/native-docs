@@ -1,5 +1,9 @@
 ## Alpha版历次更新说明
 
+## 5.13.2026061207-alpha
+
+无
+
 ## 5.11.2026052520-alpha
 
 * 修复 生物认证模块无法使用的Bug [详情](https://ask.dcloud.net.cn/question/219834)
