@@ -32,7 +32,7 @@
 
 [和彩云](https://yun.139.com/shareweb/#/w/i/2w2KLMr8X33xn)
 
-[百度网盘，提取码: t584](https://pan.baidu.com/s/1diB3ZzQaIgTHn1A7lzxmNA?pwd=t584)
+[百度网盘，提取码: ky5t](https://pan.baidu.com/s/1uTqAkWAlFIQwIvJFd2uu6Q?pwd=ky5t)
 
 * 修复 vue2 项目在 iOS 26.4 之后有概率启动白屏 [文档](https://ask.dcloud.net.cn/question/218144)
 
