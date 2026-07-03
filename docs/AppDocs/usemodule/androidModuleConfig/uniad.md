@@ -361,6 +361,8 @@ public class WXEntryActivity extends AbsWXCallbackActivity {
 |:- | :-| 
 |SDK/libs| ads-release.aar、uniad_bz_adapter_5.2.2.0.aar、beizi_fusion_sdk_5.2.3.2.aar|
 
+<!--
+
 ## 聚力阅盟
 
 ### 库文件配置
@@ -370,6 +372,8 @@ public class WXEntryActivity extends AbsWXCallbackActivity {
 |路径		| 文件名						|
 |:-			| :-						|
 |SDK/libs	| YmDCloudymSdk20240617.aar	|
+
+-->
 
 ## 泛连
 
