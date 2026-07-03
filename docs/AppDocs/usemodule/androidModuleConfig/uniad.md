@@ -282,6 +282,7 @@ features 节点添加
 		</feature>
 ```
 
+<!--
 ## uniMP激励视频广告
 
 **最低支持版本：离线sdk 3.7.13**
@@ -339,7 +340,7 @@ public class WXEntryActivity extends AbsWXCallbackActivity {
 	</intent-filter>
 </activity>
 ```
-
+-->
 ## 章鱼
 
 ### 库文件配置
