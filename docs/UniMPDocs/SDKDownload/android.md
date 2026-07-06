@@ -5,15 +5,15 @@
 
 **⚠️注意：如果点击无法下载，可右键点击该链接->选择"链接存储为.."进行下载。**
 
-### 2025年11月11日发布
+### 2026年7月6日发布
 
-#### SDK 4.85 版本
+#### SDK 5.14 版本
 
-[点击下载SDK-Android@4.85.zip](https://web-ext-storage.dcloud.net.cn/unimpsdk/android/SDK-Android@4.85-20251111.zip)
+[点击下载SDK-Android@5.14.zip](https://web-ext-storage.dcloud.net.cn/unimpsdk/android/SDK-Android@5.14-20260706.zip)
 
 #### 更新日志
 
-+ 其他更新 [详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.85.2025110510.html)
++ 其他更新 [详情](https://download1.dcloud.net.cn/hbuilderx/changelog/5.14.2026070214.html)
 + 修复了部分内置依赖不支持16KB分页的问题
 
 ## 历史版本
