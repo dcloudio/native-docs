@@ -8,7 +8,7 @@
 
 [百度云](https://pan.baidu.com/s/1AFjLggD7g6ue0iKgZ8yVyA?pwd=jrrb)，提取码: jrrb
 
-[和彩云](https://yun.139.com/shareweb/#/w/i/2sUfBDp2GJAm2)
+[和彩云](https://yun.139.com/shareweb/#/w/i/2w2KLgoTHEPz0)
 
 * 更新uni-app离线打包支持，需使用HBuilderX（5.14.2026070214）版本生成本地打包App资源。
 * 修复 生物认证模块无法使用的Bug [详情](https://ask.dcloud.net.cn/question/219834)
