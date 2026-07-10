@@ -1,5 +1,10 @@
 ## 正式版历次更新说明
 
+## 5.14.2026070214
+
+* 修复 vue2 项目在 iOS 26.4 之后有概率启动白屏 [文档](https://ask.dcloud.net.cn/question/218144)
+* 修复 iOS26以上版本横屏 rpx 计算错误的Bug [详情](https://ask.dcloud.net.cn/question/215260)
+
 ## 5.07.2026041006
 
 无

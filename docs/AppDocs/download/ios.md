@@ -13,14 +13,13 @@
 
 ## iOS 离线SDK - 正式版
 
-### 2026年07月02日发布——HBuilderX（5.14.2026070214）
+### 2026年07月09日发布——HBuilderX（5.15.2026070915）
 
-[和彩云](https://yun.139.com/shareweb/#/w/i/2w2KJeeWGEkpl)
+[和彩云](https://yun.139.com/shareweb/#/w/i/2w2KR9Lo4Sedl)
 
 [百度网盘，提取码: a6sb](https://pan.baidu.com/s/1B5bLwMcEQ3P6LRSgl4tQ3g?pwd=a6sb)
 
-* 修复 vue2 项目在 iOS 26.4 之后有概率启动白屏 [文档](https://ask.dcloud.net.cn/question/218144)
-* 修复 iOS26以上版本横屏 rpx 计算错误的Bug [详情](https://ask.dcloud.net.cn/question/215260)
+* 修复 5.14版本引发的 使用 腾讯定位 提交云端打包可能报错的Bug [详情](https://ask.dcloud.net.cn/question/220711)
 
 [历史版本，提取码: ax9u](https://pan.baidu.com/s/1TqY4qqbi6xhKenOVECRbkw?pwd=ax9u)
 
