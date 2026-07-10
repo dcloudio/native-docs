@@ -1,3 +1,12 @@
+### 2026年07月03日发布——HBuilderX（5.14.2026070214）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（5.14.2026070214）版本生成本地打包App资源。
+* 修复 生物认证模块无法使用的Bug [详情](https://ask.dcloud.net.cn/question/219834)
+* 新增 uni-AD 支持 ad-drama 短剧组件 [文档](https://uniapp.dcloud.net.cn/uni-ad/ad-drama.html)
+* 更新 华夏乐游广告SDK为 4.7.8.1 版，解决与 uni-push 打包冲突的问题 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=30384)
+* 修复 5.0版本引发的 自定义 useragent 后获取返回值异常的Bug [详情](https://ask.dcloud.net.cn/question/218717)
+* 修复 5.0版本引发的 云端打包后在部分设备底部可能出现黑条的Bug [详情](https://ask.dcloud.net.cn/question/218801)
+
 ### 2026年04月14日发布——HBuilderX（5.07.2026041006）
 
 * 更新uni-app离线打包支持，需使用HBuilderX（5.07.2026041006）版本生成本地打包App资源。
