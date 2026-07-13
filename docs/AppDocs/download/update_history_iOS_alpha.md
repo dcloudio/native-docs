@@ -1,5 +1,9 @@
 ## Alpha版历次更新说明
 
+## 5.14.2026062614-alpha
+
+* 修复 vue2 项目在 iOS 26.4 之后有概率启动白屏 [文档](https://ask.dcloud.net.cn/question/218144)
+
 ## 5.13.2026061207-alpha
 
 无
