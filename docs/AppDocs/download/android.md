@@ -18,13 +18,13 @@
 
 ## Android 离线SDK - Alpha版
 
-### 2026年06月30日发布——HBuilderX（5.14.2026062614-alpha）
+### 2026年07月13日发布——HBuilderX（5.21.2026071110-alpha）
 
 [百度云](https://pan.baidu.com/s/1IQDhk2MhPf8AG9eXxfnGew?pwd=929t) ，提取码: 929t
 
 [和彩云](https://yun.139.com/shareweb/#/w/i/2sUfBXqok629l)
 
-* 更新uni-app离线打包支持，需使用HBuilderX（5.14.2026062614-alpha）版本生成本地打包App资源。
+* 更新uni-app离线打包支持，需使用HBuilderX（5.21.2026071110-alpha）版本生成本地打包App资源。
 
 [历史版本](https://pan.baidu.com/s/1KtOCtMZJSgfAayHNjTpdTg?pwd=4hvi)
 
