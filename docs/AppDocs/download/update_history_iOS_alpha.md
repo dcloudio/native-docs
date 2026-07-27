@@ -1,5 +1,9 @@
 ## Alpha版历次更新说明
 
+## 5.21.2026071110-alpha
+
+* 修复 5.14版本引发的 使用 腾讯定位 提交云端打包可能报错的Bug [详情](https://ask.dcloud.net.cn/question/220711)
+
 ## 5.14.2026062614-alpha
 
 * 修复 vue2 项目在 iOS 26.4 之后有概率启动白屏 [文档](https://ask.dcloud.net.cn/question/218144)

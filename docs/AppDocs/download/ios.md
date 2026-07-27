@@ -28,13 +28,13 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2026年07月11日发布——HBuilderX（5.21.2026071110-alpha）
+### 2026年07月25日发布——HBuilderX（5.22.2026072503-alpha）
 
-[和彩云](https://yun.139.com/shareweb/#/w/i/2w2KNmy4DAUuf)
+[和彩云](https://yun.139.com/shareweb/#/w/i/2wFGpH7kFKase)
 
 [百度网盘，提取码: bqch](https://pan.baidu.com/s/1zLstxvbj_QWFX03lSAfIVQ?pwd=bqch)
 
-* 修复 5.14版本引发的 使用 腾讯定位 提交云端打包可能报错的Bug [详情](https://ask.dcloud.net.cn/question/220711)
+* 修复 安全网络在部分设备可能加密失败的Bug [详情](https://ask.dcloud.net.cn/question/220743)
 
 [历史版本，提取码: axgu](https://pan.baidu.com/s/1sMqsBL9I-4y0rqf2ZQ0VTw?pwd=axgu)
 
