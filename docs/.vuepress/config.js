@@ -57,7 +57,8 @@ const config = {
       indexName: 'zh-uniapp',
       appId: 'PQIR5NL8CZ',
       searchParameters: { hitsPerPage: 50 }
-    }
+    },
+    versionCheck: false
   },
   markdown: {
     // toc: { includeLevel: [1, 2, 3, 4] },
