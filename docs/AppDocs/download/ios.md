@@ -30,7 +30,7 @@
 
 ### 2026年07月25日发布——HBuilderX（5.22.2026072503-alpha）
 
-[和彩云](https://yun.139.com/shareweb/#/w/i/2wFGpH7kFKase)
+[和彩云](https://yun.139.com/shareweb/#/w/i/2wFGSN8nenvto)
 
 [百度网盘，提取码: bqch](https://pan.baidu.com/s/1zLstxvbj_QWFX03lSAfIVQ?pwd=bqch)
 
