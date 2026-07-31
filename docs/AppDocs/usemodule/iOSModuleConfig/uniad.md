@@ -1,8 +1,21 @@
-> HBuilderX 5.13+ 推荐使用本地 Pod 集成 uni-AD 模块。启用任意广告平台 Pod 时会自动带上广告公共依赖 `UniAd-Base`。
-> 手动集成时再参考下方“依赖库 / 系统库 / 依赖资源”表格。
+> HBuilderX 5.13+ 的 iOS 离线 SDK 已改为通过 CocoaPods 集成广告三方 SDK，SDK 包中不再提供 `libGDTMobSDK.a`、`BUAdSDK.xcframework` 等广告三方库。请在 `Podfile` 中启用对应的 uni-AD Pod，不要再从 `SDK/Libs` 中查找或手动添加这些库。启用任意广告平台 Pod 时会自动带上广告公共依赖 `UniAd-Base`。
+> `DCUniAd*.xcframework` 等 uni-AD 模块库仍包含在离线 SDK 中，由本地 Pod 自动集成；广告平台三方 SDK、系统库和资源依赖同样由 CocoaPods 自动处理，无需手动添加。
 
 
-### 5.13+ uni-AD Pod 模块对照
+### 5.13+ 使用本地 Pod 集成
+
+在示例工程 `Podfile` 的 `uniapp_subspecs` 中添加需要使用的广告平台。例如，接入腾讯优量汇时添加 `UniAd-GDT`：
+
+```ruby
+uniapp_subspecs = [
+  'Core',
+  'UniAd-GDT',
+]
+```
+
+修改后执行 `pod install --no-repo-update`，并使用生成的 `.xcworkspace` 打开工程。对应的广告三方 SDK（例如优量汇的 GDTMobSDK）会由 CocoaPods 自动引入，无需手动添加 `libGDTMobSDK.a`。
+
+#### uni-AD Pod 模块对照
 
 | 广告平台 | Pod subspec | 说明 |
 | --- | --- | --- |
@@ -30,7 +43,7 @@
 | 泛连 | `UniAd-FL` | 自动依赖 `UniAd-Base` |
 | 华夏乐游 | `UniAd-YT` | 自动依赖 `UniAd-Base` |
 
-5.13+ 示例工程 `Podfile` 已配置广告 SDK 需要的 CocoaPods source。启用 uni-AD 相关模块后，广告三方 SDK 会通过 CocoaPods 依赖集成，不需要再从 `SDK/Libs` 手动添加对应广告三方 SDK 库。
+5.13+ 示例工程 `Podfile` 已配置广告 SDK 需要的 CocoaPods source。
 
 ## uni-AD概述
 	uni-AD聚合目前国内流行的广告平台广点通（腾讯）、快手等，支持开屏广告和信息流、激励视频广告。
@@ -61,6 +74,10 @@
 
  [参考:https://ask.dcloud.net.cn/article/36107](https://ask.dcloud.net.cn/article/36107)
 
+## 旧版手动集成依赖参考
+
+> 以下“依赖库 / 系统库 / 依赖资源”表格仅适用于 HBuilderX 5.12 及以下版本的 iOS 离线 SDK。HBuilderX 5.13+ 不再随 SDK 包提供表中的广告平台三方库，请使用上方的本地 Pod 集成方式。
+
 ## 今日头条穿山甲
 ### 添加依赖资源及文件
 
@@ -82,7 +99,7 @@
 
 |依赖库|系统库|依赖资源|
 |:--|:--|:--|
-|DCUniAdGdt.xcframework、libGDTMobSDK.a|AdSupport.framework、CoreLocation.framework、QuartzCore.framework、SystemConfiguration.framework、CoreTelephony.framework、Security.framework、StoreKit.framework、AVFoundation.framework、WebKit.framework、JavaScriptCore.framework、libz.tbd、libc++.tbd、libxml2.tbd、sqlite3.tbd|无|
+|DCUniAdGdt.xcframework、GDTMobSDK.xcframework、Tquic.xcframework|AdSupport.framework、CoreLocation.framework、QuartzCore.framework、SystemConfiguration.framework、CoreTelephony.framework、Security.framework、StoreKit.framework、AVFoundation.framework、WebKit.framework、JavaScriptCore.framework、libz.tbd、libc++.tbd、libxml2.tbd、sqlite3.tbd|无|
 
 ### 隐私清单
 优量汇的隐私清单需要手动合并到App的隐私清单中内容如下
@@ -136,7 +153,6 @@
 ![](https://native-res.dcloud.net.cn/images/uniapp/oauth/weixin_plist.png)
 
 
-
 ## 章鱼(4.31+版本支持)
 ### 添加依赖资源及文件
 
@@ -158,7 +174,6 @@
 |:--|:--|:--|
 |YouTuiAdSDK.xcframework、YTRelayFoundation.xcframework、DCUniAdYT.xcframework |AdSupport.framework|YouTuiAdSDK.bundle|
 
-
 ## 注意事项
 
 如果出现uni-AD业务状态提醒如下：
@@ -169,7 +184,7 @@
 
 2、如果是自己集成的广告（如，穿山甲、广点通），需要在Xcode工程中删除自己集成的广告，同时建议去uni-AD广告平台申请广告。
 
-3、以上增强广告配置，如果是uni项目 必须配置上libDCUniAdWeexModule.a
+3、HBuilderX 5.12 及以下版本手动集成 uni-AD 时，uni 项目必须添加 `libDCUniAdWeexModule.a`。HBuilderX 5.13+ 启用任意 `UniAd-*` Pod 后会自动依赖 `UniAd-Base` 并集成该库，无需手动添加。
 
 
 
