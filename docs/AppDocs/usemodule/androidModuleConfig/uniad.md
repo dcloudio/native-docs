@@ -359,7 +359,7 @@ public class WXEntryActivity extends AbsWXCallbackActivity {
 
 |路径 | 文件名|
 |:- | :-| 
-|SDK/libs| ads-release.aar、uniad_bz_adapter_5.2.2.0.aar、beizi_fusion_sdk_5.2.3.2.aar|
+|SDK/libs| ads-release.aar、uniad_bz-adapter-XXXX.aar、beizi_fusion_sdk_XXXX.aar|
 
 <!--
 
@@ -381,9 +381,58 @@ public class WXEntryActivity extends AbsWXCallbackActivity {
 
 将以下文件放入工程的libs目录下
 
-|路径		| 文件名																			|
-|:-			| :-																			|
-|SDK/libs	| ads-release.aar、Funlink_2.7.9_release.aar、Funlink_adapter_uniad_2.7.9.aar	|
+|路径		| 文件名																																												|
+|:-			| :-																																												|
+|SDK/libs	| ads-release.aar、Funlink_29003_20260507_release.aar、funlink_29104_20260428_release.aar、Funlink_adapter_fl_29003_20260507_release.aar、Funlink_adapter_uniad_2.9.0_77278214.aar	|
+
+## 佳投
+
+### 库文件配置
+
+将以下文件放入工程的libs目录下
+
+|路径		| 文件名																				|
+|:-			| :-																				|
+|SDK/libs	| ads-release.aar、advista-XXXX-release.aar、advista-uniad-adapter-XXXX-release.aar	|
+
+### Gradle配置
+
+在应用级别的gradle中添加下面依赖
+
+```groovy
+dependencies {
+    implementation "androidx.appcompat:appcompat:1.6.1"
+    implementation "com.google.android.material:material:1.10.0"
+    implementation "androidx.activity:activity:1.8.0"
+    implementation "androidx.constraintlayout:constraintlayout:2.1.4"
+}
+```
+
+## 旺脉
+
+### 库文件配置
+
+将以下文件放入工程的libs目录下
+
+|路径		| 文件名																	|
+|:-			| :-																	|
+|SDK/libs	| ads-release.aar、mm_adapter_uniad_XXXX.aar、wm_ad_sdk_XXXX_android.aar	|
+
+### Gradle配置
+
+在应用级别的gradle中添加下面依赖
+
+```groovy
+dependencies {
+    implementation "androidx.appcompat:appcompat:1.2.0"
+    implementation "com.google.android.material:material:1.10.0"
+    implementation "androidx.activity:activity:1.8.0"
+    implementation "com.android.support.constraint:constraint-layout:2.0.4"
+    implementation "com.squareup.okhttp3:okhttp:4.12.0"
+    implementation "com.squareup.okio:okio:3.6.0"
+    implementation "com.google.code.gson:gson:2.8.5"
+}
+```
 
 ## nvue配置
 
