@@ -1,5 +1,9 @@
 ## Alpha版历次更新说明
 
+## 5.22.2026072503-alpha
+
+* 修复 安全网络在部分设备可能加密失败的Bug [详情](https://ask.dcloud.net.cn/question/220743)
+
 ## 5.21.2026071110-alpha
 
 * 修复 5.14版本引发的 使用 腾讯定位 提交云端打包可能报错的Bug [详情](https://ask.dcloud.net.cn/question/220711)
