@@ -13,13 +13,13 @@
 
 ## iOS 离线SDK - 正式版
 
-### 2026年07月09日发布——HBuilderX（5.15.2026070915）
+### 2026年08月06日发布——HBuilderX（5.23.2026080626）
 
-[和彩云](https://yun.139.com/shareweb/#/w/i/2w2KR9Lo4Sedl)
+[和彩云](https://yun.139.com/shareweb/#/w/i/2wFGtMqeyF0zg)
 
 [百度网盘，提取码: a6sb](https://pan.baidu.com/s/1B5bLwMcEQ3P6LRSgl4tQ3g?pwd=a6sb)
 
-* 修复 5.14版本引发的 使用 腾讯定位 提交云端打包可能报错的Bug [详情](https://ask.dcloud.net.cn/question/220711)
+无
 
 [历史版本，提取码: ax9u](https://pan.baidu.com/s/1TqY4qqbi6xhKenOVECRbkw?pwd=ax9u)
 
