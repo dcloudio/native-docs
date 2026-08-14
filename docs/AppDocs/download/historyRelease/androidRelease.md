@@ -1,3 +1,11 @@
+### 2026年08月07日发布——HBuilderX（5.23.2026080626）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（5.23.2026080626）版本生成本地打包App资源。
+* 新增 UniPush 支持关闭应用启动时自动申请通知权限 [文档](https://uniapp.dcloud.net.cn/tutorial/app-push-unipush.html)
+* 修复 调用 uts插件 异步方法可能导致应用崩溃的Bug
+* 修复 部分设备获取不到底部系统导航栏高度导致显示异常的Bug
+* 修复 播放 m3u8 视频可能没有声音的Bug
+
 ### 2026年07月10日发布——HBuilderX（5.15.2026070915）
 
 * 更新uni-app离线打包支持，需使用HBuilderX（5.15.2026070915）版本生成本地打包App资源。
