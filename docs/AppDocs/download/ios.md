@@ -28,13 +28,13 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2026年08月03日发布——HBuilderX（5.23.2026080313-alpha）
+### 2026年08月29日发布——HBuilderX（5.25.2026082902-alpha）
 
-[和彩云](https://yun.139.com/shareweb/#/w/i/2wFGqqasRndh9)
+[和彩云](https://yun.139.com/shareweb/#/w/i/2xopfc8ur5n0f)
 
 [百度网盘，提取码: bqch](https://pan.baidu.com/s/1zLstxvbj_QWFX03lSAfIVQ?pwd=bqch)
 
-无
+* 更新 uni-AD模块 穿山甲&GroMore SDK 更新为 7.7.0.8 版
 
 [历史版本，提取码: axgu](https://pan.baidu.com/s/1sMqsBL9I-4y0rqf2ZQ0VTw?pwd=axgu)
 
