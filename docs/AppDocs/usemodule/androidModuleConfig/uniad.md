@@ -434,6 +434,31 @@ dependencies {
 }
 ```
 
+## 美数
+
+可选，国内广告。
+
+### 库文件配置
+
+将以下文件放入工程的libs目录下
+
+|路径		| 文件名																								|
+|:-			| :-																								|
+|SDK/libs	| ms-sdk_2.5.16.5_release.aar、uniad-ms-adapter_2.0.0.2_release.aar	|
+
+### Gradle配置
+
+在应用级别的gradle中添加下面依赖
+
+```groovy
+dependencies {
+    implementation "androidx.cardview:cardview:1.0.0"
+    implementation "com.google.code.gson:gson:2.8.5"
+    implementation "com.squareup.okhttp3:okhttp:3.12.1"
+}
+```
+
+
 ## nvue配置
 
 ### 库文件配置
