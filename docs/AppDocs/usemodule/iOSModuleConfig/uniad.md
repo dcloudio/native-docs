@@ -1,8 +1,36 @@
 > HBuilderX 5.13+ 的 iOS 离线 SDK 已改为通过 CocoaPods 集成广告三方 SDK，SDK 包中不再提供 `libGDTMobSDK.a`、`BUAdSDK.xcframework` 等广告三方库。请在 `Podfile` 中启用对应的 uni-AD Pod，不要再从 `SDK/Libs` 中查找或手动添加这些库。启用任意广告平台 Pod 时会自动带上广告公共依赖 `UniAd-Base`。
 > `DCUniAd*.xcframework` 等 uni-AD 模块库仍包含在离线 SDK 中，由本地 Pod 自动集成；广告平台三方 SDK、系统库和资源依赖同样由 CocoaPods 自动处理，无需手动添加。
 
+## uni-AD概述
+	uni-AD聚合目前国内流行的广告平台广点通（腾讯）、快手等，支持开屏广告和信息流、激励视频广告。
+## 如何配置广告
 
-### 5.13+ 使用本地 Pod 集成
+### 先去dcloud广告联盟[申请账号](https://uniad.dcloud.net.cn)
+
+### 然后配置多渠道
+在打包原生工程中找到工程的配置文件-Info.plist ，然后添加marketChannel节点，节点内容格式为：包名|应用标识|广告标识|渠道 如io.dcloud.HB|appid|adid|apple
+
+包名：对应xcode里的bundleid，如io.dcloud.HBuilder。
+
+应用标识：对应5+或uni-app项目manifest.json中appid。
+
+广告标识：联盟ID，开通广告后可在dev.dcloud.net.cn获取，如果没有开通广告，设置值为空即可。
+
+渠道：可以填apple。
+
+### 再按下面3个步骤配置参数：
+
+1.在info.plist文件里加DCLOUD_AD_ID节点，内容为自己申请的广告标识adid
+
+2.把marketChannel节点的广告标识换成申请的广告标识。如下图所示：
+
+![](https://img.cdn.aliyun.dcloud.net.cn/nativedocs/5SDKiOS/IntegrationProject/gongdqudao.png)
+
+3.在info.plist文件里配置NSUserTrackingUsageDescription隐私描述，详细配置可参考如下链接。
+
+ [参考:https://ask.dcloud.net.cn/article/36107](https://ask.dcloud.net.cn/article/36107)
+
+## 5.13+ 使用本地 Pod 集成
 
 在示例工程 `Podfile` 的 `uniapp_subspecs` 中添加需要使用的广告平台。例如，接入腾讯优量汇时添加 `UniAd-GDT`：
 
@@ -44,35 +72,6 @@ uniapp_subspecs = [
 | 华夏乐游 | `UniAd-YT` | 自动依赖 `UniAd-Base` |
 
 5.13+ 示例工程 `Podfile` 已配置广告 SDK 需要的 CocoaPods source。
-
-## uni-AD概述
-	uni-AD聚合目前国内流行的广告平台广点通（腾讯）、快手等，支持开屏广告和信息流、激励视频广告。
-## 如何配置广告 
-  
-### 先去dcloud广告联盟[申请账号](https://uniad.dcloud.net.cn)
-  
-### 然后配置多渠道
-在打包原生工程中找到工程的配置文件-Info.plist ，然后添加marketChannel节点，节点内容格式为：包名|应用标识|广告标识|渠道 如io.dcloud.HB|appid|adid|apple
-
-包名：对应xcode里的bundleid，如io.dcloud.HBuilder。
-
-应用标识：对应5+或uni-app项目manifest.json中appid。
-
-广告标识：联盟ID，开通广告后可在dev.dcloud.net.cn获取，如果没有开通广告，设置值为空即可。
-
-渠道：可以填apple。
-
-### 再按下面3个步骤配置参数：
-
-1.在info.plist文件里加DCLOUD_AD_ID节点，内容为自己申请的广告标识adid
-
-2.把marketChannel节点的广告标识换成申请的广告标识。如下图所示：
-
-![](https://img.cdn.aliyun.dcloud.net.cn/nativedocs/5SDKiOS/IntegrationProject/gongdqudao.png)
-
-3.在info.plist文件里配置NSUserTrackingUsageDescription隐私描述，详细配置可参考如下链接。
-
- [参考:https://ask.dcloud.net.cn/article/36107](https://ask.dcloud.net.cn/article/36107)
 
 ## 旧版手动集成依赖参考
 
