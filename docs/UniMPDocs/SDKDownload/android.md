@@ -5,16 +5,15 @@
 
 **⚠️注意：如果点击无法下载，可右键点击该链接->选择"链接存储为.."进行下载。**
 
-### 2026年7月6日发布
+### 2026年9月9日发布
 
-#### SDK 5.14 版本
+#### SDK 5.24 版本
 
-[点击下载SDK-Android@5.14.zip](https://web-ext-storage.dcloud.net.cn/unimpsdk/android/SDK-Android@5.14-20260706.zip)
+[点击下载SDK-Android@5.14.zip](https://web-ext-storage.dcloud.net.cn/unimpsdk/android/SDK-Android@5.24-20260909.zip)
 
 #### 更新日志
 
-+ 其他更新 [详情](https://download1.dcloud.net.cn/hbuilderx/changelog/5.14.2026070214.html)
-+ 修复了部分内置依赖不支持16KB分页的问题
++ 其他更新 [详情](https://download1.dcloud.net.cn/hbuilderx/changelog/5.24.2026081301.html)
 
 ## 历史版本
 > 历史版本仅提供上个正式版本的 SDK 下载
