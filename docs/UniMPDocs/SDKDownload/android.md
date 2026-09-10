@@ -20,7 +20,7 @@
 
 #### 下载地址
 
-链接: [https://pan.baidu.com/s/1cW54ARscEwxQQ6hLZxZiJg?pwd=3v94](https://pan.baidu.com/s/1cW54ARscEwxQQ6hLZxZiJg?pwd=3v94) 提取码: 3v94
+链接: [https://pan.baidu.com/s/19o5rDACcgO1mmwTkGNluKA?pwd=9i6b](https://pan.baidu.com/s/19o5rDACcgO1mmwTkGNluKA?pwd=9i6b) 提取码: 9i6b
 
 ## 升级SDK注意事项
 
