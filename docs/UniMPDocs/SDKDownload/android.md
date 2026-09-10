@@ -9,7 +9,7 @@
 
 #### SDK 5.24 版本
 
-[点击下载SDK-Android@5.14.zip](https://web-ext-storage.dcloud.net.cn/unimpsdk/android/SDK-Android@5.24-20260909.zip)
+[点击下载SDK-Android@5.24.zip](https://web-ext-storage.dcloud.net.cn/unimpsdk/android/SDK-Android@5.24-20260909.zip)
 
 #### 更新日志
 
