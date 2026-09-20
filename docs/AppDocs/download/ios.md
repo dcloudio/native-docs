@@ -13,13 +13,14 @@
 
 ## iOS 离线SDK - 正式版
 
-### 2026年08月13日发布——HBuilderX（5.24.2026081301）
+### 2026年09月18日发布——HBuilderX（5.26.2026091802）
 
-[和彩云](https://yun.139.com/shareweb/#/w/i/2wFGWLqPsxHju)
+[和彩云](https://yun.139.com/shareweb/#/w/i/2xTrEqWfBK02u)
 
 [百度网盘，提取码: a6sb](https://pan.baidu.com/s/1B5bLwMcEQ3P6LRSgl4tQ3g?pwd=a6sb)
 
-无
+* 更新 uni-AD模块 穿山甲&GroMore SDK 更新为 7.7.0.8 版
+* 更新 云端打包环境 XCode 为 26.6 版、iOS SDK 为 26.5 版
 
 [历史版本，提取码: ax9u](https://pan.baidu.com/s/1TqY4qqbi6xhKenOVECRbkw?pwd=ax9u)
 
