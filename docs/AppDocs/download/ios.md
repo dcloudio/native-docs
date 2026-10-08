@@ -29,9 +29,9 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2026年09月14日发布——HBuilderX（5.26.2026091402-alpha）
+### 2026年09月30日发布——HBuilderX（5.31.2026093020-alpha）
 
-[和彩云](https://yun.139.com/shareweb/#/w/i/2xG3vHu6kTqbr)
+[和彩云](https://yun.139.com/shareweb/#/w/i/2ygb9BvonFpyc)
 
 [百度网盘，提取码: bqch](https://pan.baidu.com/s/1zLstxvbj_QWFX03lSAfIVQ?pwd=bqch)
 
