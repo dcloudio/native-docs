@@ -13,14 +13,14 @@
 
 ## iOS 离线SDK - 正式版
 
-### 2026年09月18日发布——HBuilderX（5.26.2026091802）
+### 2026年10月24日发布——HBuilderX（5.33.2026102401）
 
-[和彩云](https://yun.139.com/shareweb/#/w/i/2xTrEqWfBK02u)
+[和彩云](https://yun.139.com/shareweb/#/w/i/2yA8x0Hnfjgf9)
 
 [百度网盘，提取码: a6sb](https://pan.baidu.com/s/1B5bLwMcEQ3P6LRSgl4tQ3g?pwd=a6sb)
 
-* 更新 uni-AD模块 穿山甲&GroMore SDK 更新为 7.7.0.8 版
-* 更新 云端打包环境 XCode 为 26.6 版、iOS SDK 为 26.5 版
+* 适配 UIScene 生命周期 [详情](https://ask.dcloud.net.cn/question/220695)
+* 更新 uni-AD 腾讯优量汇SDK 为 4.16.11 版；快手广告 SDK 5.3.20.1 版；Sigmob广告联盟SDK 为 5.2.0 版；百度百青藤广告SDK 为 10.061 版；章鱼广告SDK 为 2.6.10.7 版；华夏乐游SDK 为 2.22.0 版；美数广告SDK 为 2.7.25.0 版；支持双11预算
 
 [历史版本，提取码: ax9u](https://pan.baidu.com/s/1TqY4qqbi6xhKenOVECRbkw?pwd=ax9u)
 
@@ -35,7 +35,7 @@
 
 [百度网盘，提取码: bqch](https://pan.baidu.com/s/1zLstxvbj_QWFX03lSAfIVQ?pwd=bqch)
 
-无
+* 更新 uni-AD 腾讯优量汇SDK 为 4.16.11 版；快手广告 SDK 5.3.20.1 版；Sigmob广告联盟SDK 为 5.2.0 版；百度百青藤广告SDK 为 10.061 版；章鱼广告SDK 为 2.6.10.7 版；华夏乐游SDK 为 2.22.0 版；美数广告SDK 为 2.7.25.0 版；支持双11预算
 
 [历史版本，提取码: axgu](https://pan.baidu.com/s/1sMqsBL9I-4y0rqf2ZQ0VTw?pwd=axgu)
 
