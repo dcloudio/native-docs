@@ -28,13 +28,13 @@
 
 ## iOS 离线SDK - Alpha版
 
-### 2026年10月21日发布——HBuilderX（5.33.2026102115-alpha）
+### 2026年11月12日发布——HBuilderX（5.36.2026111207-alpha）
 
-[和彩云](https://yun.139.com/shareweb/#/w/i/2yA8vzB7y4Pbm)
+[和彩云](https://yun.139.com/shareweb/#/w/i/2yA8NCT4Twk0u)
 
 [百度网盘，提取码: bqch](https://pan.baidu.com/s/1zLstxvbj_QWFX03lSAfIVQ?pwd=bqch)
 
-* 更新 uni-AD 腾讯优量汇SDK 为 4.16.11 版；快手广告 SDK 5.3.20.1 版；Sigmob广告联盟SDK 为 5.2.0 版；百度百青藤广告SDK 为 10.061 版；章鱼广告SDK 为 2.6.10.7 版；华夏乐游SDK 为 2.22.0 版；美数广告SDK 为 2.7.25.0 版；支持双11预算
+无
 
 [历史版本，提取码: axgu](https://pan.baidu.com/s/1sMqsBL9I-4y0rqf2ZQ0VTw?pwd=axgu)
 
