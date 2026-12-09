@@ -4,13 +4,14 @@
 2. **注意：HBuilderX 3.2.5版本之后适配了AndroidX，升级时需要参考文档重新配置**
 3. **注意：HBuilderX 4.44版起，需要升级webview版本到1.5.0，如果遇到白屏问题可以参考[文档](/AppDocs/FAQ/android.md)配置。**
 
-### 2026年10月30日发布——HBuilderX（5.34.2026102909）
+### 2026年12月09日发布——HBuilderX（5.39.2026120809）
 
 [百度云](https://pan.baidu.com/s/1AFjLggD7g6ue0iKgZ8yVyA?pwd=jrrb)，提取码: jrrb
 
 [和彩云](https://yun.139.com/shareweb/#/w/i/2w2KLgoTHEPz0)
 
-* 更新uni-app离线打包支持，需使用HBuilderX（5.34.2026102909）版本生成本地打包App资源。
+* 更新uni-app离线打包支持，需使用HBuilderX（5.39.2026120809）版本生成本地打包App资源。
+* Android平台 修复 5.33版本引发的 高德定位无法返回地址信息的Bug [详情](https://ask.dcloud.net.cn/question/222105)
 
 [历史版本](https://pan.baidu.com/s/1ZYxRVH23EbldPQqOxx21HQ?pwd=wk4i)
 

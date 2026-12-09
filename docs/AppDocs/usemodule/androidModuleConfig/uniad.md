@@ -251,6 +251,28 @@ features 节点添加
 路径 | 文件名
 -|-
 SDK/libs| ads-release.aar、ads-gromore-release.aar、open_ad_sdk.aar
+SDK/libs| ads-release.aar、ads-gromore-content-release.aar、open_ad_sdk.aar
+
+#### 短剧配置
+
+打开project级别的build.gradle，添加如下两个仓库
+
+```
+// 在allprojects的repositories中添加
+maven {
+    url "https://artifact.bytedance.com/repository/Volcengine/"
+}
+maven {
+    url "https://artifact.bytedance.com/repository/pangle/"
+}
+```
+
+添加依赖
+
+```
+implementation 'com.pangle.cn:pangrowth-base:3.0.0.2'
+implementation 'com.pangle.cn:pangrowth-djx-sdk-lite:3.0.0.2'
+```
 
 ### Androidmanifest.xml配置
 
