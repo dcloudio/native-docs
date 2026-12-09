@@ -13,13 +13,13 @@
 
 ## iOS 离线SDK - 正式版
 
-### 2026年11月30日发布——HBuilderX（5.38.2026113003）
+### 2026年12月08日发布——HBuilderX（5.39.2026120809）
 
-[和彩云](https://yun.139.com/shareweb/#/w/i/2yA8RR79f5yf8)
+[和彩云](https://yun.139.com/shareweb/#/w/i/2zwSfv55Aqx6j)
 
 [百度网盘，提取码: a6sb](https://pan.baidu.com/s/1B5bLwMcEQ3P6LRSgl4tQ3g?pwd=a6sb)
 
-无
+* 修复 发行 DCloudUTSFoundation 和 DCloudExtAPI 框架的隐私清单文件 PrivacyInfo.xcprivacy 包含无效字段 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35614)
 
 [历史版本，提取码: ax9u](https://pan.baidu.com/s/1TqY4qqbi6xhKenOVECRbkw?pwd=ax9u)
 
