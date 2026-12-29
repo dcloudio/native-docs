@@ -13,7 +13,6 @@ uni小程序SDK原生开发者交流QQ群： 892918401
 ## 版本更新注意事项
 
 +  更新proguard.cfg混淆配置，文件在SDK文件夹根目录！
-
 +  将文档说的4个必须库全部替换更新uniMPSDK-release.aar、uniapp-release.aar、base_oaid_sdk.aar、android-gif-drawable-release@1.xx.aar。其他aar根据之前版本是否集成选择更新替换。
 
 
@@ -99,7 +98,8 @@ SDK资源必须都要拷贝到项目中。缺少则无法正常运行。如：as
 
 #### gradle配置
 以下为基础配置。具体可参考uniMPSDK示例DEMO中app/build.gradle文件
-```
+
+```gradle
 //必须配置
 def mfph = [
     //宿主包名
@@ -142,9 +142,6 @@ dependencies {
     implementation 'androidx.webkit:webkit:1.3.0'
 }
 ```
-
-
-
 
 ### uni小程序集成的第三方依赖库与宿主发生冲突
 
