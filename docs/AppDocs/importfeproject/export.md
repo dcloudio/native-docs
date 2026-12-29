@@ -27,12 +27,7 @@ SDK 下载页面有说明对应的版本号
 ![](https://img.cdn.aliyun.dcloud.net.cn/nativedocs/5SDKiOS/ImportResources/dao7.png)
 
 ### 通过vue-cli命令行创建的项目
-
-通过命令行 cd 到项目根目录，执行 `npm run build:app-plus`，会在 项目目录/dist/build/app-plus 下生成app打包资源。
-
-新建一个文件夹，以 manifest.json 中的 appid 字段为文件名，然后在文件夹中创建一个 www 目录，将 app-plus 文件夹下的资源拷贝到 www 目录中。
-
-![avatar](https://img.cdn.aliyun.dcloud.net.cn/nativedocs/5%2BSDK-android/image/5-17.png)
+不可直接通过cli命令生成本地打包App资源，需通过 HBuilderX 打开cli命令创建的项目，在 HBuilderX 可视化界面中操作导出。
 
 如果 manifest.json 中的 appid 字段为空，需要将项目拖进 HBuilderX 中重新获取一个 appid。**注意：appid不能随便填写，必须重新获取。**
 

@@ -8,38 +8,37 @@
 
 **离线SDK更新后编译报错，可根据报错信息查看离线相关模块依赖库是否有更新**
 
-**离线SDK 3.8.0版本之后，部分广告SDK由.a文件变更为.framework文件，穿山甲以及GromoreSDK由framework变更为xcframework[详情](https://nativesupport.dcloud.net.cn/AppDocs/usemodule/iOSModuleConfig/uniad.html)**
-
-**离线SDK 3.99版本之后，Paypal支付最低支持系统版本由iOS11变更为iOS13**
-
 **若使用百度网盘下载后解压失败，请使用和彩云下载**
 
 
 ## iOS 离线SDK - 正式版
 
-### 2024年05月08日发布——HBuilderX（4.15.2024050802）
+### 2026年12月08日发布——HBuilderX（5.39.2026120809）
 
-[和彩云，提取码: dwtz](https://caiyun.139.com/m/i?115CeUAGRSavx)
+[和彩云](https://yun.139.com/shareweb/#/w/i/2zwSfv55Aqx6j)
 
-[百度网盘，提取码: hwmb](https://pan.baidu.com/s/1lOkR8RasNFTKzoeyxPr3Ww?pwd=hwmb)
+[百度网盘，提取码: a6sb](https://pan.baidu.com/s/1B5bLwMcEQ3P6LRSgl4tQ3g?pwd=a6sb)
 
-无
+* 修复 发行 DCloudUTSFoundation 和 DCloudExtAPI 框架的隐私清单文件 PrivacyInfo.xcprivacy 包含无效字段 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=35614)
 
-[历史版本，提取码: auvs](https://pan.baidu.com/s/1xhzcuSVWNTKqachtuKU4hg?pwd=auvs)
+[历史版本，提取码: ax9u](https://pan.baidu.com/s/1TqY4qqbi6xhKenOVECRbkw?pwd=ax9u)
 
 [历次更新日志](update_history_iOS_release.md)
 
 
 ## iOS 离线SDK - Alpha版
 
-### 2024年06月24日发布——HBuilderX（4.22.2024062415-alpha）
+### 2026年12月27日发布——HBuilderX（5.41.2026122701-alpha）
 
-[和彩云，提取码: phdA](https://caiyun.139.com/m/i?115CopKDM9CL8)
+[和彩云](https://yun.139.com/shareweb/#/w/i/2zZhrxcAZboke)
 
-[百度网盘，提取码: z5wu](https://pan.baidu.com/s/17PsCdDEMYGp_I29mErsRbw?pwd=z5wu)
+[百度网盘，提取码: bqch](https://pan.baidu.com/s/1zLstxvbj_QWFX03lSAfIVQ?pwd=bqch)
 
-无
+* 更新 uni-AD 泛连广告SDK 为 2.9.0.4.3 版
+* 修复 uni.chooseImage() 从图片预览返回相册后关闭按钮消失的Bug
+* 修复 应用同时使用Gromore短剧与video组件提交云端打包后可能引发崩溃的Bug
+* 修复 发行 DCloudUTSFoundation 和 DCloudExtAPI 框架的隐私清单文件 `PrivacyInfo.xcprivacy` 包含无效字段
 
-[历史版本，提取码: mewk](https://pan.baidu.com/s/14D7VbdN0L16r5S8es3MuxQ?pwd=mewk)
+[历史版本，提取码: axgu](https://pan.baidu.com/s/1sMqsBL9I-4y0rqf2ZQ0VTw?pwd=axgu)
 
 [历次更新说明](update_history_iOS_alpha.md)

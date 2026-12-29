@@ -1,11 +1,16 @@
 const path = require('path');
 const { slugify } = require('@vuepress/shared-utils')
 const highlight = require('@vuepress/markdown/lib/highlight')
-const translatePlugin = require('./markdown/translate')
-const headerPlugin = require('./markdown/header')
-const createSidebar = require('./markdown/createSidebar')
 const { simplifySlugText } = require('./utils')
 const copyOptions = require('./config/copy');
+const {
+  translate,
+  header,
+  enhanceMd,
+  createSidebar,
+  normalizeLink,
+  createLLMSText,
+} = require('@dcloudio/docs-utils')
 
 const config = {
   theme: 'vuepress-theme-uniapp-official',
@@ -15,7 +20,17 @@ const config = {
       rel: 'shortcut icon',
       type: 'image/x-icon',
       href: 'https://vkceyugu.cdn.bspapp.com/VKCEYUGU-a90b5f95-90ba-4d30-a6a7-cd4d057327db/d23e842c-58fc-4574-998d-17fdc7811cc3.png?v=1556263038788'
-    }]
+    }],
+    ['meta', {
+      name: 'viewport', content: 'width=device-width, initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0'
+    }],
+    ['meta', {
+      itemprop: 'dateModified', content: new Date().toISOString()
+    }],
+    ['meta', {
+      name: 'last-modified', content: new Date().toISOString()
+    }],
+    ['script', { defer: true, src: `/baidu.js?${Date.now()}&v=${Date.now()}&version=${Date.now()}` }],
   ],
   locales: {
     '/': {
@@ -26,12 +41,10 @@ const config = {
     titleLogo: 'https://img.cdn.aliyun.dcloud.net.cn/nativedocs/nativesupport@2x.png',
     logo: 'https://vkceyugu.cdn.bspapp.com/VKCEYUGU-f184e7c3-1912-41b2-b81f-435d1b37c7b4/5a7f902b-21a7-4822-884f-925219eacc4b.png',
     // TODO use plugin/theme
-    sidebar: createSidebar(),
+    sidebar: createSidebar(path.resolve(__dirname, '../'), __dirname, 'https://nativesupport.dcloud.net.cn'),
     sidebarDepth: 0,
     nextLinks: false,
     prevLinks: false,
-    // TODO use theme
-    repo: 'dcloudio/uni-app',
     docsRepo: 'https://gitee.com/dcloud/native-docs',
     docsBranch: 'master',
     docsDir: 'docs',
@@ -44,7 +57,8 @@ const config = {
       indexName: 'zh-uniapp',
       appId: 'PQIR5NL8CZ',
       searchParameters: { hitsPerPage: 50 }
-    }
+    },
+    versionCheck: false
   },
   markdown: {
     // toc: { includeLevel: [1, 2, 3, 4] },
@@ -74,16 +88,16 @@ const config = {
 
       config
         .plugin('translate')
-        .use(translatePlugin)
+        .use(translate)
         .end()
         .plugin('convert-header')
-        .use(headerPlugin)
+        .use(header)
         .end()
-        .plugin('normallize-link')
-        .use(require('./markdown/normallizeLink'))
+        .plugin('normalize-link')
+        .use(normalizeLink)
         .end()
-				.plugin('img-add-attrs')
-				.use(require('./markdown/img-add-attrs'))
+        .plugin('enhance-md')
+        .use(enhanceMd)
     }
   },
   chainWebpack(config, isServer) {
@@ -93,7 +107,8 @@ const config = {
     )
   },
   plugins: [
-    ["vuepress-plugin-juejin-style-copy", copyOptions]
+    ["vuepress-plugin-juejin-style-copy", copyOptions],
+    [createLLMSText]
   ],
   /**
    *

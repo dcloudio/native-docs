@@ -11,11 +11,16 @@ uni小程序SDK，是为原生App打造的可运行基于 [uni-app](https://unia
 
 ### uni小程序SDK
 
-uni小程序SDK是原生SDK，提供 Android 版本 和 iOS 版本，需要在原生工程中集成，然后即可运行用`uni-app`框架开发的小程序前端项目，一套代码两端运行
+uni小程序SDK 提供让原生应用变身宿主的能力。集成后可以实现以小程序的形式 运行和管理`uni-app`框架开发的小程序前端项目，一套代码多端运行。
+
+支持 Android/iOS 平台  
+
+[uni-app x](https://doc.dcloud.net.cn/uni-app-x/)项目暂时仅 Android 平台支持，需下载插件 [uni-unimp](https://ext.dcloud.net.cn/plugin?id=17638) 
+
 
 **名词解释**
 
--  **宿主** ：想要构建小程序的原生App，集成uni小程序SDK的宿主
+-  **宿主** ：想要构建小程序的原生App/uni-app x应用，集成uni小程序SDK的宿主
 -  **小程序** ：运行在宿主中的前端代码编写的小程序项目，使用 uni-app 框架开发
 -  **wgt** ：小程序应用资源包，即使用 uni-app 框架开发的项目，导出的小程序应用资源包
 -  **HBuilderX** ：开发 uni-app 的 [IDE 工具](https://www.dcloud.io/hbuilderx.html)
@@ -38,17 +43,25 @@ uni小程序sdk的功能，与uni-app的app端功能相同，所有原生能力�
 ## 应用场景
 1. 宿主App构建自己的应用生态，可以面向广泛开发者，也可以定向部分开发者
 2. 原生App利用小程序模式对模块解耦，让不同模块的开发团队各自独立发版，灵活更新
-3. 原生App中部分功能使用uni-app实现，降低开发成本、提升发布效率
+3. 原生App中部分功能使用uni-app实现，降低开发成本、提升发布效率（这种场景如果功能模块比较复杂时启动小程序会比较慢，更推荐使用 [uni-app x 原生SDK](https://doc.dcloud.net.cn/uni-app-x/native/)）
 
 ## 集成流程
-1. 宿主开发者下载uni小程序sdk，根据文档集成到宿主App中
-2. 小程序开发者使用 HBuilderX 创建 uni-app 项目并开发功能，开发阶段可以直接在 HBuilderX 内置基座进行测试，开发完毕后在发行菜单导出wgt包
-3. 宿主开发者将 wgt 集成到宿主App中，可离线集成直接打包进去，也可以在线下载wgt
-4. 通过 uni小程序sdk 的 api 将 wgt 资源部署到运行路径，然后即可跳转到该资源对应的小程序应用中
-5. uni小程序支持 wgt升级，可以在小程序中直接调用 api 在线更新 wgt 资源，即热更新 [参考文档](https://ask.dcloud.net.cn/article/35667)
+
+#### 原生App
+
+0. 宿主开发者下载uni小程序sdk，根据文档集成到宿主App中
+1. 小程序开发者使用 HBuilderX 创建 uni-app 项目并开发功能，开发阶段可以直接在 HBuilderX 内置基座进行测试，开发完毕后在发行菜单导出wgt包
+2. 宿主开发者将 wgt 集成到宿主App中，可离线集成直接打包进去，也可以在线下载wgt
+3. 通过 uni小程序sdk 的 api 将 wgt 资源部署到运行路径，然后即可跳转到该资源对应的小程序应用中
+4. uni小程序支持 wgt升级，可以在小程序中直接调用 api 在线更新 wgt 资源，即热更新 [参考文档](https://ask.dcloud.net.cn/article/35667)
+
+#### uni-app x 应用
+
+uni-app x 应用可以用`uni_modules`插件的形式引入：[小程序sdk插件地址](https://ext.dcloud.net.cn/plugin?id=17638)
+
 
 ## 注意
-- uni小程序sdk 仅支持在原生App中集成使用，不支持 HBuilderX 打包生成的App中集成。如需在uni-app项目中使用，请加QQ群984388064申请
+- uni小程序sdk 仅支持在原生App/uni-app x 应用中集成使用，不支持 HBuilderX 打包生成的uni-app应用中集成。如需在uni-app项目中使用，请参考[uni-app项目中使用uni小程序](UniMPDocs/UniappHost/tutorial.md)
 - uni小程序sdk 支持同时运行多个小程序实例，但android平台最多打开三个
 - uni 小程序 sdk 无法使用插件市场中付费的原生插件
 

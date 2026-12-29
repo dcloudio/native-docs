@@ -1,3 +1,6 @@
+> HBuilderX 5.13+ 推荐使用本地 Pod 集成推送模块。推送基础模块使用 `Push`，UniPush / 个推使用 `Push-UniPush`，个推使用 `Push-Getui`，FCM 使用 `Push-FCM`。
+> 手动集成时再参考下方依赖表；`Push-FCM` 通常还需要添加 Firebase 生成的 `GoogleService-Info.plist`。
+
 ## 注意
 1.在工程中搜索 feature.plist 文件（位于PandoraApi.bundle中),在 Push 节点下,确保和下图所示一样
 

@@ -1,3 +1,45 @@
+### minSdkVersion设置的大于21时，应用启动白屏
+
+需要再AndroidManifest.xml的application节点添加`android:extractNativeLibs="true"`。参考：
+
+```xml
+    <application
+        android:extractNativeLibs="true">
+    </application>
+```
+
+### HBuilderX 4.44版，离线打包白屏或者无法进行页面跳转
+
+HBuilderX 4.44起需要升级webview的版本到1.5.0版本，build.gradle内配置参考：
+
+```
+implementation 'androidx.webkit:webkit:1.5.0'
+```
+
+### HBuilderX 4.41版，离线打包报`error: style attribute 'android:attr/windowOptOutEdgeToEdgeEnforcement' not found`
+
+从4.41版起，为了适配android 15，需要配置compileSdk 为 35、buildToolsVersion 为 35.0.0、Gradle 为 8.11.1 版、Android Gradle 插件为 8.7.3 版。
+
+### 当设置targetSdkVersion为34时，上架 google play 应用白屏
+
+如果targetSdkVersion设置为34时，需要在build.gradle的android节点下新增以下内容：
+
+```groovy
+packagingOptions {
+	jniLibs {
+		useLegacyPackaging true
+	}
+}
+```
+
+### 上架 google play 提示：SoLoader SDK 版本有问题
+
+需要在主模块的build.gradle的dependencies节点中添加SoLoader的依赖。参考代码：
+
+```groovy
+implementation "com.facebook.soloader:soloader:0.10.5"
+```
+
 ### 离线SDK集成实人认证时报错：`lib/*/libc++_shared.so`
 
 离线SDK集成实人认证如果出现`lib/*/libc++_shared.so`报错时，需要在module的build.gradle的android节点下添加如下内容

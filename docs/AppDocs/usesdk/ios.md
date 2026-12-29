@@ -1,6 +1,6 @@
 ## 开发环境
 
--  安装 Xcode 15 及以上版本 
+-  安装 Xcode 26.0 及以上版本 
 -  [HBuilderX下载](https://www.dcloud.io/hbuilderx.html)
 - App离线SDK下载：[最新iOS平台SDK下载](/AppDocs/download/ios.md)
 - 确保版本一致,请确保从HBuilderX导出的打包资源的HBuilderX的版本号和App离线SDK发布的版本号是一致的，如下2张图里的版本号：
@@ -188,6 +188,9 @@ Build为编译版本号，App Store判断升级使用，推荐与manifest.json�
 
      注意，这里的storyboard，不是普通的storyboard；
 	 注意，配置了广告之后，如果自定义的LaunchScreen.storyboard约束没设置好，会有启动页到广告页跳跃的视觉效果。
+	   
+### 配置开屏广告底部logo
+将要配置的图片命名为`dcloud_logo`并添加到项目资源中.
 
 ### 配置国际化，有2部分：
 
@@ -304,6 +307,17 @@ SDK 4.13之后的版本在示例工程中包含基础模块的隐私清单，4.1
 
 > 集成[uni-AD模块](/AppDocs/usemodule/iOSModuleConfig/uniad.md)以及[统计模块](/AppDocs/usemodule/iOSModuleConfig/statistic.md)需要根据该模块的文档补充填写隐私清单
 > 
+
+## uts插件@utsconfig
+**注意：需要HBuilder X 4.18版本及以上。**
+如果uni-app项目包括uts原生插件，资源导出之后会在resources目录下新增uni_modules目录。参考：
+![](https://web-ext-storage.dcloud.net.cn/native/doc/android/android_unimodules.png)
+### 添加uts依赖
+参考[UTS内置模块](https://nativesupport.dcloud.net.cn/AppDocs/usemodule/iOSModuleConfig/uts.html)
+
+### 配置uts插件
+uts原生插件制作及导入参考[UTS插件文档](https://doc.dcloud.net.cn/uni-app-x/native/use/iosuts.html)，将uts插件添加到项目工程中。
+
 ## 运行
 
 连接手机，编译运行，如果App成功跑起来了，说明原生工程配置完成。

@@ -1,3 +1,6 @@
+> HBuilderX 5.13+ 推荐使用本地 Pod 集成支付模块。支付基础模块使用 `Payment`，支付宝支付使用 `Payment-AliPay`，微信支付使用 `Payment-Wechat`，Apple IAP 使用 `Payment-IAP`，PayPal 使用 `Payment-Paypal`，Stripe 使用 `Payment-Stripe`。
+> 手动集成时再参考下方“依赖库 / 系统库 / 资源文件”表格。
+
 目前支持支付宝、微信支付、苹果内购支付、paypal支付、stripe支付：
 
 支付插件首先需要到各开放平台申请帐号,查看该[文档](http://ask.dcloud.net.cn/article/71)

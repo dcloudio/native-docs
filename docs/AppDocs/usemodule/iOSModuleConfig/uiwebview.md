@@ -1,3 +1,6 @@
+> HBuilderX 5.13+ 如需集成 UIWebView 兼容模块，推荐使用本地 Pod，对应 Pod subspec 为 `UIWebview`。
+> 手动集成时再参考下方依赖表。
+
 ### Appstore审核反馈废弃UIWebview APIs问题的说明
 iOS有UIWebview和WKWebview两种webview。从iOS13开始苹果将UIWebview列为过期API。
 

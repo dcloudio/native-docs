@@ -81,13 +81,12 @@ android {
 }
 dependencies {
 	xxxxxxxx
-	implementation('com.amap.api:3dmap:xxx')
-	implementation('com.amap.api:search:xxx')
+	implementation "com.amap.api:3dmap-location-search:10.0.700_loc6.4.5_sea9.7.2"
 }
 ```
 
 **注意事项：**
-+ xxx是版本号 版本号通过离线SDK中的demo获取相对应版本
++ 版本号通过离线SDK中的demo获取相对应版本
 + 本地集成的高德地图SDK需要删除相关aar文件 否则会导致sdk冲突
 + 高德定位与高德地图SDK集成冲突 需要注意 如果集成地图无须再配置定位
 
@@ -165,7 +164,7 @@ application节点下配置如下代码:
 ```
  <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="%api_key%" />
+            android:value="%api_key%" tools:replace="android:value" />
 ```
 
 api_key在[谷歌开发者](https://mapsplatform.google.com/)开通。

@@ -22,7 +22,7 @@ uni小程序SDK入口句柄,该类为工厂模式。通过`getInstance()`获取�
 |:----|:----
 |class|DCUniMPSDK对象
 
-#### DCUniMPSDK.getInstance().initialize(context, config, callback)
+#### initialize(context, config, callback)
 
 sdk初始化
 
@@ -58,7 +58,7 @@ DCUniMPSDK.getInstance().initialize(this, config, new IDCUniMPPreInitCallback() 
 });
 ```
 
-#### DCUniMPSDK.getInstance().isInitialize()
+#### isInitialize()
 
 SDK是否初始化成功
 
@@ -72,7 +72,7 @@ SDK是否初始化成功
 |:----|:----
 |boolean| true表示初始化成功 false表示失败
 
-#### DCUniMPSDK.getInstance().getAppBasePath(context)
+#### getAppBasePath(context)
 
 获取uni小程序运行路径
 
@@ -104,7 +104,7 @@ SDK是否初始化成功
 "/xxx/xxx/宿主包名/files/apps/__UNI__04E3A11/www/__UNI__04E3A11.wgt包中的资源"
 ```
 
-#### DCUniMPSDK.getInstance().releaseWgtToRunPathFromePath(appid, wgtPath, callBack)
+#### releaseWgtToRunPathFromePath(appid, wgtPath, callBack)
 
 将wgt包中的资源文件释放到uni小程序运行时路径下。
 
@@ -155,7 +155,7 @@ DCUniMPSDK.getInstance().releaseWgtToRunPathFromePath("__UNI__04E3A11", wgtPath,
 });
 ```
 
-#### DCUniMPSDK.getInstance().openUniMP(context, appid, splashClass, redirectPath, arguments)
+#### openUniMP(context, appid, splashClass, redirectPath, arguments)
 
 启动uni小程序，确保已初始化完毕再调用！可通过DCUniMPSDK.getInstance().isInitialize()判断。
 
@@ -222,7 +222,7 @@ try {
 
 
 
-#### DCUniMPSDK.getInstance().isExistsApp(appid)
+#### isExistsApp(appid)
 
 检查当前appid小程序是否已释放wgt资源 可用来检查当前appid资源是否存在
 
@@ -240,7 +240,7 @@ try {
 
 
 <a id="getAppVersionInfo"></a>
-#### DCUniMPSDK.getInstance().getAppVersionInfo(appid)
+#### getAppVersionInfo(appid)
 
 获取已运行过的小程序应用版本信息,没有运行过的小程序是无法正常获取到版本信息的。返回值需要判空处理!!!
 
@@ -275,7 +275,7 @@ if(jsonObject != null) {
 ```
 
 
-#### DCUniMPSDK.getInstance().setDefMenuButtonClickCallBack(callBack)
+#### setDefMenuButtonClickCallBack(callBack)
 
 设置menu点击事件回调接口
 
@@ -311,7 +311,7 @@ DCUniMPSDK.getInstance().setDefMenuButtonClickCallBack(new IMenuButtonClickCallB
 });
 ```
 
-#### DCUniMPSDK.getInstance().setUniMPOnCloseCallBack(callBack)
+#### setUniMPOnCloseCallBack(callBack)
 
 设置小程序被关闭事件监听
 
@@ -342,7 +342,7 @@ DCUniMPSDK.getInstance().setUniMPOnCloseCallBack(new IUniMPOnCloseCallBack() {
 });
 ```
 
-#### DCUniMPSDK.getInstance().setCapsuleCloseButtonClickCallBack(callBack)
+#### setCapsuleCloseButtonClickCallBack(callBack)
 
 设置小程序胶囊按钮点击"X"关闭事件监听，设置后原关闭逻辑将不再执行！交由宿主实现相关逻辑。v3.2.6
 
@@ -373,7 +373,7 @@ DCUniMPSDK.getInstance().setCapsuleCloseButtonClickCallBack(new IDCUniMPOnCapsul
 });
 ```
 
-#### DCUniMPSDK.getInstance().setCapsuleMenuButtonClickCallBack(callBack)
+#### setCapsuleMenuButtonClickCallBack(callBack)
 
 设置小程序胶囊按钮点击"..."菜单事件监听，设置后原菜单弹窗逻辑将不再执行！交由宿主实现相关逻辑。v3.2.6
 
@@ -400,7 +400,7 @@ DCUniMPSDK.getInstance().setCapsuleMenuButtonClickCallBack(new IDCUniMPOnCapsule
 });
 ```
 
-#### DCUniMPSDK.getInstance().startActivityForUniMPTask(appid, intent)
+#### startActivityForUniMPTask(appid, intent)
 
 启动一个Activity，当前Activity运行在小程序任务堆栈中。进程还是属于宿主进程。可正常使用宿主内存数据！关闭当前activity还会回到小程序。v3.2.6
 
@@ -431,7 +431,7 @@ DCUniMPSDK.getInstance().setCapsuleMenuButtonClickCallBack(new IDCUniMPOnCapsule
 });
 ```
 
-#### DCUniMPSDK.getInstance().setOnUniMPEventCallBack(callBack)
+#### setOnUniMPEventCallBack(callBack)
 
 设置监听小程序发送给宿主的事件
 
@@ -457,7 +457,8 @@ uni.sendNativeEvent("aa",a, function(e){
 DCUniMPSDK.getInstance().setOnUniMPEventCallBack(new IOnUniMPEventCallBack() {
 	@Override
 	public void onUniMPEventReceive(String appid, String event, Object data, DCUniMPJSCallback callback) {
-        callback.invoke( "测试数据");
+            // 当前是 main 线程
+            callback.invoke( "测试数据");
 	}
 });
 ```
@@ -469,7 +470,7 @@ uni小程序实例化接口对象。通过openUniMP获取。
 
 ### IUniMP 接口的方法介绍
 
-#### IUniMP.getAppid()
+#### getAppid()
 
 获取小程序的appid 唯一标识
 
@@ -484,7 +485,7 @@ uni小程序实例化接口对象。通过openUniMP获取。
 |String|小程序的appid
 
 <a id="getCurrentPageUrl"></a>
-#### IUniMP.getCurrentPageUrl()
+#### getCurrentPageUrl()
 
 获取运行时uni小程序的当前页面url 可用于页面直达等操作的地址。
 
@@ -500,7 +501,7 @@ uni小程序实例化接口对象。通过openUniMP获取。
 
 
 <a id="sendUniMPEvent"></a>
-#### IUniMP.sendUniMPEvent(event, data)
+#### sendUniMPEvent(event, data)
 
 宿主主动触发事件到正在运行的小程序。注意：需要已有小程序在运行才可成功
 
@@ -532,7 +533,7 @@ uni.onNativeEventReceive(function(event, data){
 ```
 
 
-#### IUniMP.isRuning()
+#### isRuning()
 
 判定当前小程序是否运行中
 
@@ -546,7 +547,7 @@ uni.onNativeEventReceive(function(event, data){
 |:----|:----
 |boolean|true表示运行中 false表示已停止运行
 
-#### IUniMP.showUniMP()
+#### showUniMP()
 
 当前小程序显示到前台。仅开启后台模式生效！v3.2.6+
 
@@ -560,7 +561,7 @@ uni.onNativeEventReceive(function(event, data){
 |:----|:----
 |boolean|true成功 false失败
 
-#### IUniMP.hideUniMP()
+#### hideUniMP()
 
 当前小程序退到后台。仅开启后台模式生效! v3.2.6+
 
@@ -574,7 +575,7 @@ uni.onNativeEventReceive(function(event, data){
 |:----|:----
 |boolean|true成功 false失败
 
-#### IUniMP.closeUniMP()
+#### closeUniMP()
 
 关闭当前小程序 v3.2.6+
 
@@ -612,7 +613,7 @@ DCSDKInitConfig config = new DCSDKInitConfig.Builder()
 
 ### DCSDKInitConfig.Builder 对象的方法介绍
 
-#### DCSDKInitConfig.Builder.setCapsule(isCapsule)
+#### setCapsule(isCapsule)
 
 设置是否使用胶囊按钮
 
@@ -626,7 +627,7 @@ uniapp页面没有配置navigationBar或titleNView则不会显示胶囊按钮 �
 |:----|:----|:----|:----
 |isCapsule|boolean|true|true使用胶囊按钮 false不使用
 
-#### DCSDKInitConfig.Builder.setCapsuleButtonStyle(style)
+#### setCapsuleButtonStyle(style)
 
 设置胶囊按钮Style
 
@@ -681,7 +682,7 @@ DCSDKInitConfig config = new DCSDKInitConfig.Builder()
 已废弃，类似场景使用 setEnableBackground 解决
 
 
-#### DCSDKInitConfig.Builder.setMenuDefFontSize(menuDefFontSize)
+#### setMenuDefFontSize(menuDefFontSize)
 
 设置菜单默认按钮字体大小
 
@@ -691,7 +692,7 @@ DCSDKInitConfig config = new DCSDKInitConfig.Builder()
 |:----|:----|:----|:----
 |menuDefFontSize|String|"22px"|按钮上文字大小 数字加"px"格式字符串
 
-#### DCSDKInitConfig.Builder.setMenuDefFontWeight(menuDefFontWeight)
+#### setMenuDefFontWeight(menuDefFontWeight)
 
 设置菜单默认按钮上文字的粗细
 
@@ -701,7 +702,7 @@ DCSDKInitConfig config = new DCSDKInitConfig.Builder()
 |:----|:----|:----|:----
 |menuDefFontWeight|String|"normal"|按钮上文字的粗细 可取值："normal"标准字体；"bold"加粗字体。
 
-#### DCSDKInitConfig.Builder.setMenuActionSheetItems(list)
+#### setMenuActionSheetItems(list)
 
 设置默认菜单按钮items
 
@@ -728,7 +729,7 @@ MenuActionSheetItem item = new MenuActionSheetItem("关于", "gy");
 ```
 
 
-#### DCSDKInitConfig.Builder.setNJS(boolean enable)
+#### setNJS(boolean enable)
 
 设置是否支持NJS功能，默认关闭
 
@@ -880,7 +881,7 @@ public class MySplashView implements IDCUniMPAppSplashView {
 |borderColor|string|#FFE5E5E5|胶囊按钮文案颜色 可取值："#RRGGBB" 和 "rgba(R,G,B,A)" 格式字符串，
 
 
-#### DCSDKInitConfig.Builder.setMenuDefFontColor(menuDefFontColor)
+#### setMenuDefFontColor(menuDefFontColor)
 
 设置菜单默认按钮文字有颜色
 

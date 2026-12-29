@@ -1,3 +1,6 @@
+> HBuilderX 5.13+ 推荐使用本地 Pod 集成地图模块。百度地图使用 `Map-Baidu`，高德地图使用 `Map-Gaode`，Google 地图使用 `Map-Google`。
+> 如只使用定位能力，可选择 `Geolocation`、`Geolocation-Baidu` 或 `Geolocation-Gaode`；手动集成时再参考下方依赖表。
+
 ## 百度地图 (仅vue页面支持)
 
 ### 添加依赖资源及文件

@@ -1,3 +1,204 @@
+### 2026年10月30日发布——HBuilderX（5.34.2026102909）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（5.34.2026102909）版本生成本地打包App资源。
+
+### 2026年09月18日发布——HBuilderX（5.33.2026102401）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（5.33.2026102401）版本生成本地打包App资源。
+* 升级 腾讯优量汇SDK为 4.710.1580 版；快手广告 SDK 为 5.9.10.1 版；穿山甲&GroMore SDK 为 7.8.1.4 版；Sigmob广告联盟SDK 为 4.25.86 版；章鱼广告SDK 为 2.6.10.10 版；泛连广告SDK 为 29012 版；华夏乐游SDK 为 4.9.5.8 版；佳投广告SDK 为 1.9.8 版；美数广告SDK 为 2.5.16.7 版
+* 更新 uni实人认证使用的阿里云金融级实人认证SDK为 2.3.52 版，适配支持 16KB 内存页面大小
+* 更新 UniPush 使用的个推 SDK 为 3.3.15 版，适配支持 16KB 内存页面大小
+* 更新 地图/定位模块 高德地图 SDK 为 11.2.100 版，高德定位 SDK 为 11.2.100 版
+
+### 2026年09月18日发布——HBuilderX（5.26.2026091802）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（5.26.2026091802）版本生成本地打包App资源。
+
+### 2026年08月13日发布——HBuilderX（5.24.2026081301）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（5.24.2026081301）版本生成本地打包App资源。
+
+### 2026年08月07日发布——HBuilderX（5.23.2026080626）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（5.23.2026080626）版本生成本地打包App资源。
+* 新增 UniPush 支持关闭应用启动时自动申请通知权限 [文档](https://uniapp.dcloud.net.cn/tutorial/app-push-unipush.html)
+* 修复 调用 uts插件 异步方法可能导致应用崩溃的Bug
+* 修复 部分设备获取不到底部系统导航栏高度导致显示异常的Bug
+* 修复 播放 m3u8 视频可能没有声音的Bug
+
+### 2026年07月10日发布——HBuilderX（5.15.2026070915）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（5.15.2026070915）版本生成本地打包App资源。
+
+### 2026年07月03日发布——HBuilderX（5.14.2026070214）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（5.14.2026070214）版本生成本地打包App资源。
+* 修复 生物认证模块无法使用的Bug [详情](https://ask.dcloud.net.cn/question/219834)
+* 新增 uni-AD 支持 ad-drama 短剧组件 [文档](https://uniapp.dcloud.net.cn/uni-ad/ad-drama.html)
+* 更新 华夏乐游广告SDK为 4.7.8.1 版，解决与 uni-push 打包冲突的问题 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=30384)
+* 修复 5.0版本引发的 自定义 useragent 后获取返回值异常的Bug [详情](https://ask.dcloud.net.cn/question/218717)
+* 修复 5.0版本引发的 云端打包后在部分设备底部可能出现黑条的Bug [详情](https://ask.dcloud.net.cn/question/218801)
+
+### 2026年04月14日发布——HBuilderX（5.07.2026041006）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（5.07.2026041006）版本生成本地打包App资源。
+* 修复 5.0版本引发的 5+App项目默认 User Agent 不正确可能导致 mui 无法正常跳转页面的Bug
+
+### 2026年04月01日发布——HBuilderX（5.06.2026033105）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（5.06.2026033105）版本生成本地打包App资源。
+
+### 2026年03月25日发布——HBuilderX（5.05.2026032417）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（5.05.2026032417）版本生成本地打包App资源。
+* 修复 5.0版本引发的 自定义 useragent 后获取返回值异常的Bug
+* 修复 5.0版本引发的 云端打包后在部分设备底部可能出现黑条的Bug
+
+### 2026年03月19日发布——HBuilderX（5.04.2026031801）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（5.04.2026031801）版本生成本地打包App资源。
+
+### 2026年03月16日发布——HBuilderX（5.03.2026031210）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（5.03.2026031210）版本生成本地打包App资源。
+* 修复 mapContext.includePoints 调用不生效的Bug [详情](https://ask.dcloud.net.cn/question/217064)
+* 修复 input 组件设置 digit 属性光标调整失焦后数据错乱的Bug [详情](https://ask.dcloud.net.cn/question/203478)
+* 修复 地图导航组件遮挡地理位置文字的Bug [详情](https://ask.dcloud.net.cn/question/216973)
+* 修复 4.81版本引发的 image 组件加载图片可能导致应用崩溃的Bug [详情](https://ask.dcloud.net.cn/question/215781)
+* 修复 4.81版本引发的 开启uni安全网络无法访问云端云函数的Bug
+* 修复 vue页面中调用uts插件导出方法的参数存在复杂嵌套自定义类型时报`java.lang.IllegalArgumentException: method`错误
+
+### 2025年12月11日发布——HBuilderX（4.87.2025121004）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.87.2025121004）版本生成本地打包App资源。
+* 修复 4.81版本引发的 uni.chooseImage 设置 crop 属性之后图片裁剪可能不生效的Bug [详情](https://ask.dcloud.net.cn/question/215441)
+* 修复 录音功能在某些启用16KB模式的设备无法正常使用的Bug
+* 修复 4.81版本引发的 云端打包勾选`对配置的js/nvue文件进行原生混淆`，安装后启动白屏的Bug [详情](https://ask.dcloud.net.cn/question/214978)
+
+### 2025年11月04日发布——HBuilderX（4.84.2025110307）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.84.2025110307）版本生成本地打包App资源。
+* 新增 支持贴片视频广告 [文档](https://uniapp.dcloud.net.cn/uni-ad/ad-video-component.html)
+* 修复 chooseLocation 在腾讯地图上缺少定位图标及选点图标的Bug [详情](https://ask.dcloud.net.cn/question/213494)
+* 修复 uni.getVideoInfo、uni.CompressVideo 可能不支持 uni.chooseMedia 返回路径的Bug
+* 修复 调用 uni.chooseLocation 导致网络请求 UserAgent 异常的Bug [详情](https://ask.dcloud.net.cn/question/211788)
+* 修复 在部分设备设置为定时切换显示模式时，获取的暗黑模式信息不准确的Bug [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=19922)
+* 新增 uni-ad模块 国外广告 支持 AppLovin 渠道
+* 更新 uni-ad 腾讯优量汇SDK Android为 4.660.1530 版；快手广告和快手内容联盟SDK Android为 4.9.20.1 版；穿山甲&GroMore SDK Android为 7.1.3.2 版；Sigmob广告联盟SDK Android为 4.24.7 版；章鱼广告SDK Android为 2.5.10.5 版；泛连广告SDK Android为 2.8.8 版；华夏乐游SDK Android为 3.14.9 版；AdScope倍孜广告SDK Android为 5.2.2.0 版；Google AdMob SDK Android 为 24.6.0 版；Mintegral SDK Android为 16.9.91.1 版；Pangle SDK Android为 7.6.0.3 版；Unity SDK Android为 4.16.1 版；Liftoff SDK Android为 7.5.1.0 版；InMobi SDK Android为 10.8.7.1 版；IronSource SDK Android为 9.0.0.0 版；支持双十一预算
+* 适配 Google Play 要求应用支持 16KB 内存页面大小 [详情](https://uniapp.dcloud.net.cn/tutorial/android-16kb.html)
+* 适配 Android16系统，解决应用会被底部系统导航栏遮挡、返回事件不触发等问题
+* 更新 分享/登录模块使用的 QQ SDK 为 3.5.17.3 版；分享/支付模块使用的 支付宝 SDK 为 15.8.38 版；定位模块使用的 腾讯定位 SDK 为 7.6.1.3 版
+* 修复 UniPush 在部分高版本设备不会弹出通知权限的Bug
+
+### 2025年07月15日发布——HBuilderX（4.76.2025082103）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.76.2025082103）版本生成本地打包App资源。
+
+### 2025年07月15日发布——HBuilderX（4.75.2025071105）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.75.2025071105）版本生成本地打包App资源。
+* 修复 pages.json 配置 tabBar 的 midButton 值为空时提交云端打包后启动应用可能无法进入首页的Bug
+
+### 2025年05月20日发布——HBuilderX（4.66.2025051912）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.66.2025051912）版本生成本地打包App资源。
+* 更新 uni-ad 华夏乐游广告SDK为 3.11.3 版；腾讯优量汇广告联盟SDK为 4.640.1510 版；倍孜广告SDK为 5.2.1.3 版；章鱼广告SDK为 1.6.3.6 版；sigmob广告联盟SDK为 4.22.2 版；泛连广告SDK为 2.8.4 版；快手广告联盟SDK为 3.3.76.5 版；穿山甲GroMore广告SDK到 6.8.1.7 版
+
+### 2025年05月14日发布——HBuilderX（4.65.2025051206）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.65.2025051206）版本生成本地打包App资源。
+
+### 2025年05月06日发布——HBuilderX（4.64.2025042916）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.64.2025042916）版本生成本地打包App资源。
+* 新增 uni-ad模块 国内广告支持 华夏乐游 渠道；iOS平台国内广告支持 泛连 渠道
+* 修复 plus.runtime.showPrivacyDialog 弹出隐私协议框点击`同意`后需重启才能生效的Bug
+
+### 2025年03月26日发布——HBuilderX（4.57.2025032405）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.57.2025032405）版本生成本地打包App资源。
+
+### 2025年03月13日发布——HBuilderX（4.56.2025031210）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.56.2025031210）版本生成本地打包App资源。
+* 修复 4.55版本引发的 组件 Button 在 nvue 页面设置 border-radius、border 和 iOS 表现不一致的Bug
+* 修复 4.41版本引发的 uni-AD 快捷开屏广告可能会不展示的Bug
+
+### 2025年03月07日发布——HBuilderX（4.55.2025030718）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.55.2025030718）版本生成本地打包App资源。
+* 更新 uni-ad 腾讯优量汇SDK 为 4.611.1481 版，适配android 15
+
+### 2025年01月06日发布——HBuilderX（4.45.2025010502）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.45.2025010502）版本生成本地打包App资源。
+* 修复 uni-ad 穿山甲&GroMore 静默状态下或在后台运行可能会获取MAC地址的问题
+
+### 2025年01月02日发布——HBuilderX（4.44.2024123110）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.44.2024123110）版本生成本地打包App资源。
+* Android平台 更新 uni-AD模块 泛连广告SDK为 2.8.1 版
+* Android平台 更新 一键登录使用的个验SDK为 3.2.0.0 版，修复安全检测报`receiver导出`风险问题 [详情](https://ask.dcloud.net.cn/question/202586)
+* Android平台 更新 云端打包环境 compileSdk 为 35、buildToolsVersion 为 35.0.0 、 Gradle 为 8.11.1 版、Android Gradle 插件为 8.7.3 版 [文档](https://uniapp.dcloud.net.cn/tutorial/app-env.html#android%E5%B9%B3%E5%8F%B0%E4%BA%91%E7%AB%AF%E6%89%93%E5%8C%85%E7%8E%AF%E5%A2%83)
+* Android平台 修复 配置 targetSdkVersion 为 35 后在安卓15设备页面底部内容可能会被系统按键导航栏盖住的Bug [详情](https://ask.dcloud.net.cn/question/202585)
+
+### 2024年11月29日发布——HBuilderX（4.36.2024112817）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.36.2024112817）版本生成本地打包App资源。
+* 新增 API uni.getLocation 支持腾讯定位 [详情](https://uniapp.dcloud.net.cn/tutorial/app-geolocation.html#tencent)
+* 新增 地图组件、chooseLocation、openLocation 支持使用腾讯地图 [详情](https://uniapp.dcloud.net.cn/component/map.html)
+* 修复 swiper-item个数动态减少后渲染和交互异常的Bug [详情](https://ask.dcloud.net.cn/question/175252)
+* 修复 4.25版本引发的 vue3项目 页面组件setup情况下子组件无法通过$root.$scope获取getAppWebview的Bug [详情](https://ask.dcloud.net.cn/question/199111)
+* 修复 targetsdkVersion 设置大于等于33 webview 深色模式不生效的Bug [详情](https://ask.dcloud.net.cn/question/198181)
+* 修复 部分横屏设备上二级页面显示可能不全的Bug [详情](https://ask.dcloud.net.cn/question/166536)
+* 更新 uni-AD模块 腾讯优量汇SDK Android为 4.603.1473 版，iOS为 4.15.10 版；快手广告和快手内容联盟SDK Android为 3.3.69 版，iOS为 3.3.69 版；穿山甲&GroMore SDK Android为 6.4.1.6 版，iOS为 6.4.1.0 版；Sigmob广告联盟SDK Android为 4.19.5 版，iOS为 4.15.5 版；百度百青藤广告SDK iOS为 5.371 版；Octopus章鱼移动广告SDK Android为 1.6.1.6 版；Google AdMob SDK iOS 为 11.10.0 版；Pangle SDK iOS为 6.2.0.8 版
+* 新增 uni-AD模块 国内广告支持 泛连、聚力阅盟 等渠道
+* 新增 云端打包支持 aaptOptions 配置 [文档](https://uniapp.dcloud.net.cn/collocation/manifest-app.html#aaptoptions)
+* 新增 云端打包支持 enableResourceOptimizations 配置关闭原生res资源文件名称混淆 [文档](https://uniapp.dcloud.net.cn/collocation/manifest-app.html#enableresourceoptimizations)
+* 更新 登录模块 Facebook SDK 为 17.0.2 版，解决误删`com.google.android.gms.permission.AD_ID`权限的Bug
+* 更新 UniPush 谷歌渠道 使用的个推 SDK 为 4.4.3.13 版，解决部分Android14设备无法拉起应用的Bug
+* 修复 UniPush 使用的个推消息推送 SDK 默认获取IMSI、关联启动应用导致无法通过合规检测的Bug
+* 修复 云端打包证书密码中包含特殊字符时可能提示 `Keystore was tampered with, or password was incorrect` 错误的Bug [详情](https://ask.dcloud.net.cn/question/201240)
+
+### 2024年10月08日发布——HBuilderX（4.29.2024093009）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.29.2024093009）版本生成本地打包App资源。
+
+### 2024年09月27日发布——HBuilderX（4.28.2024092502）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.28.2024092502）版本生成本地打包App资源。
+* 更新 SoLoader SDK 为 0.10.5 版，解决因 SoLoader 版本低可能无法通过 GooglePlay 审核的问题 详情
+* 修复 合规检测可能报 com.taobao.weex SDK 收集设备“AndroidID” 的Bug 详情
+* 修复 uni.chooseImage 选择拍摄可能会多次申请相机权限的Bug 详情
+* 修复 4.12版本引发的 部分场景下低版本webview语法错误的Bug 详情
+* 新增 uni-AD模块 支持 Octopus章鱼移动广告 和 AdScope倍孜广告 文档
+* 更新 uni-AD模块 Google AdMob SDK 为 23.2.0 版；Pangle SDK 为 6.2.0.0 版
+* 更新 云端打包环境 compileSdk 为 34、buildToolsVersion 为 34.0.0 、 Gradle 为 8.5 版、Android Gradle 插件为 8.2.2 版、JDK 为 Amazon corretto 17.0.12.7.1 版 文档
+* 修复 部分小米设备启动应用立即申请发送通知权限，解决小米商城审核问题 详情
+* 修复 高德地图可能被检测报频繁采集数据，解决vivo商城审核问题 详情
+* 修复 设置 targetSdkVersion 大于等于 29 时自定义启动图可能显示异常的Bug 详情
+* 修复 UniPush 使用的个推消息推送 SDK 默认获取应用列表、位置相关信息可能导致无法通过合规检测的Bug
+
+### 2024年07月23日发布——HBuilderX（4.24.2024072208）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.24.2024072208）版本生成本地打包App资源。
+* 修复 uni.chooseLocation 页面获取当前位置报错的Bug [详情](https://ask.dcloud.net.cn/question/195066)
+
+### 2024年07月10日发布——HBuilderX（4.23.2024070804）
+
+* 更新uni-app离线打包支持，需使用HBuilderX（4.23.2024070804）版本生成本地打包App资源。
+* 更新 uni-AD模块 腾讯优量汇SDK Android为 4.575.1445 版，iOS为 4.14.76 版；快手广告SDK iOS为 3.3.65 版；穿山甲&GroMore SDK Android为 6.1.0.4 版，iOS为 6.2.0.0 版；Sigmob广告联盟SDK Android为 4.17.1 版，iOS为 4.13.0 版；百度百青藤广告SDK Android为 9.35 版
+* 更新 地图/定位模块 高德地图 SDK 为 10.0.700 版，高德定位 SDK 为 6.4.5 版，解决华为Mate60及后续设备定位失败的Bug [详情](https://ask.dcloud.net.cn/question/187119)
+* 更新 uni实人认证使用的阿里云金融级实人认证SDK为 2.3.16.1 版
+* 更新 一键登录、UniPush 使用的个推核心组件 SDK 为 3.2.16.0 版，一键登录 使用的个验SDK为 3.1.7.0 版，UniPush 使用的个推SDK为 3.3.7.0 版，适配小米应用商店的隐私合规要求
+* 更新 登录模块 Facebook SDK 为 17.0.0 版，去除`com.google.android.gms.permission.AD_ID`权限，解决谷歌审核报`您的应用未使用广告 ID`的Bug [详情](https://ask.dcloud.net.cn/question/179709)
+* 更新 统计模块 google渠道友盟统计 SDK 为 9.6.8 版，解决可能无法通过 GooglePlay 审核的问题 [详情](https://ask.dcloud.net.cn/question/189922)
+* 修复 uni-AD 信息流广告可能出现的广告加载成功但是无法展示的Bug
+
+### 2024年05月08日发布——HBuilderX（4.15.2024050802）
+
++ 更新uni-app离线打包支持，需使用HBuilderX（4.15.2024050802）版本生成本地打包App资源。
+
 ### 2024年04月30日发布——HBuilderX（4.14.2024043008）
 
 + 更新uni-app离线打包支持，需使用HBuilderX（4.14.2024043008）版本生成本地打包App资源。

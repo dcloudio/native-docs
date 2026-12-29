@@ -251,6 +251,28 @@ features 节点添加
 路径 | 文件名
 -|-
 SDK/libs| ads-release.aar、ads-gromore-release.aar、open_ad_sdk.aar
+SDK/libs| ads-release.aar、ads-gromore-content-release.aar、open_ad_sdk.aar
+
+#### 短剧配置
+
+打开project级别的build.gradle，添加如下两个仓库
+
+```
+// 在allprojects的repositories中添加
+maven {
+    url "https://artifact.bytedance.com/repository/Volcengine/"
+}
+maven {
+    url "https://artifact.bytedance.com/repository/pangle/"
+}
+```
+
+添加依赖
+
+```
+implementation 'com.pangle.cn:pangrowth-base:3.0.0.2'
+implementation 'com.pangle.cn:pangrowth-djx-sdk-lite:3.0.0.2'
+```
 
 ### Androidmanifest.xml配置
 
@@ -282,6 +304,7 @@ features 节点添加
 		</feature>
 ```
 
+<!--
 ## uniMP激励视频广告
 
 **最低支持版本：离线sdk 3.7.13**
@@ -339,29 +362,125 @@ public class WXEntryActivity extends AbsWXCallbackActivity {
 	</intent-filter>
 </activity>
 ```
-<!--
-## 360广告
+-->
+## 章鱼
 
 ### 库文件配置
 
 将以下文件放入工程的libs目录下
 
-路径 | 360聚合模块配置 | 360聚合穿山甲模块配置 | 360聚合广点通模块配置
-- | - | - | -
-SDK/libs| ads-release.aar、ads-360-release.aar、torch-adcore-5.12.3140.aar | open_ad_sdk.aar、torch-plcsjsdk-5.12.3140.aar | torch-plgdtapi-5.12.3140.aar、torch-plgdtsdk-5.12.3140.aar
+|路径 | 文件名|
+|:- | :-| 
+|SDK/libs| ads-release.aar、octopus_ad_sdk_XXXX.aar、uniad-zy-release.aar|
 
-**如果没有在360聚合平台申请穿山甲和广点通的广告，则对应的aar不需要添加**
+## 倍孜
 
-### dcloud_properties.xml配置
+### 库文件配置
 
-features 节点添加
+将以下文件放入工程的libs目录下
 
-```
-        <feature name="Ad" value="io.dcloud.feature.ad.AdFlowFeatureImpl">
-            <module name="360" value="io.dcloud.feature.ad.juhe360.AD360Module"/>
-        </feature>
-```
+|路径 | 文件名|
+|:- | :-| 
+|SDK/libs| ads-release.aar、uniad_bz-adapter-XXXX.aar、beizi_fusion_sdk_XXXX.aar|
+
+<!--
+
+## 聚力阅盟
+
+### 库文件配置
+
+将以下文件放入工程的libs目录下
+
+|路径		| 文件名						|
+|:-			| :-						|
+|SDK/libs	| YmDCloudymSdk20240617.aar	|
+
 -->
+
+## 泛连
+
+### 库文件配置
+
+将以下文件放入工程的libs目录下
+
+|路径		| 文件名																																												|
+|:-			| :-																																												|
+|SDK/libs	| ads-release.aar、Funlink_29003_20260507_release.aar、funlink_29104_20260428_release.aar、Funlink_adapter_fl_29003_20260507_release.aar、Funlink_adapter_uniad_2.9.0_77278214.aar	|
+
+## 佳投
+
+### 库文件配置
+
+将以下文件放入工程的libs目录下
+
+|路径		| 文件名																				|
+|:-			| :-																				|
+|SDK/libs	| ads-release.aar、advista-XXXX-release.aar、advista-uniad-adapter-XXXX-release.aar	|
+
+### Gradle配置
+
+在应用级别的gradle中添加下面依赖
+
+```groovy
+dependencies {
+    implementation "androidx.appcompat:appcompat:1.6.1"
+    implementation "com.google.android.material:material:1.10.0"
+    implementation "androidx.activity:activity:1.8.0"
+    implementation "androidx.constraintlayout:constraintlayout:2.1.4"
+}
+```
+
+## 旺脉
+
+### 库文件配置
+
+将以下文件放入工程的libs目录下
+
+|路径		| 文件名																	|
+|:-			| :-																	|
+|SDK/libs	| ads-release.aar、mm_adapter_uniad_XXXX.aar、wm_ad_sdk_XXXX_android.aar	|
+
+### Gradle配置
+
+在应用级别的gradle中添加下面依赖
+
+```groovy
+dependencies {
+    implementation "androidx.appcompat:appcompat:1.2.0"
+    implementation "com.google.android.material:material:1.10.0"
+    implementation "androidx.activity:activity:1.8.0"
+    implementation "com.android.support.constraint:constraint-layout:2.0.4"
+    implementation "com.squareup.okhttp3:okhttp:4.12.0"
+    implementation "com.squareup.okio:okio:3.6.0"
+    implementation "com.google.code.gson:gson:2.8.5"
+}
+```
+
+## 美数
+
+可选，国内广告。
+
+### 库文件配置
+
+将以下文件放入工程的libs目录下
+
+|路径		| 文件名																								|
+|:-			| :-																								|
+|SDK/libs	| ms-sdk_2.5.16.5_release.aar、uniad-ms-adapter_2.0.0.2_release.aar	|
+
+### Gradle配置
+
+在应用级别的gradle中添加下面依赖
+
+```groovy
+dependencies {
+    implementation "androidx.cardview:cardview:1.0.0"
+    implementation "com.google.code.gson:gson:2.8.5"
+    implementation "com.squareup.okhttp3:okhttp:3.12.1"
+}
+```
+
+
 ## nvue配置
 
 ### 库文件配置

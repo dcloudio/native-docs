@@ -2,10 +2,6 @@
 
 提供相对 HBuilderX 最新正式版 及上个正式版本的 SDK 下载，如果您当前集成的 SDK 版本低于 HBuilderX 版本，但是功能都正常的话可以选择不升级 SDK，按照这个 [文档](https://ask.dcloud.net.cn/article/35627) 添加配置可以屏蔽版本不一致的弹窗提示，框架正常情况都是向下兼容的，您也可以查看一下更新日志考虑是否升级 SDK。
 
-## Xcode 15 运行说明
-
-⚠️ 使用 Xcode15 运行在 iOS14 及以下低版本的设备时，打开小程序时可能会出现莫名其妙的崩溃问题，这是因为新版本 Xcode 编译器对低版本的iOS兼容性存在问题，需要在工程的 `build setting -> Other linker flags `中添加 `-ld64`，然后重新运行即可;
-
 ## SDK 升级说明
 **⚠️注意：功能模块中的依赖库需要依赖基础模块的库，更新SDK版本时，需要将使用到的基础库和功能模块的依赖库及资源文件统一升级，如果仅升级部分库可能会导致版本不一致出现问题；**
 
@@ -13,11 +9,12 @@
 
 ## 更新日志
 
-#### SDK 4.15
-[点击下载 UniMP_iOS_SDK](https://web-ext-storage.dcloud.net.cn/unimpsdk/ios/UniMPSDK_iOS@4.15.zip)
 
-+ 修改逻辑小程序SDK环境不清理 tmp 目录
-+ [其他更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.15.2024050802.html)
+#### SDK 5.24
+[点击下载 UniMP_iOS_SDK](https://web-ext-storage.dcloud.net.cn/unimpsdk/ios/UniMPSDK_iOS@5.24.zip)
+
++ [更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/5.24.2026081301.html)
+
 
 
 ## 历史版本
@@ -25,6 +22,41 @@
 
 #### 下载地址
 链接: [https://pan.baidu.com/s/1UCsDFTc7IdhgCarPmuGHaQ](https://pan.baidu.com/s/1UCsDFTc7IdhgCarPmuGHaQ)  密码: edh1
+
+
+#### SDK 5.15
++ [更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/5.15.2026070915.html)
+
+#### SDK 4.75
++ [更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.75.2025071105.html)
+
+#### SDK 4.66
++ [更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.66.2025051912.html)
+
+#### SDK 4.65
++ [更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.65.2025051206.html)
+
+#### SDK 4.57
++ [更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.57.2025032507.html)
+
+#### SDK 4.56
++ [更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.56.2025031210.html)
+
+#### SDK 4.45
++ [更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.45.2025010502.html)
+
+#### SDK 4.36
++ [更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.36.2024112817.html)
+
+#### SDK 4.29
++ [更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.29.2024093009.html)
+
+#### SDK 4.24
++ [其他更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.24.2024072208.html)
+
+#### SDK 4.15
++ 修改逻辑小程序SDK环境不清理 tmp 目录
++ [其他更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.15.2024050802.html)
 
 #### SDK 4.08
 + [更新详情](https://download1.dcloud.net.cn/hbuilderx/changelog/4.08.2024040127.html)

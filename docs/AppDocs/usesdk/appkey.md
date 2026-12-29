@@ -50,6 +50,10 @@ buildTypes {
             android:value="替换为自己申请的Appkey" />
 ```
 
+#### 注意事项
+- 上架google play时不建议更新签名密钥，更新之后会导致部分设备appkey校验失败。
+- 首次更改签名密钥时不要选`让 Google 管理并保护您的应用签名密钥（推荐）`。google play无法下载证书源文件。
+
 #### IOS
 
 请点击下面链接参考IOS平台的配置Appkey章节

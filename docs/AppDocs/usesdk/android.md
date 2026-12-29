@@ -42,6 +42,8 @@ Package name作为应用标志，涉及申请第三方平台账号，一般情�
 	
 ## 配置工程
 
+注意：从HBuilderX4.81版起，为了适配16kb，需要配置compileSdk 为 36、buildToolsVersion 为 36.0.0、Gradle 为 8.14.3 版、Android Gradle 插件为 8.12.0 版。
+
 1. 基础库配置
 
 	将lib.5plus.base-release.aar、android-gif-drawable-release@1.2.23.aar、uniapp-v8-release.aar、oaid_sdk_1.0.25.aar、install-apk-release.aar和breakpad-build-release.aar拷贝到libs目录下
@@ -61,14 +63,21 @@ Package name作为应用标志，涉及申请第三方平台账号，一般情�
 	```
     implementation fileTree(include: ['*.jar'], dir: 'libs')
     implementation fileTree(include: ['*.aar'], dir: 'libs')
-    implementation 'androidx.appcompat:appcompat:1.0.0'
-    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
-    implementation 'androidx.recyclerview:recyclerview:1.0.0'
-    implementation 'com.facebook.fresco:fresco:2.5.0'
-    implementation "com.facebook.fresco:animated-gif:2.5.0"
+    implementation 'androidx.appcompat:appcompat:1.1.0'
+    implementation 'androidx.localbroadcastmanager:localbroadcastmanager:1.0.0'
+    implementation 'androidx.core:core:1.6.0'
+    implementation "androidx.fragment:fragment:1.1.0"
+    implementation 'androidx.recyclerview:recyclerview:1.1.0'
+    implementation "com.facebook.fresco:fresco:3.4.0"
+    implementation "com.facebook.fresco:middleware:3.4.0"
+    implementation "com.facebook.fresco:animated-gif:3.4.0"
+    implementation "com.facebook.fresco:webpsupport:3.4.0"
+    implementation "com.facebook.fresco:animated-webp:3.4.0"
     implementation 'com.github.bumptech.glide:glide:4.9.0'
     implementation 'com.alibaba:fastjson:1.2.83'
-	implementation 'androidx.webkit:webkit:1.3.0'
+	implementation 'androidx.webkit:webkit:1.5.0'
+	annotationProcessor 'com.github.bumptech.glide:compiler:4.9.0'
+	implementation "net.lingala.zip4j:zip4j:2.11.5"
 	```
 	
 	uni-app配置时需要在build.gradle中添加aaptOptions配置
@@ -112,6 +121,17 @@ Package name作为应用标志，涉及申请第三方平台账号，一般情�
 
 	建议将targetSdkVersion设置为30或以上。
 	
+	**
+	注意：如果targetSdkVersion设置为34时，需要在build.gradle的android节点下新增以下内容：
+	```
+	packagingOptions {
+		jniLibs {
+			useLegacyPackaging true
+		}
+	}
+	```
+	**
+	
 	App离线SDK minSdkVersion最低支持21，小于21在部分5.0以下机型上将无法正常使用。
 	
 	完整版build.gradle可参考如下内容。
@@ -120,7 +140,7 @@ Package name作为应用标志，涉及申请第三方平台账号，一般情�
 	apply plugin: 'com.android.application'
 
 	android {
-		compileSdkVersion 29
+		compileSdkVersion 35
 		defaultConfig {
 			applicationId "com.example.myapplication"
 			minSdkVersion 21
@@ -367,16 +387,27 @@ Package name作为应用标志，涉及申请第三方平台账号，一般情�
 	dependencies {
 	    implementation "com.squareup.okhttp3:okhttp:3.12.12"
 	    implementation "androidx.core:core-ktx:1.6.0"
-	    implementation "org.jetbrains.kotlin:kotlin-stdlib:1.8.10"
-	    implementation "org.jetbrains.kotlin:kotlin-reflect:1.6.0"
-	    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.3.8"
-	    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.3.8"
-	    implementation "com.github.getActivity:XXPermissions:18.0"
+	    implementation "org.jetbrains.kotlin:kotlin-stdlib:2.2.0"
+	    implementation "org.jetbrains.kotlin:kotlin-reflect:2.2.0"
+	    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.8.1"
+	    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1"
+	    implementation "com.github.getActivity:XXPermissions:18.63"
 	}
 	```
+3. 在项目根目录的build.gradle下添加jitpack依赖，参考：
+
+	```groovy
+	allprojects {
+		...
+		repositories {
+        maven { url 'https://jitpack.io' }
+		}
+	}
+	```
+	
 ### 配置uts插件
 
-uts原生插件导入参考[文档](https://doc.dcloud.net.cn/uni-app-x/native/use/android.html#%E9%85%8D%E7%BD%AEuts%E6%8F%92%E4%BB%B6)，将uts插件导入到android项目中。
+uts原生插件导入参考[文档](https://doc.dcloud.net.cn/uni-app-x/native/use/androiduts.html)，将uts插件导入到android项目中。
 
 具体示例可以参考离线打包SDK中的`UniPlugin-Hello-AS`工程。
 	

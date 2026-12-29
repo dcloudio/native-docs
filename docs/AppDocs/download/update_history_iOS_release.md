@@ -1,5 +1,205 @@
 ## 正式版历次更新说明
 
+## 5.38.2026113003
+
+无
+
+## 5.34.2026102909
+
+无
+
+## 5.33.2026102401
+
+* 适配 UIScene 生命周期 [详情](https://ask.dcloud.net.cn/question/220695)
+* 更新 uni-AD 腾讯优量汇SDK 为 4.16.11 版；快手广告 SDK 5.3.20.1 版；Sigmob广告联盟SDK 为 5.2.0 版；百度百青藤广告SDK 为 10.061 版；章鱼广告SDK 为 2.6.10.7 版；华夏乐游SDK 为 2.22.0 版；美数广告SDK 为 2.7.25.0 版；支持双11预算
+
+## 5.26.2026091802
+
+* 更新 uni-AD模块 穿山甲&GroMore SDK 更新为 7.7.0.8 版
+* 更新 云端打包环境 XCode 为 26.6 版、iOS SDK 为 26.5 版
+
+## 5.24.2026081301
+
+无
+
+## 5.23.2026080626
+
+无
+
+## 5.15.2026070915
+
+* 修复 5.14版本引发的 使用 腾讯定位 提交云端打包可能报错的Bug [详情](https://ask.dcloud.net.cn/question/220711)
+
+## 5.14.2026070214
+
+* 修复 vue2 项目在 iOS 26.4 之后有概率启动白屏 [文档](https://ask.dcloud.net.cn/question/218144)
+* 修复 iOS26以上版本横屏 rpx 计算错误的Bug [详情](https://ask.dcloud.net.cn/question/215260)
+
+## 5.07.2026041006
+
+无
+
+## 5.06.2026033105
+
+无
+
+## 5.05.2026032417
+
+无
+
+## 5.04.2026031801
+
+无
+
+## 5.03.2026031210
+
+* 修复 mapContext.includePoints 调用不生效的Bug [详情](https://ask.dcloud.net.cn/question/217064)
+* 修复 input 组件设置 digit 属性光标调整失焦后数据错乱的Bug [详情](https://ask.dcloud.net.cn/question/203478)
+* 修复 地图导航组件遮挡地理位置文字的Bug [详情](https://ask.dcloud.net.cn/question/216973)
+* 修复 editorContext.format 传递空 name 没有终止逻辑服务执行的Bug [详情](https://ask.dcloud.net.cn/question/214259)
+* 修复 input 组件快速输入导致失焦的Bug [详情](https://ask.dcloud.net.cn/question/216827)
+* 修复 下拉刷新和 Swiper 组件滑动卡住的Bug [详情](https://ask.dcloud.net.cn/question/201306)
+* 修复 4.81版本引发的 一键登录未勾选隐私协议时点击登录按钮无提示的Bug
+
+## 4.87.2025121004
+
+* 更新 高德地图 SDK 为 10.1.600 版，解决与其它插件一起打包可能编译失败的问题[详情](https://ask.dcloud.net.cn/question/214993)
+* 更新 一键登录 依赖的个验 SDK 为 3.1.3.0 版，解决联通隐私协议链接地址失效的问题
+
+## 4.85.2025110510
+
+无
+
+## 4.84.2025110307
+
+* 新增 支持贴片视频广告 [文档](https://uniapp.dcloud.net.cn/uni-ad/ad-video-component.html)
+* 新增 uni-ad模块 国外广告 支持 AppLovin 渠道
+* 更新 uni-ad 腾讯优量汇SDK为 4.15.60 版；快手广告和快手内容联盟SDK 为 4.9.20.1 版；穿山甲&GroMore SDK 为 7.2.0.0 版；Sigmob广告联盟SDK 为 4.20.3 版；百度百青藤广告SDK 为 10.02 版；章鱼广告SDK 为 2.5.10.10 版；泛连广告SDK 为 2.8.8.0.0 版；华夏乐游SDK 为 2.16.0 版；Google AdMob SDK 为 12.9.0 版；Pangle SDK 为 7.6.0.0 版；Unity SDK 为 4.16.0 版；Liftoff SDK 为 7.5.2 版；InMobi SDK 为 10.8.6 版；IronSource SDK 为 8.10.0 版；Meta SDK 为 6.20.1 版；Mintegral SDK 为 7.7.9 版；支持双十一预算
+* 更新 一键登录 依赖的个验 SDK 为 3.1.1.0 版，适配支持 iOS26
+* 修复 chooseLocation 在腾讯地图上缺少定位图标及选点图标的Bug [详情](https://ask.dcloud.net.cn/question/213494)
+* 适配 uni.getDeviceInfo 返回的 deviceModel 支持 iPhone 17、iPhone 17 Pro、iPhone17ProMax、iPhoneAir 等设备型号
+* 修复 视频播放 video 静音模式播放后调整音量依旧无声音的Bug [详情](https://ask.dcloud.net.cn/question/187736)
+* 修复 同意隐私协议前获取IDFA标识导致弹出`跟踪App活动`授权框的Bug [文档](https://uniapp.dcloud.net.cn/tutorial/app-ios-idfa.html#privacyregistermode)
+
+## 4.76.2025082103
+
+* 更新 微信SDK 为 2.0.5 版
+* 修复 API createIntersectionObserver 无法监听组件根节点的 Bug [详情](https://ask.dcloud.net.cn/question/209795)
+* 修复 API createInnerAudioContext 设置 sessionCategory 不生效的 Bug [详情](https://ask.dcloud.net.cn/question/209800)
+
+## 4.75.2025071105
+
+* 新增 支持配置嵌入 Watch App  [文档](https://uniapp.dcloud.net.cn/tutorial/app-nativeresource-ios.html#watchapp)
+* 修复 vue2 上使用 uni.addInterceptor 拦截切换 tabbar 异常 的 Bug [详情](https://ask.dcloud.net.cn/question/147649)
+* 修复使用 createMapContext 相关方法失效的 Bug [详情](https://ask.dcloud.net.cn/question/209825)
+* 修复 vue3 cli 项目 nvue 页面可能编译失败的Bug [详情](https://ask.dcloud.net.cn/question/210084)
+
+## 4.66.2025051912
+
+* 更新 uni-AD模块 腾讯优量汇SDK 4.15.40 版；穿山甲&GroMore SDK 6.8.0.5 版；Sigmob广告联盟SDK 4.18.2 版；Octopus章鱼移动广告SDK 1.6.3.1 版；泛连SDK 2.8.3.0.5 版；华夏乐游SDK 2.13.0 版，助力618促销
+
+## 4.65.2025051206
+
+* 更新 支付宝SDK为 15.8.32.5 版，解决在 iOS18 系统无法跳转到香港支付宝的问题 [详情](https://ask.dcloud.net.cn/question/208662)
+* 修复 4.61版本引发的 API uni.getPrivacySetting 提示`未添加uni-privacy模块`的Bug [详情](https://ask.dcloud.net.cn/question/209014)
+
+## 4.64.2025042916
+
+* 新增 uni-ad模块 国内广告支持 华夏乐游、泛连 渠道
+* 更新 uni-ad模块 快手广告联盟更新为 3.3.76 版本；快手内容联盟更新为 3.3.76 版本，新增618展示样式
+* 更新 分享/登录模块 QQ SDK 为 3.5.17.4 版，解决在 iOS18 系统登录无法跳转到 QQ 的问题 [详情](https://ask.dcloud.net.cn/question/207800)
+* 修复 模拟器运行时调用 plus.nativeUI.setUIStyle 可能会导致应用崩溃的Bug [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=16708)
+* 修复 Vue2 项目 使用预编译器 dart-sass 时非 uni.scss 文件不能使用 @use 语法的Bug [详情](https://ask.dcloud.net.cn/question/206689)
+* 修复 Canvas 设置不支持字体小数、 font-weight 不支持更多自重和数字的Bug [详情](https://github.com/dcloudio/uni-app/issues/5329)
+* 修复 textarea 组件在某些情况下，在APP端 iOS 模拟器中无法渲染的Bug [详情](https://ask.dcloud.net.cn/question/206746)
+* 修复 有拦截器的情况下，切换 tabbar 时索引与页面不对应的Bug [详情](https://ask.dcloud.net.cn/question/147649)
+* 修复 google 地图卫星视图模式不显示建筑和道路名称的Bug [详情](https://ask.dcloud.net.cn/question/206689)
+
+## 4.57.2025032507
+
+无
+
+## 4.56.2025031210
+
+无
+
+## 4.55.2025030718
+
+* 【重要】新增 支持更多联合类型 [文档](https://doc.dcloud.net.cn/uni-app-x/uts/data-type.html#union-type) <https://issues.dcloud.net.cn/pages/issues/detail?id=15131>
+* 新增 ArrayBuffer 支持在UTS插件编译为swift时使用 [文档](https://doc.dcloud.net.cn/uni-app-x/uts/buildin-object-api/arraybuffer.html) <https://issues.dcloud.net.cn/pages/issues/detail?id=10911>
+* 新增 js 和 swift 基于 ArrayBuffer 的内存共享 [文档](https://doc.dcloud.net.cn/uni-app-x/uts/buildin-object-api/arraybuffer.html) <https://issues.dcloud.net.cn/pages/issues/detail?id=15260>
+* 新增 uts 插件支持依赖uni_modules目录下其他uts插件 [文档](https://doc.dcloud.net.cn/uni-app-x/plugin/uts-plugin.html#utsplugindependent) 
+* 新增 uni.chooseMedia [文档](https://uniapp.dcloud.net.cn/api/media/video.html#choosemedia)
+* 新增 in 操作符支持 type 定义的类型 [文档](https://doc.dcloud.net.cn/uni-app-x/uts/data-type.html#in-%E6%93%8D%E4%BD%9C%E7%AC%A6)
+* 新增 支持类型保护、类型收窄 [文档](https://doc.dcloud.net.cn/uni-app-x/uts/data-type.html#narrowing) <https://issues.dcloud.net.cn/pages/issues/detail?id=15132>
+* 新增 Array支持静态方法 from、fromAsync、isArray、of [文档](https://doc.dcloud.net.cn/uni-app-x/uts/buildin-object-api/array.html#from-arraylike-arraylike-t) <https://issues.dcloud.net.cn/pages/issues/detail?id=6394>
+* 更新 uni-AD 快手广告和快手内容联盟SDK 为 3.3.72 版本
+* 更新 新浪微博SDK 为 3.4.0 版本，解决在 iOS18 系统无法登录的Bug [详情](https://ask.dcloud.net.cn/question/206323)
+* 调整 movable-view 的最小缩放比例为 0.1 [详情](https://ask.dcloud.net.cn/question/203268)
+* 修复 uni.chooseLocation 在搭配腾讯定位、腾讯地图使用时，在发行或自定义基座环境下无法获取定位信息的Bug
+* vue3项目 修复 vue页面 v-if 在某些情况下子组件 ad/cover-image/live-pusher/video/web-view 不能被正确销毁的Bug [详情](https://ask.dcloud.net.cn/question/205222)
+* 修复 uni.requestPayment 使用苹果应用内购 IAP 在 iOS18 系统 username 参数类型不为字符串时会引起应用闪退的Bug [详情](https://ask.dcloud.net.cn/question/206161)
+* 修复 部分对象字面量未转化为UTSJSONObject [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=15557)
+* 修复 await 一个非 Promise 类型的值编译报错 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=14481)
+* 修复 class静态getter、setter编译错误 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=15168)
+<https://issues.dcloud.net.cn/pages/issues/detail?id=15242>
+* 修复 iOS 18 系统调用 plus.video.createLivePusher 引起应用崩溃的Bug [详情](https://ask.dcloud.net.cn/question/204418)
+* 修复 uni-AD 开屏显示快手广告时频繁前后台切换可能导致页面显示不正常的Bug
+
+## 4.45.2025010502
+
+* 修复 4.41版本引发的 uni-ad 某些场景下开屏广告读取缓存失败导致展示率降低的Bug
+
+## 4.44.2024123110
+
+无
+
+## 4.36.2024112817
+
+* 更新 uni-AD模块 腾讯优量汇SDK为 4.15.10 版；快手广告和快手内容联盟SDK为 3.3.69 版；穿山甲&GroMore SDK为 6.4.1.0 版；Sigmob广告联盟SDK为 4.15.5 版；百度百青藤广告SDK iOS为 5.371 版；Google AdMob SDK 为 11.10.0 版；Pangle SDK为 6.2.0.8 版
+* 新增 uni-AD模块 支持 章鱼广告联盟 渠道
+* 新增 uni-AD模块 国外广告 支持 Meta、Unity、Liftoff、inmobi、IronSource、Mintegral 等渠道（暂未开放，有需求的开发者在uniad的im群中申请）
+* 新增 API uni.getLocation 支持腾讯定位 [详情](https://uniapp.dcloud.net.cn/tutorial/app-geolocation.html#tencent)
+* 新增 地图组件、chooseLocation、openLocation 支持使用腾讯地图 [详情](https://uniapp.dcloud.net.cn/component/map.html)
+* 新增 uts插件支持Promise [文档](https://doc.dcloud.net.cn/uni-app-x/uts/buildin-object-api/promise.html) <https://issues.dcloud.net.cn/pages/issues/detail?id=3914>
+* 修复 swiper-item个数动态减少后渲染和交互异常的Bug [详情](https://ask.dcloud.net.cn/question/175252)
+* 修复 4.25版本引发的 vue3项目 页面组件setup情况下子组件无法通过$root.$scope获取getAppWebview的Bug [详情](https://ask.dcloud.net.cn/question/199111)
+* 修复 部分情况下非对象字面量as为UTSJSONObject时会对这个变量创建一个新的UTSJSONObject实例 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=9059)
+* 修复 非根目录 config.json 资源文件打包后不存在 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=8989)
+* 修复 4.19版本引发的 uts加密插件包含easycom组件时，云打包报错 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=12775)
+* 修复 iOS uts组件 props 数组参数 没有作用 [详情](https://issues.dcloud.net.cn/pages/issues/detail?id=8582)
+* 修复 音频播放 AudioPlayer 在 iOS16 及以下系统断开耳机时声音暂停了但没有回调 onPause 事件的Bug
+* 修复 视频选择开启压缩后在iphone16设备上无法触发回调的Bug [详情](https://ask.dcloud.net.cn/question/199797)
+
+## 4.29.2024093009
+
++ 修复 iPhone 16 设备无法获取手机型号的Bug
++ 修复 iOS 18 系统调用拨打电话等API失败的Bug [详情](https://ask.dcloud.net.cn/question/198814)
+
+## 4.28.2024092502
+
++ 更新 云端打包环境 XCode 为 15.4 版、iOS SDK 为 17.5 版
++ 更新 uni-AD模块 穿山甲&Gromore SDK 为 6.4.0.1 版
++ 修复 nvue map 组件使用 v-if 指令设置为 false 时没有及时销毁原生地图实例的Bug
++ 修复 nvue map 组件使用 google 地图时 circles 无法删除的Bug [详情](https://ask.dcloud.net.cn/question/195622)
++ 修复 nvue web-view 组件在某些情况可能会显示 js 源码的Bug [详情](https://ask.dcloud.net.cn/question/194214)
++ 修复 音频播放 AudioPlayer 被其他三方中止播放时没有回调 pause 事件的Bug
++ 修复 音频播放 AudioPlayer 在弱网环境下触发 onWaiting 后可能不触发 onPlay 的Bug
+
+## 4.24.2024072208
+
++ 修复 uni.chooseLocation 页面获取当前位置报错的Bug[详情](https://ask.dcloud.net.cn/question/195066)
+
+## 4.23.2024070804
+
++ 更新 uni-AD模块  腾讯优量汇SDK为 4.14.76 版;快手广告SDK为 3.3.65 版;穿山甲&GroMore SDK为 6.2.0.0 版;Sigmob广告联盟SDK为 4.13.0 版
++ 修复 特定场景下可能偶现崩溃的Bug[详情](https://ask.dcloud.net.cn/question/191578)
++ 修复 微信中通过 <wx-open-launch-app> 开放标签唤起 app 时获取启动参数异常的Bug[详情](https://ask.dcloud.net.cn/question/190840)
+
+## 4.15.2024050802
+
+无
+
 ## 4.14.2024043008
 
 + 【重要】新增 支持隐私清单，满足Appstore从5月1日起的新合规要求[文档](https://uniapp.dcloud.net.cn/tutorial/app-ios-privacyinfo.html)

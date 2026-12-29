@@ -101,8 +101,8 @@ HBuilderX 3.99及以上版本的配置如下：
     }
 
     dependencies {
-        implementation 'com.getui:gtsdk:3.3.3.0'  //个推SDK
-        implementation 'com.getui:gtc:3.2.9.0'  //个推核心组件
+        implementation('com.getui:gtsdk:3.3.7.0'){ exclude(group: 'com.getui') }  //个推SDK
+        implementation 'com.getui:gtc-dcloud:3.2.16.7'  //个推核心组件
         // 根据所需厂商选择集成
         implementation 'com.getui.opt:hwp:3.1.1'   // 华为
         implementation 'com.huawei.hms:push:6.11.0.300' // 华为
@@ -276,7 +276,7 @@ HBuilder X 3.0.7及以上版本uniPush更新了华为推送，新版本需要添
 		}
 		dependencies {
 			// 增加agcp配置。
-			classpath 'com.huawei.agconnect:agcp:1.6.0.300'
+			classpath 'com.huawei.agconnect:agcp:1.9.1.301'
 		}
 	}
 	allprojects {
@@ -308,7 +308,7 @@ HBuilder X 3.0.7及以上版本uniPush更新了华为推送，新版本需要添
 	
 	```
 	dependencies {
-		implementation 'com.huawei.hms:push:6.5.0.300'
+		implementation 'com.huawei.hms:push:6.11.0.300'
 	}
 	```
     HBuilderX 3.99及以上版本，仓储依赖应为：
@@ -376,6 +376,8 @@ HBuilder X 3.0.7及以上版本uniPush更新了华为推送，新版本需要添
 
 
 ## 谷歌推送
+
+使用UniPush海外业务时，需按照如下进行配置，**注意：不要和上文的UniPush混为一谈，即此配置与上文UniPush一同配置时会编译冲突**
 
 ### 需要拷贝的文件
 

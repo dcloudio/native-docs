@@ -12,10 +12,7 @@ uni小程序SDK原生开发者交流QQ群： 892918401
 
 ## 版本更新注意事项
 
-+  3.7.3 之后版本不需要考虑这个选项  ~~升级SDK时第一步就是先将SDK目录下的assets文件相关资源替换更新。最主要的就是uni-jsframework.js 一定要替换! uni-jsframework-vue3.js是vue3的框架如果集成的小程序不会使用vue3可以不集成。~~
-
 +  更新proguard.cfg混淆配置，文件在SDK文件夹根目录！
-
 +  将文档说的4个必须库全部替换更新uniMPSDK-release.aar、uniapp-release.aar、base_oaid_sdk.aar、android-gif-drawable-release@1.xx.aar。其他aar根据之前版本是否集成选择更新替换。
 
 
@@ -71,7 +68,7 @@ dependencies {
     implementation 'com.facebook.fresco:fresco:2.5.0'//必须集成，图片加载需要
     implementation 'com.facebook.fresco:animated-gif:2.5.0'//必须集成，图片加载需要
     implementation 'com.github.bumptech.glide:glide:4.9.0'//必须集成，图片加载需要
-    implementation 'androidx.webkit:webkit:1.3.0' //3.6.15版本之后 必须集成，用来支持暗黑模式
+    implementation 'androidx.webkit:webkit:1.5.0' //4.45版本之后 必须集成，用来支持暗黑模式
 }
 ```
 
@@ -101,7 +98,8 @@ SDK资源必须都要拷贝到项目中。缺少则无法正常运行。如：as
 
 #### gradle配置
 以下为基础配置。具体可参考uniMPSDK示例DEMO中app/build.gradle文件
-```
+
+```gradle
 //必须配置
 def mfph = [
     //宿主包名
@@ -144,9 +142,6 @@ dependencies {
     implementation 'androidx.webkit:webkit:1.3.0'
 }
 ```
-
-
-
 
 ### uni小程序集成的第三方依赖库与宿主发生冲突
 
@@ -199,7 +194,7 @@ dependencies {
 
 #### 初始化uniMPSDK
 
-调用uni小程序SDK的DCUniMPSDK.getInstance().initialize 进行初始化。
+开发者需要在`Application`的`OnCreate`方法内，调用DCUniMPSDK.getInstance().initialize 进行初始化。
 
 **示例：**
 

@@ -16,11 +16,11 @@
 
 |SDK					|版本				|HBuilder X最低版本	|备注（使用模块）		|
 |:----					|:----				|:----				|:----					|
-|个推push				|V3.2.6.0			|HBuilder X V3.3.1	|unipush模块			|
+|个推push				|V3.3.7.0			|HBuilder X V3.3.1	|unipush模块			|
 |百度定位				|V7.5.0				|HBuilder X V2.0.0	|定位模块				|
 |百度地图				|V5.4.1				|HBuilder X V2.0.0	|map模块				|
-|高德定位				|V6.1.0				|HBuilder X V3.6.9	|定位模块				|
-|高德地图				|V9.5.0				|HBuilder X V3.6.9	|map模块				|
+|高德定位				|V6.4.5				|HBuilder X V4.18	|定位模块				|
+|高德地图				|V10.0.700			|HBuilder X V4.18	|map模块				|
 |微信					|V6.8.0				|HBuilder X V3.7.12	|登录、分享、支付模块	|
 |新浪微博				|V12.5.0			|HBuilder X V3.6.1	|登录、分享模块			|
 |QQ						|V3.5.12			|HBuilder X V3.5.5	|登录、分享模块			|
@@ -28,8 +28,8 @@
 |百度语音				|V3.4.1.101			|HBuilder X V3.0.1	|语音模块				|
 |LiteAVSDK				|V6.3.7089			|HBuilder X V3.0.1	|livepusher推流模块		|
 |腾讯x5内核				|V4.3.0.1148_43697	|HBuilder X V3.0.7	|X5内核					|
-|hms					|V6.5.0.300			|HBuilder X V3.6.1	|华为push				|
-|agcp					|V1.6.0.300			|HBuilder X V3.6.1	|华为AppGallery Connect	|
+|hms					|V6.11.0.300			|HBuilder X V3.6.1	|华为push				|
+|agcp					|V1.9.1.301			|HBuilder X V3.6.1	|华为AppGallery Connect	|
 |穿山甲&GroMore			|V5.7.0.5			|HBuilder X V3.98	|广告模块				|
 |优量汇广告				|V4.542.1412		|HBuilder X V3.93	|广告模块				|
 |快手广告联盟			|V3.3.53.3			|HBuilder X V3.93	|广告模块				|

@@ -47,12 +47,12 @@ android {
 }
 dependencies {
 	xxxxxxxx
-	implementation('com.amap.api:location:xxx')
+	implementation('com.amap.api:location:6.4.5')
 }
 ```
 
 **注意事项：**
-+ xxx是版本号 版本号通过离线SDK中的demo获取相对应版本
++ 版本号通过离线SDK中的demo获取相对应版本
 + 本地集成的高德定位SDK需要删除相关aar文件 否则会导致sdk冲突
 + 高德定位与高德地图SDK集成冲突 需要注意 如果集成地图无须再配置定位
 
@@ -105,4 +105,45 @@ dependencies {
 <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS"/>
 <uses-permission android:name="android.permission.READ_LOGS"/>
 <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+```
+
+## 腾讯定位
+
+### 需要拷贝的文件
+
+腾讯定位依赖于UTS基础模块，请先集成[UTS基础模块](/AppDocs/usemodule/androidModuleConfig/uts.md)。
+
+**需要引入工程的jar/aar文件**
+
+需要将以下jar/aar文件放到工程的libs目录下
+
+| 路径 | 文件 | 
+| :-------: | :-------: |
+| SDK\libs | uni-getLocation-tencent-uni1-release.aar|
+
+### 通过gradle集成腾讯定位SDK
+
+在主工程的build.gradle文件配置dependencies
+
+```
+android {
+	xxxxxxxx
+	defaultConfig {
+		xxxxxxxx
+	}
+}
+dependencies {
+	xxxxxxxx
+	implementation('com.tencent.map.geolocation:TencentLocationSdk-openplatform:xxx')
+}
+```
+
+**注意事项：**
++ xxx是腾讯定位版本号
+
+**application节点下配置如下代码**
+
+```
+<meta-data android:name="TencentMapSDK" android:value="您申请的腾讯定位App Key"/>
+
 ```

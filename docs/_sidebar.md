@@ -2,12 +2,15 @@
 * 集成教程
   * [Android 集成教程](UniMPDocs/UseSdk/android.md)
   * [iOS 集成教程](UniMPDocs/UseSdk/ios.md)
+  * [HarmonyOS 集成教程](UniMPDocs/UseSdk/harmony.md)
 * 功能示例
   * [Android 平台 V2版本](UniMPDocs/Sample/android-v2.md)
   * [iOS 平台](UniMPDocs/Sample/ios.md)
+  * [HarmonyOS 平台](UniMPDocs/Sample/harmony.md)
 * API 参考手册
   * [Android API V2版本参考手册](UniMPDocs/API/android-v2.md)
   * [iOS API 参考手册](UniMPDocs/API/ios.md)
+  * [HarmonyOS API 参考手册](UniMPDocs/API/harmony.md)
 * 内置功能模块集成
   * [Android 集成教程](UniMPDocs/UseModule/android/android.md)
     * [Share（分享）](UniMPDocs/UseModule/android/share.md)
@@ -29,13 +32,19 @@
     * [Statistic（友盟统计）](UniMPDocs/UseModule/ios/umstatistic.md)
     * [Geolocation（定位）](UniMPDocs/UseModule/ios/geolocation.md)
     * [第三方 SDK 依赖说明](AppDocs/usemodule/iOSModuleConfig/dependentLibrary.md)
+  * [鸿蒙集成教程](UniMPDocs/UseModule/harmony/harmony.md)
 * 扩展原生能力
   * [Android 扩展教程](UniMPDocs/Extension/android.md)
   * [iOS 扩展教程](UniMPDocs/Extension/ios.md)
+  * [HarmonyOS 扩展教程](UniMPDocs/Extension/harmony.md)
 * 下载
   * [Android SDK 下载](UniMPDocs/SDKDownload/android.md)
   * [iOS SDK 下载](UniMPDocs/SDKDownload/ios.md)
+  * [HarmonyOS SDK 下载](UniMPDocs/SDKDownload/harmony.md)
   * [源码公开策略](UniMPDocs/SDKDownload/opensource.md)
 * 常见问题
   * [Android 常见问题](UniMPDocs/FAQ/android.md)
   * [iOS 常见问题](UniMPDocs/FAQ/ios.md)
+* uni-app项目中使用uni小程序
+  * [使用教程](UniMPDocs/UniappHost/tutorial.md)
+  * [uni小程序API](UniMPDocs/UniappHost/unimpapi.md)

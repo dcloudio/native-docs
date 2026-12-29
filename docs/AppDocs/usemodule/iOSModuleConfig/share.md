@@ -1,3 +1,6 @@
+> HBuilderX 5.13+ 推荐使用本地 Pod 集成分享模块。分享基础模块使用 `Share`，新浪微博分享使用 `Share-Sina`，QQ 分享使用 `Share-QQ`，微信分享使用 `Share-Wechat`。
+> 只有同时需要微信支付能力时，才使用 `Share-Wechat-PaySDK`，避免不需要支付能力的应用引入 PaySDK 版本。
+
 目前分享功能支持新浪微博分享、QQ分享、微信分享，分享功能首先需要到各开放平台申请帐号，参考 [文档](http://ask.dcloud.net.cn/article/36)
 
 ## 新浪微博分享
@@ -46,7 +49,7 @@
 
 |依赖库|系统库|依赖资源|
 |:--|:--|:--|
-|liblibShare.a、libQQShare.a、TencentOpenAPI.framework|无|无|
+|liblibShare.a、libQQShare.a、TencentOpenAPI.xcframework|无|无|
 
 ### 工程配置
 
