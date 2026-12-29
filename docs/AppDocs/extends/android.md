@@ -1,18 +1,18 @@
-## 技术架构 
-HTML5+ 基座扩展采用三层结构，JS层、PluginBridge层和Native层。 三层功能分别是： 
+## 技术架构
+HTML5+ 基座扩展采用三层结构，JS层、PluginBridge层和Native层。 三层功能分别是：
 
-**JS层**： 在Webview页面调用，触发Native层代码，获取执行结果。 
+**JS层**： 在Webview页面调用，触发Native层代码，获取执行结果。
 
-**PluginBridge层**： 将JS层请求进行处理，触发Native层扩展插件代码。 
+**PluginBridge层**： 将JS层请求进行处理，触发Native层扩展插件代码。
 
 **Native层**： 插件扩展的平台原生代码，负责执行业务逻辑并执行结果返回到请求页面。
 
 ![](https://ask.dcloud.net.cn/uploads/article/20141017/6e2bd27ff777bed57750a5b3b6143a0f.png)
 
-开发者在开发扩展插件时需要为扩展插件编写对应的JS API，JS API将在HTML页面中触发调用对应Native扩展方法的请求，并负责接收运行结果。 
+开发者在开发扩展插件时需要为扩展插件编写对应的JS API，JS API将在HTML页面中触发调用对应Native扩展方法的请求，并负责接收运行结果。
 
 开发者在编写扩展插件的JS时需要调用Javascript Plugin Bridge的API用来完成对Native层代码的调用和运行结果的返回。在实际应用中，开发者可以根据扩展方法的实际需求不同，将插件的扩展方法设置为同步执行或异步执行。
- 
+
 同步执行的扩展方法会阻塞当前JS代码的执行，直到Native层插件扩展方法执行完毕。异步扩展方法不会阻塞当前JS代码的执行，使用者需要设置回调方法接收Native层返回的执行结果，开发者需要在插件中调用 Native plugin brigde的方法将执行结果返回到请求页面。
 
 工程示例请参考SDK内包含的HBuilder-Integrate工程，工程里已经整合了插件开发和集成方式的示例。
@@ -35,7 +35,7 @@ HTML5+ 基座扩展采用三层结构，JS层、PluginBridge层和Native层。 �
 
 开发者在实现JS层API时首先要定义一个插件类的别名，并需要在Android工程的assets\data\properties.xml文件中声明插件类别名和Native层扩展插件类的对应关系
 
-```
+```xml
 <properties>
 	<features>
 		<feature name="plugintest" value="com.example.H5PlusPlugin.PGPlugintest"></feature>
@@ -53,7 +53,7 @@ Feature节点下声明的插件将会在调用时创建相应的对象。
 在实现同步扩展方法时，开发者需要调用JS Plugin Bridge的window.plus.bridge.execSync()
 方法，该方法可同步获取Native插件返回的运行结果。
 
-```
+```java
 void plus.bridge.execSync( String service, String action, Array<String> args );
 ```
 
@@ -67,7 +67,7 @@ void plus.bridge.execSync( String service, String action, Array<String> args );
 
 在实现异步扩展方法时，开发者需要调用JS Plugin Bridge的plus.bridge.exec()方法，该方法会通知Native层插件执行指定方法，运行结果会通过回调的方式通知JS层
 
-```
+```java
 void plus.bridge.exec( String service, String action, Array<String> args );
 ```
 **service:**  插件类别名
@@ -78,7 +78,7 @@ void plus.bridge.exec( String service, String action, Array<String> args );
 
 **扩展插件JS API代码示例：**
 
-```
+```js
 ! function(root, factory) {
 	if (typeof exports == 'object' && typeof module != 'undefined') {
 		module.exports = factory()
@@ -129,7 +129,7 @@ void plus.bridge.exec( String service, String action, Array<String> args );
 
 #### Html使用示例
 
-```
+```html
 <!DOCTYPE HTML>
 <html>
 	<head>
@@ -145,22 +145,22 @@ void plus.bridge.exec( String service, String action, Array<String> args );
   		function pluginShow() {
             plus.plugintest.PluginTestFunction("Html5","Plus","AsyncFunction","MultiArgument!", function( result ) {alert( result[0]  + "_" + result[1]  + "_" + result[2]  + "_" + result[3] );},function(result){alert(result)});
         }
-        
+
         function pluginShowArrayArgu() {
             plus.plugintest.PluginTestFunctionArrayArgu( ["Html5","Plus","AsyncFunction","ArrayArgument!"], function( result ) {alert( result );},function(result){alert(result)});
         }
-        
+
         function pluginGetString()
         {
             alert(plus.plugintest.PluginTestFunctionSync("Html5","Plus","SyncFunction","MultiArgument!"));
         }
-        
+
         function pluginGetStringArrayArgu()
         {
             var Argus = plus.plugintest.PluginTestFunctionSyncArrayArgu(["Html5","Plus","SyncFunction","ArrayArgument!"]);
             alert( Argus.RetArgu1 + "_" +  Argus.RetArgu2 + "_" + Argus.RetArgu3  + "_" + Argus.RetArgu4 );
         }
-    
+
 		</script>
 		<link rel="stylesheet" href="./css/common.css" type="text/css" charset="utf-8"/>
 	</head>
@@ -174,7 +174,7 @@ void plus.bridge.exec( String service, String action, Array<String> args );
 			 <div class="button" onclick="pluginShow()">PluginTestFunction()</div>
             <div class="button" onclick="pluginShowArrayArgu()">PluginTestFunctionArrayArgu()</div>
             <div class="button" onclick="pluginGetString()">PluginTestFunctionSync()</div>
-            <div class="button" onclick="pluginGetStringArrayArgu()">PluginTestFunctionSyncArrayArgu()</div>	
+            <div class="button" onclick="pluginGetStringArrayArgu()">PluginTestFunctionSyncArrayArgu()</div>
 			<br/>
 		</div>
 	</body>
@@ -185,7 +185,7 @@ uni-app 使用示例
 
 uni-app 中无需主动监听 plusready，可以直接调用 plus 相关的 API。
 
-```
+```vue
 <template>
 	<view>
 		<button @click="pluginShow">pluginShow</button>
@@ -229,15 +229,15 @@ uni-app 中无需主动监听 plusready，可以直接调用 plus 相关的 API�
 <!--
 ### 老接口实现方式
 
-#### 开发步骤 
+#### 开发步骤
 
 **创建插件类**
 
-开发者创建的扩展插件类应当继承自“IFeature”类实现第三方插件扩展。 
+开发者创建的扩展插件类应当继承自“IFeature”类实现第三方插件扩展。
 
-创建插件类需要引入的包 
+创建插件类需要引入的包
 
-``` 
+```
 import io.dcloud.common.DHInterface.AbsMgr;
 import io.dcloud.common.DHInterface.IFeature;
 import io.dcloud.common.DHInterface.IWebview;
@@ -262,10 +262,10 @@ JSUtil.wrapJsVar("Html5 Plus Plugin Hello1!",true);
 
 **异步执行方法：**
 
- 异步方法开发者需要调用 
- 
-``` 
-JSUtil.execCallback(pWebview, cbId, (which==AlertDialog.BUTTON_POSITIVE)?"ok":"cancel", JSUtil.OK, false, false); 
+ 异步方法开发者需要调用
+
+```
+JSUtil.execCallback(pWebview, cbId, (which==AlertDialog.BUTTON_POSITIVE)?"ok":"cancel", JSUtil.OK, false, false);
 ```
 
 #### 代码实例
@@ -321,8 +321,8 @@ public class PGPlugintest implements IFeature
 			String CallBackID =  pArgs[0];
 			JSONArray newArray = null;
 			try {
-				
-				newArray = new JSONArray(pArgs[1]);			
+
+				newArray = new JSONArray(pArgs[1]);
 				String inValue1 = newArray.getString(0);
 				String inValue2 = newArray.getString(1);
 				String inValue3 = newArray.getString(2);
@@ -332,19 +332,19 @@ public class PGPlugintest implements IFeature
 				// TODO Auto-generated catch block
 				e.printStackTrace();
 			}
-						
+
 			JSUtil.execCallback(pWebview, CallBackID, ReturnString, JSUtil.OK, false);
-			
+
 		}else if("PluginTestFunctionSync".equals(action))
 		{
 			String inValue1 = pArgs[0];
 			String inValue2 = pArgs[1];
 			String inValue3 = pArgs[2];
 			String inValue4 = pArgs[3];
-			
+
 			String ReturnValue = inValue1 + "-" + inValue2 + "-" + inValue3 + "-" + inValue4;
 			return JSUtil.wrapJsVar(ReturnValue,true);
-			
+
 		}else if("PluginTestFunctionSyncArrayArgu".equals(action))
 		{
 			JSONArray newArray = null;
@@ -355,18 +355,18 @@ public class PGPlugintest implements IFeature
 				String inValue2 = newArray.getString(1);
 				String inValue3 = newArray.getString(2);
 				String inValue4 = newArray.getString(3);
-				
+
 				retJSONObj = new JSONObject();
 				retJSONObj.putOpt("RetArgu1", inValue1);
 				retJSONObj.putOpt("RetArgu2", inValue2);
 				retJSONObj.putOpt("RetArgu3", inValue3);
 				retJSONObj.putOpt("RetArgu4", inValue4);
-				
+
 			} catch (JSONException e1) {
 				// TODO Auto-generated catch block
 				e1.printStackTrace();
-			}		
-			
+			}
+
 			return JSUtil.wrapJsVar(retJSONObj);
 
 		}
@@ -388,7 +388,7 @@ public class PGPlugintest implements IFeature
 
 创建一个继承自StandardFeature的类，实现第三方插件扩展。
 
-创建插件类需要引入的包 
+创建插件类需要引入的包
 
 import io.dcloud.DHInterface.IWebview;
 
@@ -400,7 +400,7 @@ import io.dcloud.util.JSUtil;
 
 Native层扩展插件的方法名需要和JS Plugin Bridge里windows.plus.bridge.exec()或windows.plus.bridge.execSync()方法的第二个传入参数相同，否则无法调用到指定的方法。
 
-```	
+```
 public void PluginTestFunction(IWebview pWebview, JSONArray array)
 ```
 
@@ -424,10 +424,10 @@ JSUtil.wrapJsVar("Html5 Plus Plugin Hello1!",true);
 
 **异步执行方法：**
 
- 异步方法开发者需要调用 
- 
-``` 
-JSUtil.execCallback(pWebview, cbId, (which==AlertDialog.BUTTON_POSITIVE)?"ok":"cancel", JSUtil.OK, false, false); 
+ 异步方法开发者需要调用
+
+```
+JSUtil.execCallback(pWebview, cbId, (which==AlertDialog.BUTTON_POSITIVE)?"ok":"cancel", JSUtil.OK, false, false);
 ```
 
 #### 代码示例
@@ -444,7 +444,7 @@ import org.json.JSONException;
 import org.json.JSONObject;
 
 public class PGPlugintest extends StandardFeature
-{   
+{
     public void PluginTestFunction(IWebview pWebview, JSONArray array)
     {
         String CallBackID = array.optString(0);
@@ -464,7 +464,7 @@ public class PGPlugintest extends StandardFeature
         JSONArray newArray = null;
         try {
 
-            newArray = new JSONArray( array.optString(1));          
+            newArray = new JSONArray( array.optString(1));
             String inValue1 = newArray.getString(0);
             String inValue2 = newArray.getString(1);
             String inValue3 = newArray.getString(2);
@@ -499,7 +499,7 @@ public class PGPlugintest extends StandardFeature
         } catch (JSONException e1) {
             // TODO Auto-generated catch block
             e1.printStackTrace();
-        }       
+        }
 
         return JSUtil.wrapJsVar(retJSONObj);
     }
@@ -562,9 +562,9 @@ String execute(IWebview pWebView, String action, String[] pArgs);
 	转换JS层的返回值，也用于异步接口中回调函数的参数。
 
 	**参数说明：**
-		
+
 	**value：**	要返回到JS层的值
-		
+
 	**isString：**返回值类型是否为原始字符串
 
 	**返回方法：**
