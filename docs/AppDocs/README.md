@@ -6,7 +6,7 @@ App离线开发工具包，即App离线SDK，是把App运行环境（runtime）�
 ## AppKey
 从3.1.10版本开始使用App离线SDK需要申请Appkey，具体请参考下面链接：
 + [申请Appkey](/AppDocs/usesdk/appkey.md)
- 
+
 ## 功能
 App离线SDK主要用于`App本地离线打包`及`扩展原生能力`
 
@@ -23,8 +23,6 @@ App离线SDK主要用于`App本地离线打包`及`扩展原生能力`
 > `5+原生插件`将不再继续维护，建议开发者升级应用为`uni-app`项目并使用`uni原生插件`。如需继续使用5+原生插件，请参考以下文档：
 - [Android平台5+原生插件开发](http://ask.dcloud.net.cn/article/66)
 - [iOS平台5+原生插件开发](http://ask.dcloud.net.cn/article/67)
-
-
 
 ## 注意
 
