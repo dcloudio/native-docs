@@ -1,5 +1,12 @@
 ## Alpha版历次更新说明
 
+## 5.41.2026122701-alpha
+
+* 更新 uni-AD 泛连广告SDK 为 2.9.0.4.3 版
+* 修复 uni.chooseImage() 从图片预览返回相册后关闭按钮消失的Bug
+* 修复 应用同时使用Gromore短剧与video组件提交云端打包后可能引发崩溃的Bug
+* 修复 发行 DCloudUTSFoundation 和 DCloudExtAPI 框架的隐私清单文件 `PrivacyInfo.xcprivacy` 包含无效字段
+
 ## 5.38.2026112503-alpha
 
 无
